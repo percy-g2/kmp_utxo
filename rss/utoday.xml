@@ -1,0 +1,649 @@
+<?xml version = "1.0" encoding = "utf-8"?>
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0" xml:base="https://u.today/rss_feed">
+    <channel>
+        <title>U.Today - IT, AI and Fintech Daily News for You Today</title>
+        <link>
+        https://u.today</link>
+        <description>All Crypto News for Today</description>
+        <generator>U.today RSS Main</generator>
+        <lastBuildDate>Sat, 05 Dec 2026 18:41:07 +0000</lastBuildDate>
+        <language>en-US</language>
+
+        <image>
+            <title>U.Today CryptoNews</title>
+            <link>
+            https://u.today</link>
+            <url>https://u.today/themes/cryptod/i/og-image.png</url>
+            <description>All Crypto News for Today</description>
+        </image>
+
+
+        
+
+                
+        <item>
+  <title>XRP Bulls Hit Hard With $64 Million Liquidations Amid AI and Quantum Computing Fears</title>
+  <link>https://u.today/xrp-bulls-hit-hard-with-64-million-liquidations-amid-ai-and-quantum-computing-fears</link>
+  <description>XRP liquidations reached $64 million over 24 hours, with long positions accounting for nearly 90% of the total.</description>
+  <pubDate>Sat, 05 Dec 2026 18:30:38 +0000</pubDate>
+    <dc:creator>Dan Burgin</dc:creator>
+    <guid isPermaLink="true">https://u.today/xrp-bulls-hit-hard-with-64-million-liquidations-amid-ai-and-quantum-computing-fears</guid>
+    </item><item>
+  <title>Cardano (ADA) Hit With 3474% Liquidation Imbalance Amid Longs Unwinding</title>
+  <link>https://u.today/cardano-ada-hit-with-3474-liquidation-imbalance-amid-longs-unwinding</link>
+  <description>Cardano fell to a six year low, leading to a massive unwinding of long positions.</description>
+  <pubDate>Sat, 05 Dec 2026 16:15:00 +0000</pubDate>
+    <dc:creator>Tomiwabold Olajide</dc:creator>
+    <guid isPermaLink="true">https://u.today/cardano-ada-hit-with-3474-liquidation-imbalance-amid-longs-unwinding</guid>
+    </item><item>
+  <title>'XRP Is Going Quantum,' Says XRP Ledger Validator Vet</title>
+  <link>https://u.today/xrp-is-going-quantum-says-xrp-ledger-validator-vet</link>
+  <description>Popular XRP Ledger validator Vet expresses strong belief about XRP’s potential when it eventually goes quantum, urging investors to stop betting against it.</description>
+  <pubDate>Sat, 05 Dec 2026 15:52:33 +0000</pubDate>
+    <dc:creator>Caroline Amosun</dc:creator>
+    <guid isPermaLink="true">https://u.today/xrp-is-going-quantum-says-xrp-ledger-validator-vet</guid>
+    </item><item>
+  <title>'Not Satoshi': Arkham Reveals Who Was Behind Recent Dormant Bitcoin Transfer</title>
+  <link>https://u.today/not-satoshi-arkham-reveals-who-was-behind-recent-dormant-bitcoin-transfer</link>
+  <description>Arkham identifies likely source of old BTC transfers amid Satoshi Nakamoto speculation.</description>
+  <pubDate>Sat, 05 Dec 2026 14:33:06 +0000</pubDate>
+    <dc:creator>Tomiwabold Olajide</dc:creator>
+    <guid isPermaLink="true">https://u.today/not-satoshi-arkham-reveals-who-was-behind-recent-dormant-bitcoin-transfer</guid>
+    </item><item>
+  <title>Coinbase CSO Breaks Down Recent Cryptography Warnings: 'Not Immediate Danger'</title>
+  <link>https://u.today/coinbase-cso-breaks-down-recent-cryptography-warnings-not-immediate-danger</link>
+  <description>Coinbase's chief security officer, Jeff Lunglhofer explains recent cybersecurity warnings and what it means for crypto.</description>
+  <pubDate>Sat, 05 Dec 2026 13:20:00 +0000</pubDate>
+    <dc:creator>Tomiwabold Olajide</dc:creator>
+    <guid isPermaLink="true">https://u.today/coinbase-cso-breaks-down-recent-cryptography-warnings-not-immediate-danger</guid>
+    </item><item>
+  <title>Veteran Trader Peter Brandt Issues Crucial Bitcoin (BTC) Warning as Crypto Liquidations Hit $3.9 Billion</title>
+  <link>https://u.today/veteran-trader-peter-brandt-issues-crucial-bitcoin-btc-warning-as-crypto-liquidations-hit-39</link>
+  <description>Peter Brandt has raised concerns about Bitcoin's long-term chart structure, suggesting that the original cryptocurrency could face a much deeper correction. </description>
+  <pubDate>Sat, 05 Dec 2026 13:13:46 +0000</pubDate>
+    <dc:creator>Dan Burgin</dc:creator>
+    <guid isPermaLink="true">https://u.today/veteran-trader-peter-brandt-issues-crucial-bitcoin-btc-warning-as-crypto-liquidations-hit-39</guid>
+    </item><item>
+  <title>Dogecoin Cofounder Highlights Difference Between Current Bitcoin Crash and Past Ones</title>
+  <link>https://u.today/dogecoin-cofounder-highlights-difference-between-current-bitcoin-crash-and-past-ones</link>
+  <description>Previous Bitcoin cycles were marked by large drawdowns, with a similar pattern playing out as BTC price dropped to $42,000.</description>
+  <pubDate>Sat, 05 Dec 2026 11:30:00 +0000</pubDate>
+    <dc:creator>Tomiwabold Olajide</dc:creator>
+    <guid isPermaLink="true">https://u.today/dogecoin-cofounder-highlights-difference-between-current-bitcoin-crash-and-past-ones</guid>
+    </item><item>
+  <title>XRP ETFs Maintain Eight-Day Streak of Zero Withdrawals</title>
+  <link>https://u.today/xrp-etfs-maintain-eight-day-streak-of-zero-withdrawals</link>
+  <description>XRP has yet to see any withdrawals from any of its spot ETF products despite the intensifying market volatility, suggesting that its institutional investors may be resilient.</description>
+  <pubDate>Sat, 05 Dec 2026 11:18:08 +0000</pubDate>
+    <dc:creator>Caroline Amosun</dc:creator>
+    <guid isPermaLink="true">https://u.today/xrp-etfs-maintain-eight-day-streak-of-zero-withdrawals</guid>
+    </item><item>
+  <title>XRP Ledger Strengthens Network Security With New 3.5.0 Software Release</title>
+  <link>https://u.today/xrp-ledger-strengthens-network-security-with-new-350-software-release</link>
+  <description>XRP Ledger releases version 3.5.0 with major security hardening and performance fixes.</description>
+  <pubDate>Sat, 05 Dec 2026 10:00:00 +0000</pubDate>
+    <dc:creator>Tomiwabold Olajide</dc:creator>
+    <guid isPermaLink="true">https://u.today/xrp-ledger-strengthens-network-security-with-new-350-software-release</guid>
+    </item><item>
+  <title>Binance's CZ Joins Elon Musk to Reaffirm Bitcoin Stance Despite Heavy Price Crash</title>
+  <link>https://u.today/binances-cz-joins-elon-musk-to-reaffirm-bitcoin-stance-despite-heavy-price-crash</link>
+  <description>Binance’s CZ and Elon Musk are still bullish on Bitcoin despite its intense price volatility, which saw it retest $41,000, sparking increased fear among traders. </description>
+  <pubDate>Sat, 05 Dec 2026 09:49:38 +0000</pubDate>
+    <dc:creator>Caroline Amosun</dc:creator>
+    <guid isPermaLink="true">https://u.today/binances-cz-joins-elon-musk-to-reaffirm-bitcoin-stance-despite-heavy-price-crash</guid>
+    </item><item>
+  <title>XRP Ledger's $3.2 Billion Tokenization Bull Run Continues Despite 25% XRP Slump</title>
+  <link>https://u.today/xrp-ledgers-32-billion-tokenization-bull-run-continues-despite-25-xrp-slump</link>
+  <description>XRP posted its worst November on record, yet tokenized assets on XRP Ledger grew nearly 15% in a month to $3.22 billion .</description>
+  <pubDate>Sat, 05 Dec 2026 04:00:00 +0000</pubDate>
+    <dc:creator>Gamza Khanzadaev</dc:creator>
+    <guid isPermaLink="true">https://u.today/xrp-ledgers-32-billion-tokenization-bull-run-continues-despite-25-xrp-slump</guid>
+    </item><item>
+  <title>+542 Billion Shiba Inu (SHIB) Added in 24 Hours: Market Does Not Calm Down</title>
+  <link>https://u.today/542-billion-shiba-inu-shib-added-in-24-hours-market-does-not-calm-down</link>
+  <description>Shiba Inu recorded 443 billion SHIB in exchange inflows over 24 hours, while net outflows reached 37 billion tokens and its price remained under pressure.</description>
+  <pubDate>Sat, 05 Dec 2026 03:00:00 +0000</pubDate>
+    <dc:creator>Arman Shirinyan</dc:creator>
+    <guid isPermaLink="true">https://u.today/542-billion-shiba-inu-shib-added-in-24-hours-market-does-not-calm-down</guid>
+    </item><item>
+  <title>Bitcoin (BTC): $80,000 or $35,000? What to Expect by End of December 2026</title>
+  <link>https://u.today/opinions/bitcoin-btc-80000-or-35000-what-to-expect-by-end-of-december-2026</link>
+  <description>Bitcoin enters the final weeks of 2026 under mounting pressure, as record ETF outflows, weakening demand and quantum-security concerns raise questions about whether the market can recover.</description>
+  <pubDate>Sat, 05 Dec 2026 00:01:00 +0000</pubDate>
+    <dc:creator>Arman Shirinyan</dc:creator>
+    <guid isPermaLink="true">https://u.today/opinions/bitcoin-btc-80000-or-35000-what-to-expect-by-end-of-december-2026</guid>
+    </item><item>
+  <title>Bitcoin No Longer $1 Trillion Asset</title>
+  <link>https://u.today/bitcoin-no-longer-1-trillion-asset</link>
+  <description>Bitcoin has fallen out of the trillion-dollar club for the first time since August 2024, with investor sentiment approaching historic lows.</description>
+  <pubDate>Fri, 04 Dec 2026 20:54:03 +0000</pubDate>
+    <dc:creator>Alex Dovbnya</dc:creator>
+    <guid isPermaLink="true">https://u.today/bitcoin-no-longer-1-trillion-asset</guid>
+    </item><item>
+  <title>Satoshi’s Bitcoin Is Ultimate Quantum Computing Test, Tether CEO Says</title>
+  <link>https://u.today/satoshis-bitcoin-is-ultimate-quantum-computing-test-tether-ceo-says</link>
+  <description>Tether CEO Paolo Ardoino wants Satoshi Nakamoto's Bitcoin fortune to remain untouched despite mounting quantum computing fears and Bitcoin's devastating price crash.</description>
+  <pubDate>Fri, 04 Dec 2026 18:58:32 +0000</pubDate>
+    <dc:creator>Alex Dovbnya</dc:creator>
+    <guid isPermaLink="true">https://u.today/satoshis-bitcoin-is-ultimate-quantum-computing-test-tether-ceo-says</guid>
+    </item><item>
+  <title>Jed McCaleb's Stellar (XLM) Just Landed the First SEC-Registered Sovereign Bond</title>
+  <link>https://u.today/jed-mccalebs-stellar-xlm-just-landed-the-first-sec-registered-sovereign-bond</link>
+  <description>The Marshall Islands' USDM1 becomes the first SEC-registered onchain sovereign bond, and Stellar already uses it for citizen UBI payouts.</description>
+  <pubDate>Fri, 04 Dec 2026 17:30:45 +0000</pubDate>
+    <dc:creator>Gamza Khanzadaev</dc:creator>
+    <guid isPermaLink="true">https://u.today/jed-mccalebs-stellar-xlm-just-landed-the-first-sec-registered-sovereign-bond</guid>
+    </item><item>
+  <title>Shiba Inu (SHIB) Clings to $2 Billion Floor: Four Things to Watch in December</title>
+  <link>https://u.today/shiba-inu-shib-clings-to-2-billion-floor-four-things-to-watch-in-december</link>
+  <description>Shiba Inu coin's $2 billion market cap faces a December test as holders track Kusama's return, Virtune's ETP inclusion and Fed rates.</description>
+  <pubDate>Fri, 04 Dec 2026 15:46:35 +0000</pubDate>
+    <dc:creator>Gamza Khanzadaev</dc:creator>
+    <guid isPermaLink="true">https://u.today/shiba-inu-shib-clings-to-2-billion-floor-four-things-to-watch-in-december</guid>
+    </item><item>
+  <title>Bitcoin Sees Biggest Capitulation Day Ever as Holders Suffer $4 Billion Losses</title>
+  <link>https://u.today/bitcoin-sees-biggest-capitulation-day-ever-as-holders-suffer-4-billion-losses</link>
+  <description>Bitcoin holders have recorded a massive $4 billion in realized losses on December 3, exceeding the previous record of $3.2 billion set in June 2022.</description>
+  <pubDate>Fri, 04 Dec 2026 15:46:18 +0000</pubDate>
+    <dc:creator>Caroline Amosun</dc:creator>
+    <guid isPermaLink="true">https://u.today/bitcoin-sees-biggest-capitulation-day-ever-as-holders-suffer-4-billion-losses</guid>
+    </item><item>
+  <title>Just 35 XRP? Ripple-Backed Evernorth Reveals Surprising Shift in XRPL Activity</title>
+  <link>https://u.today/just-35-xrp-ripple-backed-evernorth-reveals-surprising-shift-in-xrpl-activity</link>
+  <description>Average swap size rose nearly six times with a clear shift playing out on the XRP Ledger.</description>
+  <pubDate>Fri, 04 Dec 2026 14:45:19 +0000</pubDate>
+    <dc:creator>Tomiwabold Olajide</dc:creator>
+    <guid isPermaLink="true">https://u.today/just-35-xrp-ripple-backed-evernorth-reveals-surprising-shift-in-xrpl-activity</guid>
+    </item><item>
+  <title>Top Economist: Bitcoin’s Digital Gold Narrative Takes Another Hit</title>
+  <link>https://u.today/top-economist-bitcoins-digital-gold-narrative-takes-another-hit</link>
+  <description>Prominent economist Robin Brooks argues that Bitcoin’s latest crash has exposed its weakness as a hedge against currency debasement.</description>
+  <pubDate>Fri, 04 Dec 2026 14:21:33 +0000</pubDate>
+    <dc:creator>Alex Dovbnya</dc:creator>
+    <guid isPermaLink="true">https://u.today/top-economist-bitcoins-digital-gold-narrative-takes-another-hit</guid>
+    </item><item>
+  <title>'Bitcoin Is Fine': $1 Million BTC Advocate Samson Mow Says as Market Crash Hits $1.46 Billion</title>
+  <link>https://u.today/bitcoin-is-fine-1-million-btc-advocate-samson-mow-says-as-market-crash-hits-146-billion</link>
+  <description>Jan3 CEO Samson Mow separates facts from market panic, saying Bitcoin faces no immediate threat.</description>
+  <pubDate>Fri, 04 Dec 2026 13:50:41 +0000</pubDate>
+    <dc:creator>Tomiwabold Olajide</dc:creator>
+    <guid isPermaLink="true">https://u.today/bitcoin-is-fine-1-million-btc-advocate-samson-mow-says-as-market-crash-hits-146-billion</guid>
+    </item><item>
+  <title>Bitcoin, XRP Follow 4-Year Cycle Script With Security 'Black Swan': Main Crypto News This Morning</title>
+  <link>https://u.today/bitcoin-xrp-follow-4-year-cycle-script-with-security-black-swan-main-crypto-news-this-morning</link>
+  <description>Main crypto news this morning, Dec. 4: Quantum warning drags Bitcoin to $50,050 and XRP to $0.81 as Ripple moves deadline to 2027.</description>
+  <pubDate>Fri, 04 Dec 2026 13:40:45 +0000</pubDate>
+    <dc:creator>Gamza Khanzadaev</dc:creator>
+    <guid isPermaLink="true">https://u.today/bitcoin-xrp-follow-4-year-cycle-script-with-security-black-swan-main-crypto-news-this-morning</guid>
+    </item><item>
+  <title>XRP Posts First ETF Inflow of December Despite Price Crash</title>
+  <link>https://u.today/xrp-posts-first-etf-inflow-of-december-despite-price-crash</link>
+  <description>The XRP ETF market has finally seen active participation this month, as it has just recorded its first influx of capital this November.</description>
+  <pubDate>Fri, 04 Dec 2026 11:34:00 +0000</pubDate>
+    <dc:creator>Caroline Amosun</dc:creator>
+    <guid isPermaLink="true">https://u.today/xrp-posts-first-etf-inflow-of-december-despite-price-crash</guid>
+    </item><item>
+  <title>Shiba Inu: Shytoshi Kusama Breaks 204-Day Silence With X Update 'Reaching Out to Key Players'</title>
+  <link>https://u.today/shiba-inu-shytoshi-kusama-breaks-204-day-silence-with-x-update-reaching-out-to-key-players</link>
+  <description>Shiba Inu lead ambassador Shytoshi Kusama makes surprise return to X after more than six months of absence.</description>
+  <pubDate>Fri, 04 Dec 2026 10:55:38 +0000</pubDate>
+    <dc:creator>Tomiwabold Olajide</dc:creator>
+    <guid isPermaLink="true">https://u.today/shiba-inu-shytoshi-kusama-breaks-204-day-silence-with-x-update-reaching-out-to-key-players</guid>
+    </item><item>
+  <title>Vitalik Buterin Unveils EIP-8288: Breakthrough for Ethereum Privacy Scaling</title>
+  <link>https://u.today/vitalik-buterin-unveils-eip-8288-breakthrough-for-ethereum-privacy-scaling</link>
+  <description>Vitalik Buterin has outlined how EIP-8288 could make Ethereum privacy technologies significantly cheaper by allowing multiple cryptographic checks to be verified together.</description>
+  <pubDate>Fri, 04 Dec 2026 10:45:00 +0000</pubDate>
+    <dc:creator>Arman Shirinyan</dc:creator>
+    <guid isPermaLink="true">https://u.today/vitalik-buterin-unveils-eip-8288-breakthrough-for-ethereum-privacy-scaling</guid>
+    </item><item>
+  <title>XRP Ledger Secures 584% Spike: First Time in 300 Days</title>
+  <link>https://u.today/xrp-ledger-secures-584-spike-first-time-in-300-days</link>
+  <description>XRP Ledger payments volume has surged 584% amid a market-wide sell-off, but the spike appears to reflect large-holder activity and risk reduction rather than a meaningful increase in network adoption.</description>
+  <pubDate>Fri, 04 Dec 2026 09:55:00 +0000</pubDate>
+    <dc:creator>Arman Shirinyan</dc:creator>
+    <guid isPermaLink="true">https://u.today/xrp-ledger-secures-584-spike-first-time-in-300-days</guid>
+    </item><item>
+  <title>Trader Behind 700% XRP Call Shares $200,000 Bitcoin Target</title>
+  <link>https://u.today/trader-behind-700-xrp-call-shares-200000-bitcoin-target</link>
+  <description>DonAlt calls it 'do or die' as Bitcoin drops to $51,000 and sets a long-term target of $250,000.</description>
+  <pubDate>Fri, 04 Dec 2026 09:25:10 +0000</pubDate>
+    <dc:creator>Gamza Khanzadaev</dc:creator>
+    <guid isPermaLink="true">https://u.today/trader-behind-700-xrp-call-shares-200000-bitcoin-target</guid>
+    </item><item>
+  <title>Near Protocol (NEAR) Price Goes Up Despite Worst Market Crash Since FTX: What to Expect Next?</title>
+  <link>https://u.today/near-protocol-near-price-goes-up-despite-worst-market-crash-since-ftx-what-to-expect-next</link>
+  <description>NEAR Protocol surged 12% on December 3 while the broader crypto market sold off, with its post-quantum security roadmap potentially attracting investor attention despite significant technical resistance.</description>
+  <pubDate>Fri, 04 Dec 2026 08:24:00 +0000</pubDate>
+    <dc:creator>Arman Shirinyan</dc:creator>
+    <guid isPermaLink="true">https://u.today/near-protocol-near-price-goes-up-despite-worst-market-crash-since-ftx-what-to-expect-next</guid>
+    </item><item>
+  <title>Elon Musk: Bitcoin's Long-Term Future Is Good</title>
+  <link>https://u.today/elon-musk-bitcoins-long-term-future-is-good</link>
+  <description>Tesla CEO Elon Musk remains bullish on Bitcoin’s long-term prospects despite a devastating market sell-off fueled by fears of AI and quantum computing breakthroughs.</description>
+  <pubDate>Fri, 04 Dec 2026 06:43:21 +0000</pubDate>
+    <dc:creator>Alex Dovbnya</dc:creator>
+    <guid isPermaLink="true">https://u.today/elon-musk-bitcoins-long-term-future-is-good</guid>
+    </item><item>
+  <title>Ripple CEO Accelerates Push to Make XRP Quantum-Safe</title>
+  <link>https://u.today/ripple-ceo-accelerates-push-to-make-xrp-quantum-safe</link>
+  <description>Ripple is accelerating its push to make XRP quantum-safe, with CEO Brad Garlinghouse declaring that the company's original 2028 target is no longer soon enough.</description>
+  <pubDate>Fri, 04 Dec 2026 05:22:15 +0000</pubDate>
+    <dc:creator>Alex Dovbnya</dc:creator>
+    <guid isPermaLink="true">https://u.today/ripple-ceo-accelerates-push-to-make-xrp-quantum-safe</guid>
+    </item><item>
+  <title>Zcash (ZEC), Monero (XMR) and Stellar (XLM) Price Analysis for December 4: December Starts Off on the Wrong Foot</title>
+  <link>https://u.today/price-analysis/zcash-zec-monero-xmr-and-stellar-xlm-price-analysis-for-december-4-december-starts-off-on-the-wrong</link>
+  <description>Bitcoin’s continued decline is putting pressure on privacy-focused cryptocurrencies and major altcoins, while weakening technical indicators contrast with ongoing fundamental developments across Zcash, Monero and Stellar.</description>
+  <pubDate>Fri, 04 Dec 2026 00:01:00 +0000</pubDate>
+    <dc:creator>Arman Shirinyan</dc:creator>
+    <guid isPermaLink="true">https://u.today/price-analysis/zcash-zec-monero-xmr-and-stellar-xlm-price-analysis-for-december-4-december-starts-off-on-the-wrong</guid>
+    </item><item>
+  <title>Billionaire Cuban: 'Bitcoin Has Lost Its Way'</title>
+  <link>https://u.today/billionaire-cuban-bitcoin-has-lost-its-way</link>
+  <description>Billionaire Mark Cuban believes Bitcoin and the broader crypto industry have squandered their enormous technological potential, but he still holds millions in digital assets.</description>
+  <pubDate>Thu, 03 Dec 2026 21:02:30 +0000</pubDate>
+    <dc:creator>Alex Dovbnya</dc:creator>
+    <guid isPermaLink="true">https://u.today/billionaire-cuban-bitcoin-has-lost-its-way</guid>
+    </item><item>
+  <title>Ethereum Crushing Bitcoin (BTC) Amid Relentless Sell-Off</title>
+  <link>https://u.today/ethereum-crushing-bitcoin-btc-amid-relentless-sell-off</link>
+  <description>Ethereum is significantly outperforming Bitcoin amid a brutal market sell-off, with BitMine attributing its relative strength to proactive preparations for emerging cryptographic threats.</description>
+  <pubDate>Thu, 03 Dec 2026 18:25:11 +0000</pubDate>
+    <dc:creator>Alex Dovbnya</dc:creator>
+    <guid isPermaLink="true">https://u.today/ethereum-crushing-bitcoin-btc-amid-relentless-sell-off</guid>
+    </item><item>
+  <title>XRP Just Printed the Same Bollinger Squeeze That Preceded a 240-Day Stalemate</title>
+  <link>https://u.today/xrp-just-printed-the-same-bollinger-squeeze-that-preceded-a-240-day-stalemate</link>
+  <description>XRP’s daily Bollinger Bands have compressed into a tight $0.895–$0.984 range, echoing the low-volatility setup behind a past 240-day sideways cycle.</description>
+  <pubDate>Thu, 03 Dec 2026 17:16:50 +0000</pubDate>
+    <dc:creator>Gamza Khanzadaev</dc:creator>
+    <guid isPermaLink="true">https://u.today/xrp-just-printed-the-same-bollinger-squeeze-that-preceded-a-240-day-stalemate</guid>
+    </item><item>
+  <title>'Crypto Is Fighting the Fed': Solana Co-Founder Calls Panic an Opportunity for Upgrades</title>
+  <link>https://u.today/crypto-is-fighting-the-fed-solana-co-founder-calls-panic-an-opportunity-for-upgrades</link>
+  <description>Following U.S. AI security warnings and Cloudflare's 2027 timeline shift, Anatoly Yakovenko urges crypto custodians to accelerate key custody upgrades.</description>
+  <pubDate>Thu, 03 Dec 2026 16:26:10 +0000</pubDate>
+    <dc:creator>Gamza Khanzadaev</dc:creator>
+    <guid isPermaLink="true">https://u.today/crypto-is-fighting-the-fed-solana-co-founder-calls-panic-an-opportunity-for-upgrades</guid>
+    </item><item>
+  <title>Ethereum Foundation Sells Over $4 Million of Ethereum as Price Retests $1500</title>
+  <link>https://u.today/ethereum-foundation-sells-over-4-million-of-ethereum-as-price-retests-1500</link>
+  <description>Ethereum Foundation reacts to sudden market crash with heavy token sell-off, dumping another 2,800 ETH as price drops massively.</description>
+  <pubDate>Thu, 03 Dec 2026 15:54:18 +0000</pubDate>
+    <dc:creator>Caroline Amosun</dc:creator>
+    <guid isPermaLink="true">https://u.today/ethereum-foundation-sells-over-4-million-of-ethereum-as-price-retests-1500</guid>
+    </item><item>
+  <title>Tim Draper Sees Bitcoin Buying Opportunity Amid Quantum Panic</title>
+  <link>https://u.today/tim-draper-sees-bitcoin-buying-opportunity-amid-quantum-panic</link>
+  <description>Billionaire Tim Draper sees a potential Bitcoin buying opportunity as mounting cryptographic fears push the cryptocurrency toward its worst day since the FTX collapse. </description>
+  <pubDate>Thu, 03 Dec 2026 14:13:52 +0000</pubDate>
+    <dc:creator>Alex Dovbnya</dc:creator>
+    <guid isPermaLink="true">https://u.today/tim-draper-sees-bitcoin-buying-opportunity-amid-quantum-panic</guid>
+    </item><item>
+  <title>Main XRP News: Ripple Moves Fast on New Crisis Plan; Price Echoes 2024; $2.58 Billion RWA Surge</title>
+  <link>https://u.today/main-xrp-news-ripple-moves-fast-on-new-crisis-plan-price-echoes-2024-258-billion-rwa-surge</link>
+  <description>Main XRP news, Dec. 3: Ripple fast-tracks quantum plan after NSA warning, XRP hits lowest price since 2024, $2.58 billion energy token tops XRPL.</description>
+  <pubDate>Thu, 03 Dec 2026 13:30:15 +0000</pubDate>
+    <dc:creator>Gamza Khanzadaev</dc:creator>
+    <guid isPermaLink="true">https://u.today/main-xrp-news-ripple-moves-fast-on-new-crisis-plan-price-echoes-2024-258-billion-rwa-surge</guid>
+    </item><item>
+  <title>SHIB Lands New ETP Listing as Swedish Asset Manager Broadens Crypto Portfolio</title>
+  <link>https://u.today/shib-lands-new-etp-listing-as-swedish-asset-manager-broadens-crypto-portfolio</link>
+  <description>Shiba Inu expands footprint with new ETP listing by Swedish digital asset manager.</description>
+  <pubDate>Thu, 03 Dec 2026 13:00:00 +0000</pubDate>
+    <dc:creator>Tomiwabold Olajide</dc:creator>
+    <guid isPermaLink="true">https://u.today/shib-lands-new-etp-listing-as-swedish-asset-manager-broadens-crypto-portfolio</guid>
+    </item><item>
+  <title>Shiba Inu (SHIB) Key Exchange Metric Goes Berserk, Up 132% Amid Market Downturn</title>
+  <link>https://u.today/shiba-inu-shib-key-exchange-metric-goes-berserk-up-132-amid-market-downturn</link>
+  <description>SHIB's seven-day average exchange inflow has surged 132%, but the token is showing relative resilience as substantial outflows suggest that buyers are still absorbing some of the incoming supply.</description>
+  <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
+    <dc:creator>Arman Shirinyan</dc:creator>
+    <guid isPermaLink="true">https://u.today/shiba-inu-shib-key-exchange-metric-goes-berserk-up-132-amid-market-downturn</guid>
+    </item><item>
+  <title>Satoshi-Era Bitcoin Wallets With Millions in BTC Come Alive as Price Retests $52,000</title>
+  <link>https://u.today/satoshi-era-bitcoin-wallets-with-millions-in-btc-come-alive-as-price-retests-52000</link>
+  <description>Millions in long-dormant Bitcoin tokens have suddenly moved again after about 17 years of dormancy, stirring panic across the crypto market.</description>
+  <pubDate>Thu, 03 Dec 2026 11:30:02 +0000</pubDate>
+    <dc:creator>Caroline Amosun</dc:creator>
+    <guid isPermaLink="true">https://u.today/satoshi-era-bitcoin-wallets-with-millions-in-btc-come-alive-as-price-retests-52000</guid>
+    </item><item>
+  <title>Major Korean Crypto Exchange Issues Caution on ApeCoin (APE) Following 30% Price Crash</title>
+  <link>https://u.today/major-korean-crypto-exchange-issues-caution-on-apecoin-ape-following-30-price-crash</link>
+  <description>ApeCoin and the APE/BTC pair have been flagged with a warning, with deposits and withdrawals already suspended.</description>
+  <pubDate>Thu, 03 Dec 2026 10:10:13 +0000</pubDate>
+    <dc:creator>Tomiwabold Olajide</dc:creator>
+    <guid isPermaLink="true">https://u.today/major-korean-crypto-exchange-issues-caution-on-apecoin-ape-following-30-price-crash</guid>
+    </item><item>
+  <title>Will Near Protocol (NEAR) Roadmap Be Fast Enough to Protect Existing Accounts?</title>
+  <link>https://u.today/will-near-protocol-near-roadmap-be-fast-enough-to-protect-existing-accounts</link>
+  <description>The growing debate over quantum-resistant cryptography is putting blockchain security roadmaps under scrutiny, with NEAR Protocol facing a transition deadline in the second half of 2027.</description>
+  <pubDate>Thu, 03 Dec 2026 10:00:00 +0000</pubDate>
+    <dc:creator>Arman Shirinyan</dc:creator>
+    <guid isPermaLink="true">https://u.today/will-near-protocol-near-roadmap-be-fast-enough-to-protect-existing-accounts</guid>
+    </item><item>
+  <title>Is Shiba Inu (SHIB) Oversold at 2021 Prices? RSI and Exchange Data Disagree</title>
+  <link>https://u.today/is-shiba-inu-shib-oversold-at-2021-prices-rsi-and-exchange-data-disagree</link>
+  <description>One SHIB indicator says the worst may be over, while 222 billion tokens heading to exchanges suggest otherwise.</description>
+  <pubDate>Thu, 03 Dec 2026 09:34:05 +0000</pubDate>
+    <dc:creator>Gamza Khanzadaev</dc:creator>
+    <guid isPermaLink="true">https://u.today/is-shiba-inu-shib-oversold-at-2021-prices-rsi-and-exchange-data-disagree</guid>
+    </item><item>
+  <title>Musk: Your Bitcoin (BTC) Is Safe (for Now)</title>
+  <link>https://u.today/musk-your-bitcoin-btc-is-safe-for-now</link>
+  <description>Tesla CEO Elon Musk has reassured Bitcoin holders amid mounting fears of an AI-driven cryptographic breakthrough, but his reassurance comes with a caveat.</description>
+  <pubDate>Thu, 03 Dec 2026 06:45:30 +0000</pubDate>
+    <dc:creator>Alex Dovbnya</dc:creator>
+    <guid isPermaLink="true">https://u.today/musk-your-bitcoin-btc-is-safe-for-now</guid>
+    </item><item>
+  <title>Ethereum's Buterin Blasts 'Toxic Social Game' in Cryptography</title>
+  <link>https://u.today/ethereums-buterin-blasts-toxic-social-game-in-cryptography</link>
+  <description>Ethereum co-founder Vitalik Buterin has slammed the secrecy surrounding recent cryptographic breakthroughs, arguing that vague announcements and selective leaks are undermining open scientific research.</description>
+  <pubDate>Thu, 03 Dec 2026 05:23:50 +0000</pubDate>
+    <dc:creator>Alex Dovbnya</dc:creator>
+    <guid isPermaLink="true">https://u.today/ethereums-buterin-blasts-toxic-social-game-in-cryptography</guid>
+    </item><item>
+  <title>RLUSD Could Become More Important Than XRP Itself: Overview of XRP's New Institutional Strategy</title>
+  <link>https://u.today/opinions/rlusd-could-become-more-important-than-xrp-itself-overview-of-xrps-new-institutional-strategy</link>
+  <description>Ripple's growing institutional ambitions are putting RLUSD in a position to challenge XRP's central role in the company's ecosystem, raising questions about which asset stands to benefit most from its expansion.</description>
+  <pubDate>Thu, 03 Dec 2026 00:01:00 +0000</pubDate>
+    <dc:creator>Arman Shirinyan</dc:creator>
+    <guid isPermaLink="true">https://u.today/opinions/rlusd-could-become-more-important-than-xrp-itself-overview-of-xrps-new-institutional-strategy</guid>
+    </item><item>
+  <title>Bitcoin Legend Adam Back Challenges NSA's Urgent Quantum Warning</title>
+  <link>https://u.today/bitcoin-legend-adam-back-challenges-nsas-urgent-quantum-warning</link>
+  <description>Bitcoin pioneer Adam Back has challenged the NSA's urgent push for quantum-resistant cryptography, warning that some of the proposed safeguards could harbor vulnerabilities of their own.</description>
+  <pubDate>Wed, 02 Dec 2026 19:54:40 +0000</pubDate>
+    <dc:creator>Alex Dovbnya</dc:creator>
+    <guid isPermaLink="true">https://u.today/bitcoin-legend-adam-back-challenges-nsas-urgent-quantum-warning</guid>
+    </item><item>
+  <title>Bitcoin Without Internet? Ripple Veteran Explains What's Really Being Transferred</title>
+  <link>https://u.today/bitcoin-without-internet-ripple-veteran-explains-whats-really-being-transferred</link>
+  <description>Ripple veteran David Schwartz has explained how Bitcoin can seemingly be transferred without internet access, shedding light on the technology behind offline payments and its potential risks.</description>
+  <pubDate>Wed, 02 Dec 2026 18:13:15 +0000</pubDate>
+    <dc:creator>Alex Dovbnya</dc:creator>
+    <guid isPermaLink="true">https://u.today/bitcoin-without-internet-ripple-veteran-explains-whats-really-being-transferred</guid>
+    </item><item>
+  <title>Crypto ATM Ban Urged by Ohio Attorney General </title>
+  <link>https://u.today/crypto-atm-ban-urged-by-ohio-attorney-general</link>
+  <description>Ohio could become the latest U.S. state to ban cryptocurrency ATMs as Attorney General Andy Wilson calls for tougher action against mounting kiosk-related fraud.</description>
+  <pubDate>Wed, 02 Dec 2026 16:08:50 +0000</pubDate>
+    <dc:creator>Alex Dovbnya</dc:creator>
+    <guid isPermaLink="true">https://u.today/crypto-atm-ban-urged-by-ohio-attorney-general</guid>
+    </item><item>
+  <title>Stellar (XLM) Beats Rivals With $1 Billion Tokenized Fund Gain</title>
+  <link>https://u.today/stellar-xlm-beats-rivals-with-1-billion-tokenized-fund-gain</link>
+  <description>Stellar (XLM) beat Injective and BNB Chain with a $1 billion tokenized fund gain in 30 days, ahead of DTCC's planned arrival on the network in 2027.</description>
+  <pubDate>Wed, 02 Dec 2026 16:08:30 +0000</pubDate>
+    <dc:creator>Gamza Khanzadaev</dc:creator>
+    <guid isPermaLink="true">https://u.today/stellar-xlm-beats-rivals-with-1-billion-tokenized-fund-gain</guid>
+    </item><item>
+  <title>Metaplanet Concludes 2,100 Bitcoin (BTC) Investment to Launch Superplanet on Nasdaq</title>
+  <link>https://u.today/metaplanet-concludes-2100-bitcoin-btc-investment-to-launch-superplanet-on-nasdaq</link>
+  <description>Metaplanet seeks to bring its Bitcoin treasury strategy to the U.S. through a major investment of over 2,100 BTC with Super League.</description>
+  <pubDate>Wed, 02 Dec 2026 15:52:05 +0000</pubDate>
+    <dc:creator>Caroline Amosun</dc:creator>
+    <guid isPermaLink="true">https://u.today/metaplanet-concludes-2100-bitcoin-btc-investment-to-launch-superplanet-on-nasdaq</guid>
+    </item><item>
+  <title>'Finally a Real World Use Case': VanEck Crypto Research Head Mocks XRP Subway Wrap</title>
+  <link>https://u.today/finally-a-real-world-use-case-vaneck-crypto-research-head-mocks-xrp-subway-wrap</link>
+  <description>After passing on a U.S. spot XRP ETF, VanEck's Matthew Sigel mocked a wrapped New York subway train as the token's real-world use case.</description>
+  <pubDate>Wed, 02 Dec 2026 15:02:05 +0000</pubDate>
+    <dc:creator>Gamza Khanzadaev</dc:creator>
+    <guid isPermaLink="true">https://u.today/finally-a-real-world-use-case-vaneck-crypto-research-head-mocks-xrp-subway-wrap</guid>
+    </item><item>
+  <title>XRP Whales Maintain 95% Transfer Dominance as Transactions Attain 203 Million</title>
+  <link>https://u.today/xrp-whales-maintain-95-transfer-dominance-as-transactions-attain-203-million</link>
+  <description>Accounts moving at least 1 million XRP accounted for 95% of the total XRP transferred.</description>
+  <pubDate>Wed, 02 Dec 2026 13:25:09 +0000</pubDate>
+    <dc:creator>Tomiwabold Olajide</dc:creator>
+    <guid isPermaLink="true">https://u.today/xrp-whales-maintain-95-transfer-dominance-as-transactions-attain-203-million</guid>
+    </item><item>
+  <title>Bitcoin and Gold's 'Poor' Performance Explained in One Fidelity Chart</title>
+  <link>https://u.today/bitcoin-and-golds-poor-performance-explained-in-one-fidelity-chart</link>
+  <description>A 50-day correlation chart from Fidelity shows why Bitcoin and gold failed to hedge November's stock selloff .</description>
+  <pubDate>Wed, 02 Dec 2026 13:07:10 +0000</pubDate>
+    <dc:creator>Gamza Khanzadaev</dc:creator>
+    <guid isPermaLink="true">https://u.today/bitcoin-and-golds-poor-performance-explained-in-one-fidelity-chart</guid>
+    </item><item>
+  <title>30.8 Billion XRP Left: When Will Ripple's Escrow Finally Run Out?</title>
+  <link>https://u.today/308-billion-xrp-left-when-will-ripples-escrow-finally-run-out</link>
+  <description>Ripple's final 2026 unlock left 30.8 billion XRP in 97 escrow contracts, and each re-lock moves the last unlock further out.</description>
+  <pubDate>Wed, 02 Dec 2026 12:32:10 +0000</pubDate>
+    <dc:creator>Gamza Khanzadaev</dc:creator>
+    <guid isPermaLink="true">https://u.today/308-billion-xrp-left-when-will-ripples-escrow-finally-run-out</guid>
+    </item><item>
+  <title>‘Rich Dad Poor Dad’ Author Predicts Bigger Bitcoin Crash Ahead</title>
+  <link>https://u.today/rich-dad-poor-dad-author-predicts-bigger-bitcoin-crash-ahead</link>
+  <description>Robert Kiyosaki warns of a greater depression as he predicts a bigger crisis across the global financial markets, pointing out that Bitcoin’s crash has only begun. </description>
+  <pubDate>Wed, 02 Dec 2026 11:48:55 +0000</pubDate>
+    <dc:creator>Caroline Amosun</dc:creator>
+    <guid isPermaLink="true">https://u.today/rich-dad-poor-dad-author-predicts-bigger-bitcoin-crash-ahead</guid>
+    </item><item>
+  <title>'Protect Your LTC': Litecoin Wallet Warning Issued Amid High-Severity Vulnerability Exploit</title>
+  <link>https://u.today/protect-your-ltc-litecoin-wallet-warning-issued-amid-high-severity-vulnerability-exploit</link>
+  <description>Critical Electrum-LTC wallet bug exposes Litecoin users to transaction hijacking.</description>
+  <pubDate>Wed, 02 Dec 2026 10:30:43 +0000</pubDate>
+    <dc:creator>Tomiwabold Olajide</dc:creator>
+    <guid isPermaLink="true">https://u.today/protect-your-ltc-litecoin-wallet-warning-issued-amid-high-severity-vulnerability-exploit</guid>
+    </item><item>
+  <title>Flop Testnet Faucet Gets Big Upgrade With Higher Daily Limits and Two Claim Pools</title>
+  <link>https://u.today/flop-testnet-faucet-gets-big-upgrade-with-higher-daily-limits-and-two-claim-pools</link>
+  <description>Flop Network has announced a series of Testnet changes, including higher daily faucet limits and separate claim pools for new and returning wallets.</description>
+  <pubDate>Wed, 02 Dec 2026 10:10:00 +0000</pubDate>
+    <dc:creator>Arman Shirinyan</dc:creator>
+    <guid isPermaLink="true">https://u.today/flop-testnet-faucet-gets-big-upgrade-with-higher-daily-limits-and-two-claim-pools</guid>
+    </item><item>
+  <title>Is Shiba Inu (SHIB) Perfectly Balanced? Exchange Inflows and Outflows Reach Equilibrium</title>
+  <link>https://u.today/is-shiba-inu-shib-perfectly-balanced-exchange-inflows-and-outflows-reach-equilibrium</link>
+  <description>Shiba Inu's exchange inflows and outflows have nearly equalized, but the apparent balance has yet to translate into a meaningful price recovery.</description>
+  <pubDate>Wed, 02 Dec 2026 10:05:00 +0000</pubDate>
+    <dc:creator>Arman Shirinyan</dc:creator>
+    <guid isPermaLink="true">https://u.today/is-shiba-inu-shib-perfectly-balanced-exchange-inflows-and-outflows-reach-equilibrium</guid>
+    </item><item>
+  <title>Dogecoin Creator Flags 2015-Style Lull as Bitcoin Fails to Hold $61,000</title>
+  <link>https://u.today/dogecoin-creator-flags-2015-style-lull-as-bitcoin-fails-to-hold-61000</link>
+  <description>Billy Markus calls Bitcoin's failed bounce "short lived hope" as record November outflows hit spot ETFs and crypto fades from social feeds.</description>
+  <pubDate>Wed, 02 Dec 2026 09:06:45 +0000</pubDate>
+    <dc:creator>Gamza Khanzadaev</dc:creator>
+    <guid isPermaLink="true">https://u.today/dogecoin-creator-flags-2015-style-lull-as-bitcoin-fails-to-hold-61000</guid>
+    </item><item>
+  <title>What Happened With Warren Buffett's Crypto He Received 6 Years Ago?</title>
+  <link>https://u.today/what-happened-with-warren-buffetts-crypto-he-received-6-years-ago</link>
+  <description>Six years after Justin Sun reportedly gifted Warren Buffett one Bitcoin and 1.9 million TRX, the fate of the cryptocurrency remains uncertain following the legendary investor’s death.</description>
+  <pubDate>Wed, 02 Dec 2026 08:05:00 +0000</pubDate>
+    <dc:creator>Arman Shirinyan</dc:creator>
+    <guid isPermaLink="true">https://u.today/what-happened-with-warren-buffetts-crypto-he-received-6-years-ago</guid>
+    </item><item>
+  <title>Ethereum Foundation Says ETH Is Ready for Quantum-AI Challenge</title>
+  <link>https://u.today/ethereum-foundation-says-eth-is-ready-for-quantum-ai-challenge</link>
+  <description>The Ethereum Foundation has expressed confidence in Ethereum's ability to tackle emerging AI and quantum computing threats, citing the blockchain's ties to some of the world's leading cryptographers.</description>
+  <pubDate>Wed, 02 Dec 2026 07:31:53 +0000</pubDate>
+    <dc:creator>Alex Dovbnya</dc:creator>
+    <guid isPermaLink="true">https://u.today/ethereum-foundation-says-eth-is-ready-for-quantum-ai-challenge</guid>
+    </item><item>
+  <title>XRP Hits Five-Week High in Profit-Taking as Price Stabilizes</title>
+  <link>https://u.today/xrp-hits-five-week-high-in-profit-taking-as-price-stabilizes</link>
+  <description>XRP has kicked off December with a five-week high in profit-taking, potentially hampering its recovery following a disastrous November that saw the cryptocurrency lose roughly a quarter of its value.</description>
+  <pubDate>Wed, 02 Dec 2026 06:01:20 +0000</pubDate>
+    <dc:creator>Alex Dovbnya</dc:creator>
+    <guid isPermaLink="true">https://u.today/xrp-hits-five-week-high-in-profit-taking-as-price-stabilizes</guid>
+    </item><item>
+  <title>Zcash (ZEC), Hyperliquid (HYPE) and Cardano (ADA) Price Analysis for December 2: Unexpected Surge on the Market</title>
+  <link>https://u.today/price-analysis/zcash-zec-hyperliquid-hype-and-cardano-ada-price-analysis-for-december-2-unexpected-surge-on-the</link>
+  <description>Zcash and Hyperliquid are testing key recovery levels after sharp rebounds, while Cardano remains one of the weakest of the three assets as declining volume and overhead moving averages limit its upside.</description>
+  <pubDate>Wed, 02 Dec 2026 00:01:00 +0000</pubDate>
+    <dc:creator>Arman Shirinyan</dc:creator>
+    <guid isPermaLink="true">https://u.today/price-analysis/zcash-zec-hyperliquid-hype-and-cardano-ada-price-analysis-for-december-2-unexpected-surge-on-the</guid>
+    </item><item>
+  <title>Ripple Withdraws Support for Major XRP Ledger Lending Amendments</title>
+  <link>https://u.today/ripple-withdraws-support-for-major-xrp-ledger-lending-amendments</link>
+  <description>Ripple has withdrawn its support for two major XRP Ledger lending amendments after issues were discovered during formal verification.  </description>
+  <pubDate>Tue, 01 Dec 2026 20:25:52 +0000</pubDate>
+    <dc:creator>Alex Dovbnya</dc:creator>
+    <guid isPermaLink="true">https://u.today/ripple-withdraws-support-for-major-xrp-ledger-lending-amendments</guid>
+    </item><item>
+  <title>Winklevoss Brothers Go All-In on Zcash Mining</title>
+  <link>https://u.today/winklevoss-brothers-go-all-in-on-zcash-mining</link>
+  <description>Gemini co-founder Tyler Winklevoss says his firm is going "all-in" on Zcash mining after Winklevoss-backed Cypherpunk Technologies acquired a 15 MW data center in Tennessee for $7.95 million.</description>
+  <pubDate>Tue, 01 Dec 2026 19:02:32 +0000</pubDate>
+    <dc:creator>Alex Dovbnya</dc:creator>
+    <guid isPermaLink="true">https://u.today/winklevoss-brothers-go-all-in-on-zcash-mining</guid>
+    </item><item>
+  <title>Bitcoin (BTC) Sits Out the Stock Rally: Wintermute Says Two Things Are Missing</title>
+  <link>https://u.today/bitcoin-btc-sits-out-the-stock-rally-wintermute-says-two-things-are-missing</link>
+  <description>Wintermute warns Bitcoin could chop near $60,000 until fresh leverage and spot buyers return, even as U.S. stocks rebound.</description>
+  <pubDate>Tue, 01 Dec 2026 15:50:20 +0000</pubDate>
+    <dc:creator>Gamza Khanzadaev</dc:creator>
+    <guid isPermaLink="true">https://u.today/bitcoin-btc-sits-out-the-stock-rally-wintermute-says-two-things-are-missing</guid>
+    </item><item>
+  <title>H100 Unveils New Bitcoin Strategy</title>
+  <link>https://u.today/h100-unveils-new-bitcoin-strategy</link>
+  <description>Swedish Bitcoin treasury firm H100 has unveiled a new strategy that will allow it to actively deploy up to 500 BTC to generate additional returns while maintaining a long-term reserve of at least 3,000 BTC.</description>
+  <pubDate>Tue, 01 Dec 2026 15:42:43 +0000</pubDate>
+    <dc:creator>Alex Dovbnya</dc:creator>
+    <guid isPermaLink="true">https://u.today/h100-unveils-new-bitcoin-strategy</guid>
+    </item><item>
+  <title>Dogecoin (DOGE) OI Rebounds as Price Moves to a Strong December Start</title>
+  <link>https://u.today/dogecoin-doge-oi-rebounds-as-price-moves-to-a-strong-december-start</link>
+  <description>Dogecoin sees rising futures activity as traders begin to regain confidence in the asset after several months of extreme volatility.</description>
+  <pubDate>Tue, 01 Dec 2026 15:39:54 +0000</pubDate>
+    <dc:creator>Caroline Amosun</dc:creator>
+    <guid isPermaLink="true">https://u.today/dogecoin-doge-oi-rebounds-as-price-moves-to-a-strong-december-start</guid>
+    </item><item>
+  <title>Solana Price Before 2027? 34% of Traders Bet on $60 Potential</title>
+  <link>https://u.today/solana-price-before-2027-34-of-traders-bet-on-60-potential</link>
+  <description>Solana traders price In 34% chance of a drop to $60 before 2027.</description>
+  <pubDate>Tue, 01 Dec 2026 15:30:00 +0000</pubDate>
+    <dc:creator>Tomiwabold Olajide</dc:creator>
+    <guid isPermaLink="true">https://u.today/solana-price-before-2027-34-of-traders-bet-on-60-potential</guid>
+    </item><item>
+  <title>BNB Chain Reaches $6.48 Billion in RWA as Stellar (XLM) and XRP Ledger Grow Even Faster</title>
+  <link>https://u.today/bnb-chain-reaches-648-billion-in-rwa-as-stellar-xlm-and-xrp-ledger-grow-even-faster</link>
+  <description>BNB Chain, XRP Ledger and Stellar drew the most RWA inflows this year, between $4.2 billion and $4.5 billion each.</description>
+  <pubDate>Tue, 01 Dec 2026 13:57:20 +0000</pubDate>
+    <dc:creator>Gamza Khanzadaev</dc:creator>
+    <guid isPermaLink="true">https://u.today/bnb-chain-reaches-648-billion-in-rwa-as-stellar-xlm-and-xrp-ledger-grow-even-faster</guid>
+    </item><item>
+  <title>Should Crypto Worry? Ripple Engineer Offers Key Take on New Lattice Research</title>
+  <link>https://u.today/should-crypto-worry-ripple-engineer-offers-key-take-on-new-lattice-research</link>
+  <description>Lattice schemes form the backbone of major post-quantum standards using extremely complex encryption.</description>
+  <pubDate>Tue, 01 Dec 2026 13:00:00 +0000</pubDate>
+    <dc:creator>Tomiwabold Olajide</dc:creator>
+    <guid isPermaLink="true">https://u.today/should-crypto-worry-ripple-engineer-offers-key-take-on-new-lattice-research</guid>
+    </item><item>
+  <title>Will Shiba Inu (SHIB) Drop Below the 84 Trillion Supply Threshold for the First Time in History?</title>
+  <link>https://u.today/will-shiba-inu-shib-drop-below-the-84-trillion-supply-threshold-for-the-first-time-in-history</link>
+  <description>Shiba Inu’s exchange supply has returned to the critical 84 trillion SHIB threshold, raising concerns that persistent selling pressure could continue to limit the token’s recovery.</description>
+  <pubDate>Tue, 01 Dec 2026 12:39:00 +0000</pubDate>
+    <dc:creator>Arman Shirinyan</dc:creator>
+    <guid isPermaLink="true">https://u.today/will-shiba-inu-shib-drop-below-the-84-trillion-supply-threshold-for-the-first-time-in-history</guid>
+    </item><item>
+  <title>Bitcoin Wraps Up Worst ETF Month Since 2024</title>
+  <link>https://u.today/bitcoin-wraps-up-worst-etf-month-since-2024</link>
+  <description>Bitcoin ETFs just closed the worst-performing month they have witnessed since they launched in January 2024 after they suffered steady outflows all month.</description>
+  <pubDate>Tue, 01 Dec 2026 12:15:32 +0000</pubDate>
+    <dc:creator>Caroline Amosun</dc:creator>
+    <guid isPermaLink="true">https://u.today/bitcoin-wraps-up-worst-etf-month-since-2024</guid>
+    </item><item>
+  <title>Shiba Inu's (SHIB) New Gaming Burn Model Hits a Shibarium Bridge Bottleneck</title>
+  <link>https://u.today/shiba-inus-shib-new-gaming-burn-model-hits-a-shibarium-bridge-bottleneck</link>
+  <description>Shiba Inu links SHIB burns to 448,907 migrated game cards, but the burn share of fees sits behind a restricted Shibarium bridge .</description>
+  <pubDate>Tue, 01 Dec 2026 11:41:25 +0000</pubDate>
+    <dc:creator>Gamza Khanzadaev</dc:creator>
+    <guid isPermaLink="true">https://u.today/shiba-inus-shib-new-gaming-burn-model-hits-a-shibarium-bridge-bottleneck</guid>
+    </item><item>
+  <title>Binance Keeps XRP Giveaway Running for RLUSD Holders With 17 Days Remaining</title>
+  <link>https://u.today/binance-keeps-xrp-giveaway-running-for-rlusd-holders-with-17-days-remaining</link>
+  <description>RLUSD holders get more XRP from Binance as 17-day countdown begins.</description>
+  <pubDate>Tue, 01 Dec 2026 10:55:00 +0000</pubDate>
+    <dc:creator>Tomiwabold Olajide</dc:creator>
+    <guid isPermaLink="true">https://u.today/binance-keeps-xrp-giveaway-running-for-rlusd-holders-with-17-days-remaining</guid>
+    </item><item>
+  <title>166% XRP Ledger Spike: Fundamental Reversal on the Blockchain</title>
+  <link>https://u.today/166-xrp-ledger-spike-fundamental-reversal-on-the-blockchain</link>
+  <description>XRP Ledger network activity has surged by more than 160% in the last 24 hours, marking a sharp recovery from Monday's lows.</description>
+  <pubDate>Tue, 01 Dec 2026 10:10:00 +0000</pubDate>
+    <dc:creator>Arman Shirinyan</dc:creator>
+    <guid isPermaLink="true">https://u.today/166-xrp-ledger-spike-fundamental-reversal-on-the-blockchain</guid>
+    </item><item>
+  <title>First Licensed XRP Yen Loans Launch in Japan With ¥50 Million Minimum</title>
+  <link>https://u.today/first-licensed-xrp-yen-loans-launch-in-japan-with-y50-million-minimum</link>
+  <description>Japanese firms can now borrow ¥50 million to ¥500 million in yen against XRP without selling the token, as Daiwa-backed Fintertech adds it to its loans.</description>
+  <pubDate>Tue, 01 Dec 2026 09:55:15 +0000</pubDate>
+    <dc:creator>Gamza Khanzadaev</dc:creator>
+    <guid isPermaLink="true">https://u.today/first-licensed-xrp-yen-loans-launch-in-japan-with-y50-million-minimum</guid>
+    </item><item>
+  <title>Near Protocol (NEAR) Beats Bitcoin (BTC), Ethereum (ETH) and XRP ETFs in 30-Day ETP Inflows</title>
+  <link>https://u.today/near-protocol-near-beats-bitcoin-btc-ethereum-eth-and-xrp-etfs-in-30-day-etp-inflows</link>
+  <description>NEAR Protocol stands out in the US crypto ETF market, attracting $7.7 million in inflows over the past 30 days while Bitcoin, Ethereum and XRP investment products recorded net outflows.</description>
+  <pubDate>Tue, 01 Dec 2026 09:15:00 +0000</pubDate>
+    <dc:creator>Arman Shirinyan</dc:creator>
+    <guid isPermaLink="true">https://u.today/near-protocol-near-beats-bitcoin-btc-ethereum-eth-and-xrp-etfs-in-30-day-etp-inflows</guid>
+    </item><item>
+  <title>Ripple Releases 900 Million XRP in Three Massive Transactions</title>
+  <link>https://u.today/ripple-releases-900-million-xrp-in-three-massive-transactions</link>
+  <description>Ripple has unlocked nearly $850 million worth of XRP in three massive transactions as part of its final scheduled monthly escrow release of 2026.</description>
+  <pubDate>Tue, 01 Dec 2026 07:04:29 +0000</pubDate>
+    <dc:creator>Alex Dovbnya</dc:creator>
+    <guid isPermaLink="true">https://u.today/ripple-releases-900-million-xrp-in-three-massive-transactions</guid>
+    </item><item>
+  <title>Ethereum Researcher Reacts to Anthropic's Major Cryptographic Breakthrough</title>
+  <link>https://u.today/ethereum-researcher-reacts-to-anthropics-major-cryptographic-breakthrough</link>
+  <description>Ethereum Foundation researcher Justin Drake says Anthropic's major cryptanalysis breakthrough validates Bitcoin and Ethereum's conservative approach to post-quantum security.</description>
+  <pubDate>Tue, 01 Dec 2026 05:31:58 +0000</pubDate>
+    <dc:creator>Alex Dovbnya</dc:creator>
+    <guid isPermaLink="true">https://u.today/ethereum-researcher-reacts-to-anthropics-major-cryptographic-breakthrough</guid>
+    </item><item>
+  <title>Monero (XMR), Gram (GRAM) and ChainLink (LINK) Price Analysis for November 30: Unusual Turn of Events on Crypto Market</title>
+  <link>https://u.today/price-analysis/monero-xmr-gram-gram-and-chainlink-link-price-analysis-for-november-30-unusual-turn-of-events-on</link>
+  <description>Monero (XMR), Gram and Chainlink (LINK) are facing different pressures as bearish conditions continue to weigh on the altcoin market.</description>
+  <pubDate>Tue, 01 Dec 2026 00:01:00 +0000</pubDate>
+    <dc:creator>Arman Shirinyan</dc:creator>
+    <guid isPermaLink="true">https://u.today/price-analysis/monero-xmr-gram-gram-and-chainlink-link-price-analysis-for-november-30-unusual-turn-of-events-on</guid>
+    </item><item>
+  <title>Ripple's RLUSD Records Massive 100 Million Token Burn</title>
+  <link>https://u.today/ripples-rlusd-records-massive-100-million-token-burn</link>
+  <description>Ripple's RLUSD stablecoin has recorded another massive burn of more than 100 million tokens despite its market capitalization growing by 16% over the past month.</description>
+  <pubDate>Mon, 30 Nov 2026 20:18:36 +0000</pubDate>
+    <dc:creator>Alex Dovbnya</dc:creator>
+    <guid isPermaLink="true">https://u.today/ripples-rlusd-records-massive-100-million-token-burn</guid>
+    </item><item>
+  <title>Bitcoin on the Verge of Uncharted Bear Territory</title>
+  <link>https://u.today/bitcoin-on-the-verge-of-uncharted-bear-territory</link>
+  <description>Bitcoin is on the verge of matching its longest-ever losing streak as record ETF outflows and mounting investor losses continue to weigh on the leading cryptocurrency.</description>
+  <pubDate>Mon, 30 Nov 2026 17:52:44 +0000</pubDate>
+    <dc:creator>Alex Dovbnya</dc:creator>
+    <guid isPermaLink="true">https://u.today/bitcoin-on-the-verge-of-uncharted-bear-territory</guid>
+    </item><item>
+  <title>What Awaits XRP Wallets If the Musk-Fueled AI Encryption Rumor Is Real</title>
+  <link>https://u.today/what-awaits-xrp-wallets-if-the-musk-fueled-ai-encryption-rumor-is-real</link>
+  <description>XRP holders face no direct exposure to viral AI RSA crack rumors because XRPL signs transactions with secp256k1 and Ed25519 instead of RSA.</description>
+  <pubDate>Mon, 30 Nov 2026 16:58:15 +0000</pubDate>
+    <dc:creator>Gamza Khanzadaev</dc:creator>
+    <guid isPermaLink="true">https://u.today/what-awaits-xrp-wallets-if-the-musk-fueled-ai-encryption-rumor-is-real</guid>
+    </item><item>
+  <title>Tom Lee Bets on 2027 Rally as Bitmine Buys More Ethereum (ETH) Over AI Encryption Fears</title>
+  <link>https://u.today/tom-lee-bets-on-2027-rally-as-bitmine-buys-more-ethereum-eth-over-ai-encryption-fears</link>
+  <description>Tom Lee sees a 2027 bull run and 8,900 S&amp;P 500 target while Bitmine nears 5% of all Ethereum supply amid AI threats to bank encryption.</description>
+  <pubDate>Mon, 30 Nov 2026 16:33:05 +0000</pubDate>
+    <dc:creator>Gamza Khanzadaev</dc:creator>
+    <guid isPermaLink="true">https://u.today/tom-lee-bets-on-2027-rally-as-bitmine-buys-more-ethereum-eth-over-ai-encryption-fears</guid>
+    </item><item>
+  <title>BlackRock Dumps $325 Million of Bitcoin on Coinbase</title>
+  <link>https://u.today/blackrock-dumps-325-million-of-bitcoin-on-coinbase</link>
+  <description>BlackRock extends its Bitcoin selling activity as it continues to record steady outflows, with institutional investors remaining cautious amid prolonged volatility.</description>
+  <pubDate>Mon, 30 Nov 2026 15:59:54 +0000</pubDate>
+    <dc:creator>Caroline Amosun</dc:creator>
+    <guid isPermaLink="true">https://u.today/blackrock-dumps-325-million-of-bitcoin-on-coinbase</guid>
+    </item><item>
+  <title>XRP Completes Death Cross After 25% Drop as November Ends: Will Slide Continue?</title>
+  <link>https://u.today/xrp-completes-death-cross-after-25-drop-as-november-ends-will-slide-continue</link>
+  <description>XRP enters December facing a challenging setup, with markets now watching what comes next.</description>
+  <pubDate>Mon, 30 Nov 2026 14:45:09 +0000</pubDate>
+    <dc:creator>Tomiwabold Olajide</dc:creator>
+    <guid isPermaLink="true">https://u.today/xrp-completes-death-cross-after-25-drop-as-november-ends-will-slide-continue</guid>
+    </item>
+    </channel>
+</rss>

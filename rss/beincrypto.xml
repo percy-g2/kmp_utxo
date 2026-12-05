@@ -1,0 +1,1789 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	xmlns:media="http://search.yahoo.com/mrss/"
+>
+
+<channel>
+	<title>BeInCrypto</title>
+	<atom:link href="https://beincrypto.com/feed/" rel="self" type="application/rss+xml" />
+	<link>https://beincrypto.com/</link>
+	<description>Cryptocurrency News</description>
+	<lastBuildDate>Sat, 05 Dec 2026 15:51:35 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=6.6.12</generator>
+
+<image>
+	<url>https://assets.beincrypto.com/img/MeS7SqAnPwPVeedjZhAoLYyqomE=/32x32/smart/e3ad5fc1201d4ea8b2d44804964c6e9e</url>
+	<title>BeInCrypto</title>
+	<link>https://beincrypto.com/</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>XRP Could Face Another Major Crash Because of Institutional Debt</title>
+		<link>https://beincrypto.com/xrp-price-crash-risk-institutional-debt/</link>
+		
+		<dc:creator><![CDATA[Lockridge Okoth]]></dc:creator>
+		<pubDate>Sat, 05 Dec 2026 15:51:31 +0000</pubDate>
+				<category><![CDATA[Markets]]></category>
+		<category><![CDATA[Cryptocurrency Market News]]></category>
+		<category><![CDATA[Editor's Pick]]></category>
+		<category><![CDATA[Ripple (XRP) News]]></category>
+		<guid isPermaLink="false">https://beincrypto.com/?p=885124</guid>
+
+					<description><![CDATA[<p>An XRP-backed borrower repaid $20.7 million to Maple as XRP hit a 2-year low. Here are the next margin-call prices.</p>
+<p>The post <a href="https://beincrypto.com/xrp-price-crash-risk-institutional-debt/">XRP Could Face Another Major Crash Because of Institutional Debt</a> appeared first on <a href="https://beincrypto.com">BeInCrypto</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p><strong>One institutional borrower spent $20.7 million on Friday to prevent the forced sale of around $120 million worth of XRP. Hours later, the altcoin crashed to $0.67, its lowest price since November 2024.</strong></p>
+
+
+
+<p>The emergency payments prevented a potential liquidation. However, <a href="https://beincrypto.com/is-xrp-safe-from-quantum-threat/" target="_blank" rel="noreferrer noopener nofollow">another sharp drop in XRP</a> could put millions of coins back at risk of being dumped into an already struggling market.</p>
+
+
+
+<figure class="wp-block-image size-full"><img decoding="async" src="https://assets.beincrypto.com/img/8UVD7M0tNHvLlbelLQILgsaMWK0=/smart/70554e5041c14f0caee6458f29e97c6b" alt="XRP Price Performance" class="wp-image-885131"><figcaption class="wp-element-caption">XRP Price Performance. Source: <a href="https://www.tradingview.com/chart/bq7iCTkM/" target="_blank" rel="noreferrer noopener nofollow">TradingView</a></figcaption></figure>
+
+
+
+<h2 class="bic-gutenberg-heading wp-heading wp-block-heading" id="h-how-institutional-debt-became-a-threat-to-xrp">How Institutional Debt Became a Threat to XRP</h2>
+
+
+
+<p>A single institutional borrower had $96.6 million in outstanding loans from crypto lender Maple Finance, backed by 163.27 million XRP, according to <a href="https://governance.aave.com/t/syrup-usdc-syrupusdc-on-aave-x-layer-assessments/26521/2" target="_blank" rel="noreferrer noopener nofollow">LlamaRisk</a>.</p>
+
+
+
+<p>Under Maple&rsquo;s <a href="https://docs.maple.finance/maple-institutional-for-lenders/defaults-and-impairments-1">lending rules</a>, falling collateral prices can force borrowers to repay debt or risk liquidation.</p>
+
+
+
+<p>Before Friday, BeInCrypto estimates that the liquidation threshold stood near $0.72. Ethereum <a href="https://etherscan.io/tx/0xa5fdc7d0d02d5f354bef8cf92407fdb0e50b144bf7398a42c1e548fb214b2f95" target="_blank" rel="noreferrer noopener nofollow">transaction records</a> show the borrower began making emergency payments hours before XRP fell below that level.</p>
+
+
+
+<p>The payments reduced its outstanding debt to approximately $76 million, according to <a href="https://maple.finance/transparency/products/syrupusdc" target="_blank" rel="noreferrer noopener nofollow">Maple&rsquo;s dashboard</a>.</p>
+
+
+
+<figure class="wp-block-image size-full is-resized"><img decoding="async" src="https://assets.beincrypto.com/img/__k1T6y2G6EIRdOkjF7oNWkYTsE=/smart/60a3fa16ec0f4495b8aeed8e380fedba" alt="XRP price fell from $0.8506 to $0.7082 on Dec. 4-5, 2026, as a borrower repaid $20.7 million on a Maple loan backed by XRP" class="wp-image-885127" style="width:1024px;height:auto"><figcaption class="wp-element-caption">XRP Price Decline and Institutional Loan Repayments</figcaption></figure>
+
+
+
+<h2 class="bic-gutenberg-heading wp-heading wp-block-heading" id="h-xrp-price-outlook-where-is-the-next-support">XRP Price Outlook: Where is the Next Support?</h2>
+
+
+
+<p>Based on the remaining debt and pledged XRP, BeInCrypto estimates that another margin call could occur near $0.62, with immediate liquidation becoming possible around $0.56.</p>
+
+
+
+<p>The bigger concern is whether the market could absorb such a large sale.</p>
+
+
+
+<p>LlamaRisk identified just $23 million in buy orders near market price across six major exchanges, against approximately $116 million in pledged XRP at the time of its assessment.</p>
+
+
+
+<blockquote class="max-w-xl text-4.5 border-l-2 border-blue-600 pl-11 mb-9 select-all [&amp;_p]:!mb-0 wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p><em>&ldquo;Liquidation could therefore take time, exposing syrupUSDC holders to further price declines before the collateral is fully sold,&rdquo; <a href="https://governance.aave.com/t/syrup-usdc-syrupusdc-on-aave-x-layer-assessments/26521/2" target="_blank" rel="noreferrer noopener nofollow">LlamaRisk warned</a>.</em></p>
+</blockquote>
+
+
+
+<p>The borrower has repeatedly repaid debt during previous downturns. No XRP-backed Maple loan has ever been liquidated.</p>
+
+
+
+<p>But XRP has already lost 43.5% of its value in 30 days, and both loans remain outstanding until May 2027.</p>
+
+
+
+<p>For XRP investors, the financial health of an unidentified institutional borrower has become a significant downside risk. If its cash reserves run dry during another market crash, forced selling could deepen the losses considerably.</p>
+<p>The post <a href="https://beincrypto.com/xrp-price-crash-risk-institutional-debt/">XRP Could Face Another Major Crash Because of Institutional Debt</a> appeared first on <a href="https://beincrypto.com">BeInCrypto</a>.</p>
+]]></content:encoded>
+					
+		
+		
+		<media:content url="https://assets.beincrypto.com/img/FK8na-puCWzWeFhSfpxzKor0xqA=/smart/220e70faa5834d7fbca0841be945b7c3" medium="image" width="300" height="150" type="image/png" />
+<media:thumbnail url="https://assets.beincrypto.com/img/FK8na-puCWzWeFhSfpxzKor0xqA=/smart/220e70faa5834d7fbca0841be945b7c3"/>
+<ticker>XRP</ticker>
+	</item>
+		<item>
+		<title>Trump Media&#039;s Bitcoin Loan Faces a $200 Million Risk</title>
+		<link>https://beincrypto.com/trump-media-margin-call-not-enough/</link>
+		
+		<dc:creator><![CDATA[Lockridge Okoth]]></dc:creator>
+		<pubDate>Sat, 05 Dec 2026 13:41:17 +0000</pubDate>
+				<category><![CDATA[Markets]]></category>
+		<category><![CDATA[Bitcoin (BTC) News]]></category>
+		<category><![CDATA[Stock Market News]]></category>
+		<category><![CDATA[Trump News]]></category>
+		<category><![CDATA[US Politics]]></category>
+		<guid isPermaLink="false">https://beincrypto.com/?p=885114</guid>
+
+					<description><![CDATA[<p>Trump Media reportedly paid $25 million on a bitcoin margin call. The loan may still sit near 87% of its collateral.</p>
+<p>The post <a href="https://beincrypto.com/trump-media-margin-call-not-enough/">Trump Media&#039;s Bitcoin Loan Faces a $200 Million Risk</a> appeared first on <a href="https://beincrypto.com">BeInCrypto</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p><strong>Trump Media &amp; Technology Group (DJT) paid $25 million to meet a margin call on its $200 million Bitcoin-backed loan from </strong><a href="https://blockchain.com"><strong>Blockchain.com</strong></a><strong>.&nbsp;</strong></p>
+
+
+
+<p>Reuters originally reported this, citing a person familiar with the matter.</p>
+
+
+
+<p>At current Bitcoin prices, the cryptocurrency pledged as collateral is worth about $202 million.&nbsp;</p>
+
+
+
+<p>Even after the $25 million payment, the company still owes 87% of that value, assuming it has not deposited more Bitcoin. This leaves little room for further price declines before the lender could demand another payment.&nbsp;</p>
+
+
+
+<h2 class="bic-gutenberg-heading wp-heading wp-block-heading" id="h-how-a-five-day-old-loan-lost-its-cushion">How a Five-Day-Old Loan Lost Its Cushion</h2>
+
+
+
+<p>A margin call is a lender&rsquo;s demand for more cash or collateral after the pledged asset falls in value. If the borrower does not pay, the lender can sell the collateral.</p>
+
+
+
+<p>Trump Media borrowed the $200 million on November 30, according to its <a href="https://www.sec.gov/Archives/edgar/data/0001849635/000143774926038691/djt20261201_8k.htm" target="_blank" rel="noreferrer noopener nofollow">filing</a>. The loan started at a 74% loan-to-value ratio. In other words, the debt equaled 74% of the Bitcoin backing it.</p>
+
+
+
+<p>That left a 26% buffer. Bitcoin (BTC) traded near $59,960 that day, CoinGecko data show, putting the collateral at about $270 million, or roughly 4,500 BTC.</p>
+
+
+
+<p>Bitcoin now trades at $41,000, down 20% in a day and 35% since the loan began. At that price, the buffer has nearly disappeared.</p>
+
+
+
+<figure class="wp-block-image size-full"><img decoding="async" src="https://assets.beincrypto.com/img/B-k8L3TZuuUafGVTdK1eUpqf6E4=/smart/8494a3c5f3404e61adbd71c236dd558a" alt="" class="wp-image-885167"></figure>
+
+
+
+<p>If the $25 million reduced the balance to $175 million, the ratio falls only to about 87%.</p>
+
+
+
+<h2 class="bic-gutenberg-heading wp-heading wp-block-heading" id="h-only-the-coinbase-loan-has-price-drop-protection">Only the Coinbase Loan Has Price-Drop Protection</h2>
+
+
+
+<p>In contrast, a separate $250 million loan from a Coinbase unit came with a derivatives collar, a hedge that limits losses when prices fall. The filing shows the Blockchain.com loan was funded without one.</p>
+
+
+
+<p>The Coinbase loan charges the federal funds target rate plus 1.5% and started at a 70% loan-to-value ratio. It matures on September 27, 2027.</p>
+
+
+
+<p>The Blockchain.com loan charges a fixed 8.15% a year and started at a higher 74% ratio. It has no set end date. Either side can give notice to end it after the first three months. The loan then runs at least 75 more days.</p>
+
+
+
+<figure class="wp-block-image size-full"><img decoding="async" src="https://assets.beincrypto.com/img/DybUnwWs9qREqAkanfMpNmbBdZI=/smart/21598ef3534149e0b2ab9a014f81227b" alt="Only one of Trump Media's two bitcoin loans has price-drop protection. Source: Trump Media SEC filing, Reuters, CoinGecko &middot; BeInCrypto calculation" class="wp-image-885118"><figcaption class="wp-element-caption">Only one of Trump Media&rsquo;s two bitcoin loans has price-drop protection. Source: Trump Media SEC filing, Reuters, CoinGecko &middot; BeInCrypto calculation</figcaption></figure>
+
+
+
+<p>The coins also moved to Blockchain.com by outright title transfer. However, the filing does not disclose the margin call or liquidation levels.</p>
+
+
+
+<p>Trump Media took both loans to retire $883.5 million of convertible notes due 2028. It held 15,649 BTC at the end of September, after <a href="https://beincrypto.com/trump-media-bitcoin-buy-locked-collateral/" target="_blank" rel="noreferrer noopener">its Q3 bitcoin buy</a>.</p>
+
+
+
+<h2 class="bic-gutenberg-heading wp-heading wp-block-heading" id="h-what-djt-shareholders-still-don-t-know">What DJT Shareholders Still Don&rsquo;t Know</h2>
+
+
+
+<p>Only one unnamed source backs the payment report, and Trump Media has not confirmed it. </p>
+
+
+
+<p>The company has not said whether it also posted more Bitcoin. Extra coins would push the ratio below 87%.</p>
+
+
+
+<p>The call landed as <a href="https://beincrypto.com/bitcoin-crashes-below-50000-since-2024/" target="_blank" rel="noreferrer noopener">Bitcoin fell below $50,000</a> for the first time since 2024. Meanwhile, shareholders vote on December 14 on the planned all-stock merger with fusion energy firm TAE Technologies.</p>
+
+
+
+<p>Until Trump Media discloses the loan&rsquo;s current terms, its health tracks <a href="https://beincrypto.com/price/bitcoin/" target="_blank" rel="noreferrer noopener">Bitcoin&rsquo;s current market price</a>.</p>
+
+
+
+<p></p>
+<p>The post <a href="https://beincrypto.com/trump-media-margin-call-not-enough/">Trump Media&#039;s Bitcoin Loan Faces a $200 Million Risk</a> appeared first on <a href="https://beincrypto.com">BeInCrypto</a>.</p>
+]]></content:encoded>
+					
+		
+		
+		<media:content url="https://assets.beincrypto.com/img/LkbUXeVsXHnxsuCIKlaq5noUK2g=/smart/3611215e70a0464a881096728dfc6c16" medium="image" width="300" height="150" type="image/png" />
+<media:thumbnail url="https://assets.beincrypto.com/img/LkbUXeVsXHnxsuCIKlaq5noUK2g=/smart/3611215e70a0464a881096728dfc6c16"/>
+
+	</item>
+		<item>
+		<title>Satoshi Wallet Moves 50 BTC From 2009: Is It Really Him?</title>
+		<link>https://beincrypto.com/satoshi-wallet-50-btc-transfer-2009/</link>
+		
+		<dc:creator><![CDATA[Lockridge Okoth]]></dc:creator>
+		<pubDate>Sat, 05 Dec 2026 11:44:38 +0000</pubDate>
+				<category><![CDATA[Markets]]></category>
+		<category><![CDATA[Bitcoin (BTC) News]]></category>
+		<category><![CDATA[Breaking]]></category>
+		<category><![CDATA[Cryptocurrency Market News]]></category>
+		<category><![CDATA[Editor's Pick]]></category>
+		<guid isPermaLink="false">https://beincrypto.com/?p=885147</guid>
+
+					<description><![CDATA[<p>A wallet Arkham tags as Satoshi's moved 50 BTC. Here is what the blockchain shows and what is still unconfirmed.</p>
+<p>The post <a href="https://beincrypto.com/satoshi-wallet-50-btc-transfer-2009/">Satoshi Wallet Moves 50 BTC From 2009: Is It Really Him?</a> appeared first on <a href="https://beincrypto.com">BeInCrypto</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p><strong>A Bitcoin (BTC) wallet that Arkham Intelligence labels as Satoshi Nakamoto&rsquo;s moved 50 BTC on Saturday, its first transfer since the coins were mined in December 2009.</strong></p>
+
+
+
+<p>The label raised the stakes. Any move from the 1,096,361 BTC Arkham credits to Satoshi, worth about $48 billion, matters to every Bitcoin holder. Yet the evidence so far points away from him.</p>
+
+
+
+<h2 class="bic-gutenberg-heading wp-heading wp-block-heading" id="h-what-the-blockchain-shows">What the Blockchain Shows</h2>
+
+
+
+<p>The 50 BTC, worth about $2.2 million, is the reward for mining block 30178 in December 2009. Miners receive newly created Bitcoin for each batch of transactions they add to the network.</p>
+
+
+
+<p>That reward had never been spent before Saturday. Data from <a href="https://mempool.space/tx/31fa458a6a5abf63a74c832ca904f2207a56cfa6fa1c8f73ff486e1f2dd93140" target="_blank" rel="noreferrer noopener nofollow">mempool.space</a>, a public Bitcoin explorer, shows a transaction sending it to one new address along with four tiny balances.</p>
+
+
+
+<figure class="wp-block-image size-full"><img decoding="async" src="https://assets.beincrypto.com/img/VQlMMOi0EpBgN3JBMApLqzoLRfs=/smart/7c6150003df04d48b8a327daa040ed94" alt="Satoshi wallet 50 BTC transfer on mempool.space showing a 2009 P2PK reward and four small inputs sent to one SegWit address" class="wp-image-885154"><figcaption class="wp-element-caption">The 50 BTC transfer from the wallet Arkham tagged as Satoshi&rsquo;s, confirmed in a block mined by Foundry USA. Source: mempool.space</figcaption></figure>
+
+
+
+<p>The sender paid a fee of 1,219 satoshis, about $0.54. Foundry USA, a US mining pool, confirmed the transfer about 28 minutes after it was broadcast.</p>
+
+
+
+<p><strong>Only the holder of the wallet&rsquo;s private key can sign such a transaction. Whoever controls these 2009 coins is active today.</strong></p>
+
+
+
+<h2 class="bic-gutenberg-heading wp-heading wp-block-heading" id="h-why-arkham-tagged-the-wallet-as-satoshi-s">Why Arkham Tagged the Wallet as Satoshi&rsquo;s</h2>
+
+
+
+<p>Arkham links thousands of early wallets to Satoshi through the &ldquo;Patoshi&rdquo; pattern, a mining fingerprint that researcher Sergio Demian Lerner first <a href="https://bitslog.com/2013/04/17/the-well-deserved-fortune-of-satoshi-nakamoto/" target="_blank" rel="noreferrer noopener nofollow">identified</a> in 2013. </p>
+
+
+
+<p>The pattern ties blocks to one dominant early miner, not to a known key. Cryptographer Adam Back is among those who have rejected it.</p>
+
+
+
+<p>The case for the label is narrow. Block 30178 appears on a widely shared list of possible Patoshi blocks compiled by Jameson Lopp, co-founder of custody firm Casa. Arkham&rsquo;s explorer tagged the wallet &ldquo;Satoshi Nakamoto&rdquo; when the transfer appeared.</p>
+
+
+
+<p>Arkham addressed the transfer on X hours later. It said the address shows characteristics consistent with the Patoshi pattern, but it has not explained why it tagged the wallet as Satoshi&rsquo;s.</p>
+
+
+
+<h2 class="bic-gutenberg-heading wp-heading wp-block-heading" id="h-why-analysts-doubt-the-satoshi-label">Why Analysts Doubt the Satoshi Label</h2>
+
+
+
+<p>Several separate checks cut against the label. First, Arkham itself says its Satoshi entity last sent coins out in July 2010.</p>
+
+
+
+<p>Second, Arkham tracked 3,400 BTC leaving 68 early mining addresses on Friday, which it said mostly came from one miner. In its post on X, the firm separated those wallets from Satoshi&rsquo;s:</p>
+
+
+
+<blockquote class="max-w-xl text-4.5 border-l-2 border-blue-600 pl-11 mb-9 select-all [&amp;_p]:!mb-0 wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p>&ldquo;Arkham labels the address of each of the 68 keys Miner. None are among the addresses Arkham labels Satoshi Nakamoto,&rdquo; the team <a href="https://x.com/arkham/status/2128752219818467541" target="_blank" rel="noreferrer noopener nofollow">wrote</a>.</p>
+</blockquote>
+
+
+
+<p>Third, mononaut, a developer at mempool.space, said on X that Saturday&rsquo;s transfer fits an early miner who has spent days migrating old rewards. In his reading, block 30178 overlaps with a Patoshi line only by coincidence. By his count, that miner has moved 137 old rewards, or 6,850 BTC, and has roughly 12,050 BTC left to move.</p>
+
+
+
+<figure class="wp-block-embed is-type-rich is-provider-x wp-block-embed-x"><div class="wp-block-embed__wrapper">
+<blockquote class="twitter-tweet" data-width="500" data-dnt="true"><p lang="en" dir="ltr">The reward for block 30178 just moved, which is on <a href="https://x.com/lopp?ref_src=twsrc%5Etfw">@lopp</a>'s widely circulated list of potential Patoshi blocks.<br><br>but the block &amp; spend both fit the pattern of this other OG miner who's been migrating coins for the last few days, and just coincidentally overlaps with a Patoshi&hellip; <a href="https://t.co/yIIL1QXh2R">https://t.co/yIIL1QXh2R</a> <a href="https://t.co/xa5rZk1q1a">pic.twitter.com/xa5rZk1q1a</a></p>&mdash; mononaut (@mononautical) <a href="https://x.com/mononautical/status/2129165854734700623?ref_src=twsrc%5Etfw">December 5, 2026</a></blockquote><script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+</div></figure>
+
+
+
+<p>Fourth, Patoshi lists do not all agree. Wicked, an X user who runs a Patoshi tracker built on Lopp&rsquo;s data, said he had already removed block 30178 from that list. He wrote in the same <a href="https://x.com/mononautical/status/2129165854734700623" target="_blank" rel="noreferrer noopener nofollow">thread</a> that the transfer left him feeling vindicated.</p>
+
+
+
+<p>Finally, one widely shared alert claimed the reward from block 1, which Satoshi mined in January 2009, had been spent. Explorer data shows it has not moved. No ownership proof linking Saturday&rsquo;s key to Satoshi has surfaced.</p>
+
+
+
+<h2 class="bic-gutenberg-heading wp-heading wp-block-heading" id="h-what-arkham-said-about-the-hack-claims">What Arkham Said About the Hack Claims</h2>
+
+
+
+<p>Within minutes of the alert, posts on X and Telegram claimed attackers had hacked Arkham and planted fake Satoshi labels. One Telegram channel said the firm had apologized.</p>
+
+
+
+<figure class="wp-block-embed is-type-rich is-provider-x wp-block-embed-x"><div class="wp-block-embed__wrapper">
+<blockquote class="twitter-tweet" data-width="500" data-dnt="true"><p lang="en" dir="ltr">ok<br><br>ARKHAM SAYS SYSTEMS WERE HACKED AND SOMEONE PUT A FAKE SATOSHI TAG ON ITS SERVERS <a href="https://t.co/Uu5Lwtzuct">https://t.co/Uu5Lwtzuct</a> <a href="https://t.co/oj0uNB0wV5">pic.twitter.com/oj0uNB0wV5</a></p>&mdash; whynft (@wh7nft) <a href="https://x.com/wh7nft/status/2129163860968178088?ref_src=twsrc%5Etfw">December 5, 2026</a></blockquote><script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+</div></figure>
+
+
+
+<p>Those reports cited unnamed &ldquo;market news&rdquo; rather than the company. <strong>Arkham later addressed the episode in its own post on X</strong>.</p>
+
+
+
+<figure class="wp-block-embed is-type-rich is-provider-x wp-block-embed-x"><div class="wp-block-embed__wrapper">
+<blockquote class="twitter-tweet" data-width="500" data-dnt="true"><p lang="en" dir="ltr">This morning, an early Bitcoin address (16pLdM4yWFkW4XSGJv5RT9HzL7J8bUapjM) exhibiting characteristics consistent with the &ldquo;Patoshi&rdquo; pattern broadcast a transaction moving 50 BTC.<br><br>Since December 3, 130 other block rewards of 50 BTC dating back to 2009&ndash;2010 have been moved, 124&hellip; <a href="https://t.co/eAxBg2BpGH">pic.twitter.com/eAxBg2BpGH</a></p>&mdash; Arkham (@arkham) <a href="https://x.com/arkham/status/2129174152028307731?ref_src=twsrc%5Etfw">December 5, 2026</a></blockquote><script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+</div></figure>
+
+
+
+<p>Summaries of that post report the firm said its labeling system was not compromised or tampered with, and tied the wider wave of transfers to a miner, not Satoshi. They also report that Arkham urged users to rely only on its official X account and website.</p>
+
+
+
+<p>Arkham has dealt with fake Satoshi data before. In February, it <a href="https://arkm.com/research/the-fake-data-that-claims-satoshi-nakamoto-sold-10k-btc" target="_blank" rel="noreferrer noopener nofollow">debunked</a> an edited screenshot that showed Satoshi selling 10,000 BTC.</p>
+
+
+
+<h2 class="bic-gutenberg-heading wp-heading wp-block-heading" id="h-why-early-miners-are-moving-old-coins">Why Early Miners Are Moving Old Coins</h2>
+
+
+
+<p>Saturday&rsquo;s transfer was not the only one. Arkham counts 130 other 50 BTC block rewards from 2009 and 2010 that have moved since December 3, or 6,500 BTC. Whale Alert, a blockchain tracking service, also flagged at least two other dormant 50 BTC addresses becoming active after 16.9 years.</p>
+
+
+
+<p>The 2009 reward sat in an early address type known as Pay-to-Public-Key (P2PK), which leaves the owner&rsquo;s public key visible on the blockchain. The destination is a newer address type that keeps the key hidden until the coins are spent again.</p>
+
+
+
+<p>That difference matters as concern grows that future quantum computers could crack exposed keys. Many coins credited to Satoshi sit in the same older format, which feeds the debate over <a href="https://beincrypto.com/bitcoin-price-if-satoshi-coins-stolen/" target="_blank" rel="noreferrer noopener">Satoshi&rsquo;s coins being stolen</a>.</p>
+
+
+
+<p>The alert came as the <a href="https://beincrypto.com/price/bitcoin/">Bitcoin price</a> traded near $44,176, down 14% in 24 hours, according to BeInCrypto data.</p>
+
+
+
+<figure class="wp-block-image size-full is-resized"><img decoding="async" src="https://assets.beincrypto.com/img/JQaHFcVxQpQKC7kXBwVTH9ncnJw=/smart/e3082e1dd5964d8ca96ce7e1bd2beb85" alt="Bitcoin Price Performance. Source: BeInCrypto" class="wp-image-885150" style="width:1024px;height:auto"><figcaption class="wp-element-caption">Bitcoin Price Performance. Source: <a href="https://beincrypto.com/price/bitcoin/" target="_blank" rel="noreferrer noopener">BeInCrypto</a></figcaption></figure>
+
+
+
+<p>Arkham has not explained why the wallet carried a Satoshi tag. Until it does, the blockchain record is the only verified account of what moved.</p>
+<p>The post <a href="https://beincrypto.com/satoshi-wallet-50-btc-transfer-2009/">Satoshi Wallet Moves 50 BTC From 2009: Is It Really Him?</a> appeared first on <a href="https://beincrypto.com">BeInCrypto</a>.</p>
+]]></content:encoded>
+					
+		
+		
+		<media:content url="https://assets.beincrypto.com/img/Uw3u6Ra2zi5ZsPw1N1vDuzGLNyU=/smart/a54e5db85b5b4ad1a65af88eca8bda96" medium="image" width="300" height="150" type="image/jpeg" />
+<media:thumbnail url="https://assets.beincrypto.com/img/Uw3u6Ra2zi5ZsPw1N1vDuzGLNyU=/smart/a54e5db85b5b4ad1a65af88eca8bda96"/>
+
+	</item>
+		<item>
+		<title>Is Nvidia the Next Enron? Stock Crashes After First Filing Miss in 20 Years</title>
+		<link>https://beincrypto.com/nvidia-first-late-filing-since-2006/</link>
+		
+		<dc:creator><![CDATA[Lockridge Okoth]]></dc:creator>
+		<pubDate>Sat, 05 Dec 2026 11:32:36 +0000</pubDate>
+				<category><![CDATA[Stocks]]></category>
+		<category><![CDATA[AI Companies]]></category>
+		<category><![CDATA[Breaking]]></category>
+		<category><![CDATA[Stock Market News]]></category>
+		<category><![CDATA[US Regulation]]></category>
+		<guid isPermaLink="false">https://beincrypto.com/?p=885142</guid>
+
+					<description><![CDATA[<p>Nvidia missed its quarterly filing deadline and withdrew past control findings. A study shows how late filers' stocks trade.</p>
+<p>The post <a href="https://beincrypto.com/nvidia-first-late-filing-since-2006/">Is Nvidia the Next Enron? Stock Crashes After First Filing Miss in 20 Years</a> appeared first on <a href="https://beincrypto.com">BeInCrypto</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p><strong>Every US public company owes investors a detailed report card four times a year. On Friday, Nvidia missed its quarterly filing deadline for the first time since 2006.&nbsp;</strong></p>
+
+
+
+<p>The company also admitted its financial controls had failed.</p>
+
+
+
+<p>Nvidia says none of its past numbers were wrong. Investors sold anyway. The stock fell 7.8% on Friday, then slid to $134 after hours.</p>
+
+
+
+<figure class="wp-block-image size-full"><img decoding="async" src="https://assets.beincrypto.com/img/p7ol0XyTndk_gKFbxdZddoPxQ0k=/smart/444d725c9b2f4ae5845e26edf4acc33a" alt="Nvidia stock price after missed quarterly filing deadline, Source: Yahoo Finance" class="wp-image-885144"><figcaption class="wp-element-caption">Nvidia stock price after missed quarterly filing deadline, Source: <a href="https://finance.yahoo.com/quote/NVDA/?guccounter=1" target="_blank" rel="noreferrer noopener nofollow">Yahoo Finance</a></figcaption></figure>
+
+
+
+<h2 class="bic-gutenberg-heading wp-heading wp-block-heading" id="h-why-nvidia-s-financial-controls-failed">Why Nvidia&rsquo;s Financial Controls Failed</h2>
+
+
+
+<p><strong>Senior managers did not report personal relationships that Nvidia&rsquo;s own rules require them to disclose, the company&rsquo;s late notice shows.</strong></p>
+
+
+
+<p>That information never reached the people who prepare Nvidia&rsquo;s accounts. Whistleblower complaints about a former executive were never passed up the chain.</p>
+
+
+
+<p>Nvidia calls these material weaknesses. That means a gap big enough for a serious accounting error to slip through unnoticed.</p>
+
+
+
+<blockquote class="max-w-xl text-4.5 border-l-2 border-blue-600 pl-11 mb-9 select-all [&amp;_p]:!mb-0 wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p><em>&ldquo;These material weaknesses could result in a material misstatement to NVIDIA&rsquo;s annual or interim consolidated financial statements that would not be prevented or detected on a timely basis,&rdquo; Nvidia <a href="https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/d6bec06a-7276-4e4e-bd57-e81cd41ea637.pdf" target="_blank" rel="noreferrer noopener">said</a>.</em></p>
+</blockquote>
+
+
+
+<p>The gaps surfaced in a board investigation of CEO Jensen Huang, which began November 8. </p>
+
+
+
+<p>It covers his ties to a former Megaspeed executive and possible export-control breaches. Megaspeed is a Singapore chip buyer.</p>
+
+
+
+<p>Huang denied that Megaspeed sent chips to China during <a href="https://beincrypto.com/huang-testifies-congress-nvidia-stock-reaction/" target="_blank" rel="noopener">his congressional testimony</a> this week.</p>
+
+
+
+<p><strong>Now Nvidia&rsquo;s January control assessment, auditor PwC&rsquo;s matching opinion, and two later quarterly conclusions should no longer be relied upon.</strong></p>
+
+
+
+<p>Three days earlier, CFO Colette Kress told a UBS conference the report was nearly done and on time. Meanwhile, SEC enforcement staff are examining <a href="https://beincrypto.com/sp-500-price-six-month-low-nvidia-accounting-probe/" target="_blank" rel="noopener">Nvidia&rsquo;s accounting practices</a>.</p>
+
+
+
+<figure class="wp-block-embed is-type-rich is-provider-x wp-block-embed-x"><div class="wp-block-embed__wrapper">
+<blockquote class="twitter-tweet" data-width="500" data-dnt="true"><p lang="en" dir="ltr">The prevailing narrative is now:<br><br>1. Nvidia is an accounting fraud and "the next Enron"<br><br>2. Crypto is going to zero because AI will render it useless<br><br>3. US Congress is going to ban AI because it is so dangerous<br><br>4. The entire AI industry is being propped up by circular financing&hellip;</p>&mdash; The Kobeissi Letter (@KobeissiLetter) <a href="https://x.com/KobeissiLetter/status/2129044588325183870?ref_src=twsrc%5Etfw">December 5, 2026</a></blockquote><script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+</div></figure>
+
+
+
+<h2 class="bic-gutenberg-heading wp-heading wp-block-heading" id="h-is-nvidia-the-next-enron">Is Nvidia the Next Enron?</h2>
+
+
+
+<p>Enron, a Houston energy company, filed for bankruptcy in December 2001 after hiding debt in off-the-books companies. </p>
+
+
+
+<p>Congress responded with the Sarbanes-Oxley Act of 2002, which made auditors certify companies&rsquo; internal controls. That is the kind of sign-off Nvidia now says investors should not rely on.</p>
+
+
+
+<p><strong>The comparison is now circulating, but analysts reject it, pointing to Huang&rsquo;s return as CEO and his testimony as reasons for extra caution.</strong></p>
+
+
+
+<p>Analysts at the Kobeissi Letter cite more than 2,100 delayed filings to show delays are common.</p>
+
+
+
+<blockquote class="max-w-xl text-4.5 border-l-2 border-blue-600 pl-11 mb-9 select-all [&amp;_p]:!mb-0 wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p>&ldquo;A delayed filing warrants scrutiny, but it does not establish fraud,&rdquo; the newsletter <a href="https://x.com/KobeissiLetter/status/2128896490370114014" target="_blank" rel="noreferrer noopener nofollow">wrote</a>.</p>
+</blockquote>
+
+
+
+<p>However, research carries a warning. Professors Eli Bartov of NYU and Yaniv Konchitchki of UC Berkeley studied 2,115 first-time late filers.</p>
+
+
+
+<p>Their <a href="https://faculty.haas.berkeley.edu/yaniv/files/Papers_Publications/SEC-Filings-Regulatory-Deadlines-Capital-Market-Consequences_Bartov-Konchitchki_AH.pdf" target="_blank" rel="noreferrer noopener nofollow">study</a> found shares fell 2.93% on average around a late quarterly notice. The slide often lasted months, even for companies that filed within the extra five days.</p>
+
+
+
+<p>BeInCrypto flagged that benchmark in its <a href="https://beincrypto.com/nvidia-10-q-filing-delay-shares/" target="_blank" rel="noopener">earlier late-filing coverage</a> before the notice landed. Friday&rsquo;s after-hours drop of roughly 3% came close.</p>
+
+
+
+<p><strong>Nvidia now has until Wednesday, December 9, to file. Companies that missed that second deadline fared even worse in the study</strong>. </p>
+
+
+
+<p>Nvidia&rsquo;s notice warns the board investigation could still uncover more problems.</p>
+
+
+
+<p></p>
+<p>The post <a href="https://beincrypto.com/nvidia-first-late-filing-since-2006/">Is Nvidia the Next Enron? Stock Crashes After First Filing Miss in 20 Years</a> appeared first on <a href="https://beincrypto.com">BeInCrypto</a>.</p>
+]]></content:encoded>
+					
+		
+		
+		<media:content url="https://assets.beincrypto.com/img/kqtLU5YUAkvbmYKgniZ3-JPghc8=/smart/c912452218974e54b0c033ac4f4dd487" medium="image" width="300" height="150" type="image/jpeg" />
+<media:thumbnail url="https://assets.beincrypto.com/img/kqtLU5YUAkvbmYKgniZ3-JPghc8=/smart/c912452218974e54b0c033ac4f4dd487"/>
+
+	</item>
+		<item>
+		<title>Bitcoin Bull Willy Woo Sells 80% of His Holdings Months After Calling the Bottom</title>
+		<link>https://beincrypto.com/willy-woo-sells-80-percent-bitcoin/</link>
+		
+		<dc:creator><![CDATA[Lockridge Okoth]]></dc:creator>
+		<pubDate>Sat, 05 Dec 2026 07:11:08 +0000</pubDate>
+				<category><![CDATA[Markets]]></category>
+		<category><![CDATA[AI News]]></category>
+		<category><![CDATA[Bitcoin (BTC) News]]></category>
+		<category><![CDATA[Bitcoin Technology]]></category>
+		<category><![CDATA[Editor's Pick]]></category>
+		<guid isPermaLink="false">https://beincrypto.com/?p=885133</guid>
+
+					<description><![CDATA[<p>Willy Woo sold 80% of his Bitcoin months after calling the bottom, warning AI could threaten the code that secures it.</p>
+<p>The post <a href="https://beincrypto.com/willy-woo-sells-80-percent-bitcoin/">Bitcoin Bull Willy Woo Sells 80% of His Holdings Months After Calling the Bottom</a> appeared first on <a href="https://beincrypto.com">BeInCrypto</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p><strong>Willy Woo, one of Bitcoin&rsquo;s best-known on-chain analysts, sold 80% of his Bitcoin (BTC) on Saturday. He told paying subscribers he will decide next week whether to sell the rest.</strong></p>
+
+
+
+<p>His reason is artificial intelligence (AI). Woo warned that AI could speed up the math and quantum computing that threaten the code guarding Bitcoin wallets. He said he may sit out for years.</p>
+
+
+
+<h2 class="bic-gutenberg-heading wp-heading wp-block-heading" id="h-why-willy-woo-s-bitcoin-exit-surprised-so-many">Why Willy Woo&rsquo;s Bitcoin Exit Surprised So Many</h2>
+
+
+
+<p>Woo helped pioneer on-chain analysis. It reads Bitcoin&rsquo;s public transaction records to see what investors are doing.</p>
+
+
+
+<p>For most of this year, his read was bullish. On September 16, he put the odds that Bitcoin had bottomed at 90%.</p>
+
+
+
+<figure class="wp-block-embed is-type-rich is-provider-x wp-block-embed-x"><div class="wp-block-embed__wrapper">
+<blockquote class="twitter-tweet" data-width="500" data-dnt="true"><p lang="en" dir="ltr">I put the probability the bottom is in at 90%.<br><br>We are in an early bull market structure based on long term investor liquidity returning.</p>&mdash; Willy Woo (@willywoo) <a href="https://x.com/willywoo/status/2100120751575843170?ref_src=twsrc%5Etfw">September 16, 2026</a></blockquote><script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+</div></figure>
+
+
+
+<p>In October, his <a href="https://beincrypto.com/bitcoin-simulations-median-path-1m-2033/" target="_blank" rel="noreferrer noopener">10,000-path price simulation</a> put Bitcoin&rsquo;s median path at $1.03 million by February 2033. In November, he called market fear &ldquo;a gift&rdquo; and <a href="https://beincrypto.com/willy-woo-fear-bitcoin-bear-market/" target="_blank" rel="noreferrer noopener">rejected bear market fears</a>.</p>
+
+
+
+<p>Then the market turned. On Friday, Bitcoin <a href="https://beincrypto.com/bitcoin-crashes-below-50000-since-2024/" target="_blank" rel="noreferrer noopener">crashed below $50,000</a> for the first time since 2024, in a sell-off driven by quantum fears.</p>
+
+
+
+<p>A day later, Woo was out of most of his position. Investor Marc van der Chijs shared the subscriber note on X.</p>
+
+
+
+<figure class="wp-block-image size-full"><img decoding="async" src="https://assets.beincrypto.com/img/s5dOphuUKxJzF0qUyoA6a6EHYu8=/smart/2b867d0523924d57a66db60bed461167" alt="Willy Woo Sells 80% of His BTC, Warns AI Is Changing Everything" class="wp-image-885135"><figcaption class="wp-element-caption">Willy Woo Sells 80% of His BTC, Warns AI Is Changing Everything</figcaption></figure>
+
+
+
+<p><strong><em><a href="https://go.beincrypto.com/beincrypto-X" target="_blank" rel="noreferrer noopener">Follow us on X</a> to get the latest news as it happens</em></strong></p>
+
+
+
+<figure class="wp-block-embed is-type-rich is-provider-x wp-block-embed-x"><div class="wp-block-embed__wrapper">
+<blockquote class="twitter-tweet" data-width="500" data-dnt="true"><p lang="en" dir="ltr">Willy Woo sold 80% of his BTC position today and may get out completely next week (he sent an update to subscribers). He sees BTC as the canary in the coal mine for what is about to hit the world because of AI. I agree with him, it&rsquo;s incredible how fast the world is changing.</p>&mdash; Marc van der Chijs (@marcvanderchijs) <a href="https://x.com/marcvanderchijs/status/2129056748950741266?ref_src=twsrc%5Etfw">December 5, 2026</a></blockquote><script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+</div></figure>
+
+
+
+<p>Woo stressed that this is only his view. He said he hopes he is wrong.</p>
+
+
+
+<h2 class="bic-gutenberg-heading wp-heading wp-block-heading" id="h-how-ai-could-put-bitcoin-wallets-at-risk">How AI Could Put Bitcoin Wallets at Risk</h2>
+
+
+
+<p>Bitcoin wallets are locked by elliptic curve cryptography. The math is easy to run forward and practically impossible to reverse.</p>
+
+
+
+<p>If that lock broke, about 6.5 million BTC, roughly a third of supply, would be open to theft, Presidio Bitcoin <a href="https://github.com/presidiobtc/bitcoin-quantum" target="_blank" rel="noreferrer noopener nofollow">estimates</a>. Those coins sit in addresses whose public keys are already visible.</p>
+
+
+
+<p>The estimated cost of breaking the lock keeps falling. In March, Google Quantum AI <a href="https://research.google/blog/safeguarding-cryptocurrency-by-disclosing-quantum-vulnerabilities-responsibly/" target="_blank" rel="noreferrer noopener nofollow">said</a> a quantum computer with under 500,000 physical qubits could do it in minutes. That is about 20 times fewer qubits than earlier estimates.</p>
+
+
+
+<p>AI has now joined the race. On November 25, University of Texas computer scientist Scott Aaronson <a href="https://technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption" target="_blank" rel="noreferrer noopener nofollow">wrote</a> that he was &ldquo;virtually certain&rdquo; AI labs held cryptography &ldquo;bombshells.&rdquo; He added that he was far less sure what they were.</p>
+
+
+
+<p>OpenAI and Anthropic have since privately shared <a href="https://beincrypto.com/openai-shkreli-p-bqp-encryption-claim/" target="_blank" rel="noreferrer noopener">AI labs&rsquo; encryption discoveries</a> with US officials, the Financial Times reported. Neither lab has said whether Bitcoin&rsquo;s curve is affected.</p>
+
+
+
+<h2 class="bic-gutenberg-heading wp-heading wp-block-heading" id="h-why-others-are-not-following-woo-out">Why Others Are Not Following Woo Out</h2>
+
+
+
+<p>The one finding made public so far looks less dramatic. Anthropic&rsquo;s result targets newer post-quantum standards, not Bitcoin&rsquo;s curve. The company <a href="https://technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually" target="_blank" rel="noreferrer noopener nofollow">said</a> it has no practical, real-world consequences for today&rsquo;s security systems.</p>
+
+
+
+<p>CoinShares research head James Butterfill also pushed back. He <a href="https://coinshares.com/ro-en/insights/research-data/market-update-december-3rd-2026/" target="_blank" rel="noreferrer noopener nofollow">wrote</a> that the market is pricing a long-term risk like an immediate failure. He pointed to Project Eleven&rsquo;s earliest threat estimate of around 2030.</p>
+
+
+
+<p>Woo is not the first big name to sell on this fear. In January, Jefferies strategist Christopher Wood dropped a 10% Bitcoin allocation from his model portfolio over quantum risk.</p>
+
+
+
+<figure class="wp-block-embed is-type-rich is-provider-x wp-block-embed-x"><div class="wp-block-embed__wrapper">
+<blockquote class="twitter-tweet" data-width="500" data-dnt="true"><p lang="en" dir="ltr">Bloomberg reports that Christopher Wood, global head of equity strategy at Jefferies, has removed a 10% Bitcoin allocation from his model portfolio, citing concerns that advances in quantum computing could undermine Bitcoin&rsquo;s long-term security and its role as a store of value&hellip;</p>&mdash; Wu Blockchain (@WuBlockchain) <a href="https://x.com/WuBlockchain/status/2012107333829017725?ref_src=twsrc%5Etfw">January 16, 2026</a></blockquote><script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+</div></figure>
+
+
+
+<p>The fix now sits with Bitcoin&rsquo;s developers. Quantum topics grew from about 5% of messages on their main mailing list in 2024 to about 50% by March 2026, Presidio found. </p>
+
+
+
+<p>Woo&rsquo;s decision next week will show whether one of Bitcoin&rsquo;s best-known bulls walks away entirely.</p>
+<p>The post <a href="https://beincrypto.com/willy-woo-sells-80-percent-bitcoin/">Bitcoin Bull Willy Woo Sells 80% of His Holdings Months After Calling the Bottom</a> appeared first on <a href="https://beincrypto.com">BeInCrypto</a>.</p>
+]]></content:encoded>
+					
+		
+		
+		<media:content url="https://assets.beincrypto.com/img/t9RzYorVEB8B0pc9iJO2ZYBe-4I=/smart/04c64641085a4db5a3c6bcde0ab87e26" medium="image" width="300" height="150" type="image/jpeg" />
+<media:thumbnail url="https://assets.beincrypto.com/img/t9RzYorVEB8B0pc9iJO2ZYBe-4I=/smart/04c64641085a4db5a3c6bcde0ab87e26"/>
+<ticker>BTC</ticker>
+	</item>
+		<item>
+		<title>Zoomex Launches 100 USDT XAU/USDT Voucher For Stock Token Traders </title>
+		<link>https://beincrypto.com/zoomex-stock-token-trading-100-usdt-gold-voucher/</link>
+		
+		<dc:creator><![CDATA[Zoomex]]></dc:creator>
+		<pubDate>Fri, 04 Dec 2026 22:11:52 +0000</pubDate>
+				<category><![CDATA[Trading]]></category>
+		<category><![CDATA[Centralized Exchanges (CEX)]]></category>
+		<guid isPermaLink="false">https://beincrypto.com/?p=885100</guid>
+
+					<description><![CDATA[<p>Zoomex has launched a new promotion: traders who complete 50 USDT in Stock Token trading volume will receive a 100 USDT XAUUSDT Position Voucher. The campaign runs from December 3, 2026 to December 20, 2026, 8:00 (UTC). How the promotion works The mechanics are simple. A trader reaches 50 USDT in Stock Token trading volume</p>
+<p>The post <a href="https://beincrypto.com/zoomex-stock-token-trading-100-usdt-gold-voucher/">Zoomex Launches 100 USDT XAU/USDT Voucher For Stock Token Traders </a> appeared first on <a href="https://beincrypto.com">BeInCrypto</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p>Zoomex has launched a new promotion: traders who complete 50 USDT in Stock Token trading volume will receive a 100 USDT XAUUSDT Position Voucher. The campaign runs from December 3, 2026 to December 20, 2026, 8:00 (UTC).</p>
+
+
+
+<h2 class="bic-gutenberg-heading wp-heading wp-block-heading" id="h-how-the-promotion-works"><strong>How the promotion works</strong></h2>
+
+
+
+<p>The mechanics are simple. A trader reaches 50 USDT in Stock Token trading volume on Zoomex during the event period and receives a 100 USDT XAUUSDT Position Voucher. The voucher links two markets in one offer: Stock Tokens, which track the price of real-world shares, and XAUUSDT, the gold perpetual contract that Zoomex lists in its derivatives lineup. Full eligibility details and voucher terms are published on the official event page, so participants can check the exact rules before they start trading.</p>
+
+
+
+<h2 class="bic-gutenberg-heading wp-heading wp-block-heading" id="h-what-stock-tokens-are"><strong>What Stock Tokens are</strong></h2>
+
+
+
+<p>Stock Tokens are blockchain-based digital assets that represent real-world shares. They let investors gain exposure to the price movements of a stock without directly holding traditional shares. For users who are already active in crypto, this offers a way to follow equity markets from the same platform where they trade digital assets.</p>
+
+
+
+<figure class="wp-block-image size-full"><img decoding="async" src="https://assets.beincrypto.com/img/n4Rwqb9kV7KQGOemT4VSUhyr6AE=/smart/7c7e53dab83648aeb9e44be44ef1cd50" alt="" class="wp-image-885101"><figcaption class="wp-element-caption">Source: <a href="https://www.zoomex.com/trade/alpha/trade?address=Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh">Zoomex</a></figcaption></figure>
+
+
+
+<h2 class="bic-gutenberg-heading wp-heading wp-block-heading" id="h-why-it-matters-for-users"><strong>Why it matters for users</strong></h2>
+
+
+
+<p>The promotion links two parts of Zoomex&rsquo;s TradFi lineup: Stock Tokens and the XAUUSDT gold perpetual. The requirement, the reward and the event period are stated on the event page, and the same conditions apply to every participant.</p>
+
+
+
+<p>The voucher is used to open a position in a leveraged perpetual contract. Leveraged trading carries a high level of risk, and participants should review the voucher terms before using it.</p>
+
+
+
+<p><strong>Event details</strong></p>
+
+
+
+<ol class="bic-gutenberg-list wp-list list-decimal list-inside ">
+<li>Task: complete 50 USDT in Stock Token trading volume</li>
+
+
+
+<li>Reward: 100 USDT XAUUSDT Position Voucher</li>
+
+
+
+<li>Event period: December 3, 2026 to December 20, 2026, 8:00 (UTC)</li>
+
+
+
+<li>More information:<a href="https://www.zoomex.com/en/event/stocktokens-copy-5b0998-copy-256895"> Zoomex Stock Tokens event page</a></li>
+</ol>
+
+
+
+<h2 class="bic-gutenberg-heading wp-heading wp-block-heading" id="h-about-zoomex"><strong>About Zoomex</strong></h2>
+
+
+
+<p>Founded in 2021, Zoomex is a global cryptocurrency trading platform focused on derivatives trading, serving over 3 million registered users across 35+ countries and regions and offering 700+ trading pairs. It also offers spot trading, TradFi contracts, Prediction Markets, Copy Trading, and tools including Zoomex AI, Strategy Center, and Grid Trading.</p>
+
+
+
+<p>Guided by Clear &middot; Transparent &middot; Fair, Zoomex combines intuitive interfaces, transparent account and trading information, and consistent execution under clearly defined rules.</p>
+
+
+
+<p>Zoomex has completed security audits by Hacken and maintains MSB registrations in the U.S. and Canada, NFA registration in the U.S., and AUSTRAC registration in Australia. Its public disclosures cover reserves, security, compliance, fees, and trading rules.</p>
+
+
+
+<p>Zoomex is the Official Crypto Exchange Partner of TGR Haas F1 Team and has collaborated with professional tennis players competing at Wimbledon.</p>
+
+
+
+<p>Follow Zoomex on <a href="https://x.com/ZoomexOfficial">X</a>, <a href="https://t.me/zoomex_com">Telegram</a> and <a href="https://www.youtube.com/channel/UCMIdiGEYrQHu-T_xrE9B88g">YouTube</a>.</p>
+<p>The post <a href="https://beincrypto.com/zoomex-stock-token-trading-100-usdt-gold-voucher/">Zoomex Launches 100 USDT XAU/USDT Voucher For Stock Token Traders </a> appeared first on <a href="https://beincrypto.com">BeInCrypto</a>.</p>
+]]></content:encoded>
+					
+		
+		
+		<media:content url="https://assets.beincrypto.com/img/RrIz_bzAyxdIgjX1a_DVRzcVEZE=/smart/23425f7e4b6842089e25d40ef6d44f53" medium="image" width="300" height="150" type="image/png" />
+<media:thumbnail url="https://assets.beincrypto.com/img/RrIz_bzAyxdIgjX1a_DVRzcVEZE=/smart/23425f7e4b6842089e25d40ef6d44f53"/>
+
+	</item>
+		<item>
+		<title>Zoomex Upgrade Adds Copy Trading Auto Margin And Faster Orders</title>
+		<link>https://beincrypto.com/zoomex-copy-trading-auto-margin-platform-upgrade/</link>
+		
+		<dc:creator><![CDATA[Zoomex]]></dc:creator>
+		<pubDate>Fri, 04 Dec 2026 22:06:09 +0000</pubDate>
+				<category><![CDATA[Trading]]></category>
+		<category><![CDATA[Centralized Exchanges (CEX)]]></category>
+		<guid isPermaLink="false">https://beincrypto.com/?p=885091</guid>
+
+					<description><![CDATA[<p>Zoomex has rolled out a platform upgrade covering copy trading, order execution, charts, U.S. stock contracts and its mobile app. The release adds a clearer asset view and auto margin to copy trading, faster order placement and smoother charts to derivatives trading, improved split alerts for stock contracts and a faster, smoother app. Zoomex AI</p>
+<p>The post <a href="https://beincrypto.com/zoomex-copy-trading-auto-margin-platform-upgrade/">Zoomex Upgrade Adds Copy Trading Auto Margin And Faster Orders</a> appeared first on <a href="https://beincrypto.com">BeInCrypto</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p>Zoomex has rolled out a platform upgrade covering copy trading, order execution, charts, U.S. stock contracts and its mobile app. The release adds a clearer asset view and auto margin to copy trading, faster order placement and smoother charts to derivatives trading, improved split alerts for stock contracts and a faster, smoother app. Zoomex AI and additional automation options in Strategy Center and Grid Trading are part of the same release.</p>
+
+
+
+<p>For a platform focused on derivatives, where positions move quickly and leverage amplifies every decision, the upgrade focuses on making assets, orders and risk settings easier to read at a glance.</p>
+
+
+
+<h2 class="bic-gutenberg-heading wp-heading wp-block-heading" id="h-copy-trading-clearer-assets-and-auto-margin"><strong>Copy Trading: Clearer Assets and Auto Margin</strong></h2>
+
+
+
+<p>Copy Trading on Zoomex lets traders follow a Master Trader and copy trades automatically, while keeping control over copy mode, margin mode, leverage, order size and take profit and stop loss settings. The upgrade makes the follower&rsquo;s funds easier to read.</p>
+
+
+
+<p>In the Copy Trading account, funds fall into three figures. Total Assets is everything in the account. Available Assets is the part not yet assigned to a Master Trader. Available Balance is money assigned to a specific Master Trader but not yet used in a position. Funds used in open positions are locked until the position is closed.</p>
+
+
+
+<figure class="wp-block-image size-full"><img decoding="async" src="https://assets.beincrypto.com/img/RsLA3kZjOE9C9mwUk5_mBlm5SRk=/smart/6ef378463d6c44e4945de7451629f1da" alt="" class="wp-image-885094"><figcaption class="wp-element-caption">Source: <a href="https://www.zoomex.com/en/copy-trade">Zoomex</a></figcaption></figure>
+
+
+
+<p>A simple example shows how this works. A follower moves 1,000 USDT into the Copy Trading account and follows three Master Traders, assigning 250 USDT, 200 USDT and 500 USDT. The remaining 50 USDT shows as available and can be assigned later. Each copy trade has its own funds and its own profit and loss, so one copy does not affect another. These parameters are set separately for each Master Trader.</p>
+
+
+
+<p>The upgrade also adds auto margin to Copy Trading, designed to help reduce liquidation risk on isolated margin positions. Zoomex&rsquo;s Auto-Margin Replenishment function in derivatives trading follows a similar idea: it adds margin to an isolated position from the available balance and stops once leverage reaches 1x. Auto margin does not remove risk, and copy trading carries risk, including the possibility of losing the allocated funds.</p>
+
+
+
+<figure class="wp-block-image size-full"><img decoding="async" src="https://assets.beincrypto.com/img/xVNBcAhzvOoJ8rRhj5tddJvwVqg=/smart/d70254fae99648aaa36f37f57baf1e74" alt="" class="wp-image-885093"><figcaption class="wp-element-caption">Source: <a href="https://www.zoomex.com/en/copy-trade/traders?leader_user_id=573288596">Zoomex</a></figcaption></figure>
+
+
+
+<p>The main terms are published in advance. Copy Trading supports USDT, with a minimum copy amount of 20 USDT and a maximum of 20,000 USDT, and followers can follow up to 10 Master Traders at once. Trading and funding fees match those on Zoomex derivatives, and VIP fee rates apply. Full rules are available in the<a href="https://support.zoomex.com/en/articles/34838703569561"> Copy Trading FAQ</a>.</p>
+
+
+
+<h2 class="bic-gutenberg-heading wp-heading wp-block-heading" id="h-trading-faster-orders-and-smoother-charts"><strong>Trading: Faster Orders and Smoother Charts</strong></h2>
+
+
+
+<p>Order placement is now faster and the trading chart smoother. For traders using leverage, quicker order handling and more responsive charts make entries, exits and stop adjustments easier to manage in fast markets. All orders are processed under the same published rules, regardless of size.</p>
+
+
+
+<figure class="wp-block-image size-full"><img decoding="async" src="https://assets.beincrypto.com/img/e7aCT9gZmNTjkRYhHoQZsg4TMng=/smart/0ccad90eadcd43e2b3215800f4edb75a" alt="" class="wp-image-885096"><figcaption class="wp-element-caption">Source: <a href="https://www.zoomex.com/en/futures/BTCUSDT">Zoomex</a></figcaption></figure>
+
+
+
+<h2 class="bic-gutenberg-heading wp-heading wp-block-heading" id="h-funds-deposits-and-fiat-purchases"><strong>Funds: Deposits and Fiat Purchases</strong></h2>
+
+
+
+<p>Traders can already deposit crypto by selecting the coin and network and choosing either the Funding or the Trading account as the receiving account. Each on-chain deposit can be checked afterwards under asset records, including address and TXID. Traders can also buy crypto with 35 fiat currencies, receiving USDT, BTC or ETH.&nbsp;</p>
+
+
+
+<figure class="wp-block-image size-full"><img decoding="async" src="https://assets.beincrypto.com/img/KGk7636PjXYVMky1at4MgnJ6kL8=/smart/a9c26a8f65144c4bb8d2f3539ed037f2" alt="" class="wp-image-885095"></figure>
+
+
+
+<p>Source: <a href="https://www.zoomex.com/en/fiat">Zoomex</a></p>
+
+
+
+<p>Zoomex does not charge a transaction fee on these purchases, although third-party providers may apply their own, and withdrawals are restricted for 24 to 48 hours after a deposit through a service provider. Details are in the<a href="https://support.zoomex.com/en/articles/34681720707865"> deposit guide</a>.</p>
+
+
+
+<p><strong>U.S. Stocks: Better Split Alerts</strong></p>
+
+
+
+<p>Zoomex&rsquo;s Stock Perpetuals let traders take long or short positions on U.S. equities 24/7, margined and settled in USDT, with cross or isolated margin. The lineup passed 50 contracts in September 2026. These are derivatives that track a stock&rsquo;s price and do not confer stock ownership or shareholder rights.</p>
+
+
+
+<figure class="wp-block-image size-full"><img decoding="async" src="https://assets.beincrypto.com/img/ivWe3wTtcqppXEw0S8K9JYG1ccI=/smart/b52b8cb40bbc49c390dac8354ddaada6" alt="" class="wp-image-885092"><figcaption class="wp-element-caption">Source: <a href="https://www.zoomex.com/en/tradfi">Zoomex</a></figcaption></figure>
+
+
+
+<p>A stock split changes a company&rsquo;s share price and share count, so traders with open positions on stock contracts need timely notice. Zoomex has upgraded its split alerts to address this.&nbsp;</p>
+
+
+
+<h2 class="bic-gutenberg-heading wp-heading wp-block-heading" id="h-zoomex-ai-and-strategy-center"><strong>Zoomex AI and Strategy Center</strong></h2>
+
+
+
+<p>Zoomex AI, the MCP service connecting Zoomex market data and account information to AI clients such as Claude, Cursor and VS Code, is part of the release, along with additional strategy automation options in Strategy Center and Grid Trading. Zoomex AI works on one principle: the assistant prepares an order, and the trader reviews and confirms it before it is submitted.</p>
+
+
+
+<p><strong>App: Faster and Smoother Experience</strong></p>
+
+
+
+<p>The Zoomex app has been updated for a faster, smoother experience. The latest version is available on the<a href="https://apps.apple.com/us/app/zmex-crypto-bitcoin-trading/id6711352543"> App Store</a>.</p>
+
+
+
+<figure class="wp-block-image size-full"><img decoding="async" src="https://assets.beincrypto.com/img/WoG-ki4SesL-UMIezaXkf4J18DE=/smart/dfa726705a3c4044bd1d9238792b34bb" alt="" class="wp-image-885097"><figcaption class="wp-element-caption">Source: <a href="https://apps.apple.com/us/app/zmex-crypto-bitcoin-trading/id6711352543">Zoomex</a></figcaption></figure>
+
+
+
+<h2 class="bic-gutenberg-heading wp-heading wp-block-heading" id="h-getting-started"><strong>Getting Started</strong></h2>
+
+
+
+<p>The upgrade is available to Zoomex users in supported regions. Traders can trade BTC, ETH, SOL, stock-linked contracts such as NVDA and AAPL, and gold via XAUT on Zoomex. Copy Trading is available on the<a href="https://www.zoomex.com/en/copy-trade"> Zoomex Copy Trading page</a>. Availability varies by local regulation.</p>
+
+
+
+<h2 class="bic-gutenberg-heading wp-heading wp-block-heading" id="h-about-zoomex"><strong>About Zoomex</strong></h2>
+
+
+
+<p>Founded in 2021, Zoomex is a global cryptocurrency trading platform focused on derivatives trading, serving over 3 million registered users across 35+ countries and regions and offering 700+ trading pairs. It also offers spot trading, TradFi contracts, Prediction Markets, Copy Trading, and tools including Zoomex AI, Strategy Center, and Grid Trading.</p>
+
+
+
+<p>Guided by Clear &middot; Transparent &middot; Fair, Zoomex combines intuitive interfaces, transparent account and trading information, and consistent execution under clearly defined rules.</p>
+
+
+
+<p>Zoomex has completed security audits by Hacken and maintains MSB registrations in the U.S. and Canada, NFA registration in the U.S., and AUSTRAC registration in Australia. Its public disclosures cover reserves, security, compliance, fees, and trading rules.</p>
+
+
+
+<p>Zoomex is the Official Crypto Exchange Partner of TGR Haas F1 Team and has collaborated with professional tennis players competing at Wimbledon.</p>
+
+
+
+<p>Follow Zoomex on <a href="https://x.com/ZoomexOfficial">X</a>, <a href="https://t.me/zoomex_com">Telegram</a> and <a href="https://www.youtube.com/channel/UCMIdiGEYrQHu-T_xrE9B88g">YouTube</a>.</p>
+<p>The post <a href="https://beincrypto.com/zoomex-copy-trading-auto-margin-platform-upgrade/">Zoomex Upgrade Adds Copy Trading Auto Margin And Faster Orders</a> appeared first on <a href="https://beincrypto.com">BeInCrypto</a>.</p>
+]]></content:encoded>
+					
+		
+		
+		<media:content url="https://assets.beincrypto.com/img/N1GxO-DGNSAYXDn9GpnLtzfj0Ho=/smart/046656d599c84564886b01a63cf9ac0c" medium="image" width="300" height="150" type="image/png" />
+<media:thumbnail url="https://assets.beincrypto.com/img/N1GxO-DGNSAYXDn9GpnLtzfj0Ho=/smart/046656d599c84564886b01a63cf9ac0c"/>
+
+	</item>
+		<item>
+		<title>New Report Reveals Secret Encryption Discovery as Martin Shkreli Makes Explosive P=BQP Claim</title>
+		<link>https://beincrypto.com/openai-shkreli-p-bqp-encryption-claim/</link>
+		
+		<dc:creator><![CDATA[Lockridge Okoth]]></dc:creator>
+		<pubDate>Fri, 04 Dec 2026 20:27:39 +0000</pubDate>
+				<category><![CDATA[Security]]></category>
+		<category><![CDATA[AI News]]></category>
+		<category><![CDATA[Bitcoin (BTC) News]]></category>
+		<category><![CDATA[Editor's Pick]]></category>
+		<guid isPermaLink="false">https://beincrypto.com/?p=885082</guid>
+
+					<description><![CDATA[<p>OpenAI quietly briefed US officials on an encryption discovery. Martin Shkreli claims it is P=BQP. Here is what is verified.</p>
+<p>The post <a href="https://beincrypto.com/openai-shkreli-p-bqp-encryption-claim/">New Report Reveals Secret Encryption Discovery as Martin Shkreli Makes Explosive P=BQP Claim</a> appeared first on <a href="https://beincrypto.com">BeInCrypto</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p><strong>OpenAI and Anthropic privately shared discoveries with US officials about the encryption that protects banks, governments, and global communications, the Financial Times reported. Neither lab has said publicly what it found.</strong></p>
+
+
+
+<p>Martin Shkreli, the former hedge fund manager, now claims to know. Bitcoin (BTC), secured by similar math, traded at $48,420 as of this writing, down 8.5% in 24 hours.</p>
+
+
+
+<figure class="wp-block-image size-full"><img decoding="async" src="https://assets.beincrypto.com/img/9sOZM4J98DRWGAavlYY7NHCH2Y0=/smart/4cad14b8ca644ef58382e69613e781a6" alt="Bitcoin Price Performance. Source: BeInCrypto" class="wp-image-885084"><figcaption class="wp-element-caption">Bitcoin Price Performance. Source: BeInCrypto</figcaption></figure>
+
+
+
+<h2 class="bic-gutenberg-heading wp-heading wp-block-heading" id="h-what-the-nsa-says-the-ai-labs-found">What the NSA Says the AI Labs Found</h2>
+
+
+
+<p>The National Security Agency (NSA) said unspecified AI discoveries pose a &ldquo;significant threat&rdquo; to systems protecting sensitive data. It <a href="https://beincrypto.com/nsa-quantum-proof-encryption-bitcoin-exposed/" target="_blank" rel="noreferrer noopener">urged a faster move to post-quantum cryptography</a>, encryption built to resist quantum computers.</p>
+
+
+
+<p>According to the FT, however, the findings differ from the papers Anthropic published Monday and leave RSA encryption intact.</p>
+
+
+
+<figure class="wp-block-embed is-type-rich is-provider-x wp-block-embed-x"><div class="wp-block-embed__wrapper">
+<blockquote class="twitter-tweet" data-width="500" data-dnt="true"><p lang="en" dir="ltr">BREAKING: Anthropic and OpenAI systems are 'highly vulnerable to Chinese and other nation-state hackers' according to security reviews, reported by Financial Times.</p>&mdash; The Spectator Index (@spectatorindex) <a href="https://x.com/spectatorindex/status/2128943653251104955?ref_src=twsrc%5Etfw">December 4, 2026</a></blockquote><script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+</div></figure>
+
+
+
+<p>In contrast, the Cybersecurity and Infrastructure Security Agency (CISA) said the advances pose no immediate, widespread threat.</p>
+
+
+
+<p>However, the labs may struggle to guard these findings. Security reviews rate both near level 3 of 5 on a RAND Corporation scale, the FT reported. That stops criminal gangs, not state hackers.</p>
+
+
+
+<blockquote class="max-w-xl text-4.5 border-l-2 border-blue-600 pl-11 mb-9 select-all [&amp;_p]:!mb-0 wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p>&ldquo;Anthropic and OpenAI are not even fully at Rand SL-3, which is well below what you need to protect against a highly capable nation-state actor like China,&rdquo; the Financial Times <a href="https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3" target="_blank" rel="noreferrer noopener nofollow">reported</a>, citing Brianna Rosen, a former White House National Security Council official, who pointed to China.</p>
+</blockquote>
+
+
+
+<h2 class="bic-gutenberg-heading wp-heading wp-block-heading" id="h-what-shkreli-claims-and-what-remains-unproven">What Shkreli Claims, and What Remains Unproven</h2>
+
+
+
+<p>Citing unnamed sources, Martin Shkreli relayed the claims from Godel Terminal, a data platform he co-founded. He alleged OpenAI disclosed a proof that P equals BQP to the intelligence community.</p>
+
+
+
+<figure class="wp-block-embed is-type-rich is-provider-x wp-block-embed-x"><div class="wp-block-embed__wrapper">
+<blockquote class="twitter-tweet" data-width="500" data-dnt="true"><p lang="en" dir="ltr">posted on Godel Terminal 5 min ago:<br><br>**OPENAI DISCLOSES P=BQP TO INTELLIGENCE COMMUNITY, SOURCES<br><br>**OPENAI ALGORITHM FOR P=BQP IS PRESENTLY GALACTIC, BUT NOT EXPECTED TO STAY, SOURCES<br><br>**MOST CRYPTOGRAPHY WILL BE AFFECTED, CURRENT SYSTEMS WILL NOT &ldquo;WEATHER THE STORM&rdquo;, SOURCES</p>&mdash; Martin Shkreli (@MartinShkreli) <a href="https://x.com/MartinShkreli/status/2128941103760220336?ref_src=twsrc%5Etfw">December 4, 2026</a></blockquote><script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+</div></figure>
+
+
+
+<p><strong>In plain terms, P equals BQP would mean ordinary computers can efficiently solve anything a quantum computer can. Quantum machines can, in theory, break RSA and every elliptic curve, including Bitcoin&rsquo;s secp256k1.</strong></p>
+
+
+
+<p>He called the algorithm &ldquo;galactic,&rdquo; meaning too slow to run in practice, for now. Minutes later, he posted that P-256 has a &ldquo;practical break.&rdquo;</p>
+
+
+
+<figure class="wp-block-embed is-type-rich is-provider-x wp-block-embed-x"><div class="wp-block-embed__wrapper">
+<blockquote class="twitter-tweet" data-width="500" data-dnt="true"><p lang="en" dir="ltr">** P-256 CURVE HAS PRACTICAL BREAK, SOURCES <a href="https://t.co/YYFJbirRVt">https://t.co/YYFJbirRVt</a></p>&mdash; Martin Shkreli (@MartinShkreli) <a href="https://x.com/MartinShkreli/status/2128943255794630676?ref_src=twsrc%5Etfw">December 4, 2026</a></blockquote><script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+</div></figure>
+
+
+
+<p>P-256 secures passkey logins, Apple&rsquo;s Secure Enclave chip, and much web traffic. Bitcoin uses a different curve.</p>
+
+
+
+<p>Shkreli has said he holds OpenAI shares. His partner, Chelsea Voss, spent seven years at OpenAI. OpenAI did not respond to the FT&rsquo;s request for comment.</p>
+
+
+
+<h2 class="bic-gutenberg-heading wp-heading wp-block-heading" id="h-why-the-encryption-clock-matters-for-bitcoin-holders">Why the Encryption Clock Matters for Bitcoin Holders</h2>
+
+
+
+<p>No P equals BQP proof has been published. Cloudflare CEO Matthew Prince, whose deleted post rattled markets, later said time remains.</p>
+
+
+
+<p>Still, the NSA says rivals already store encrypted data to unlock later. Meanwhile, Bitcoin developers are still debating <a href="https://beincrypto.com/will-ai-quantum-break-bitcoin-2027/" target="_blank" rel="noreferrer noopener">quantum-resistant upgrade timelines</a>.</p>
+
+
+
+<p>BeInCrypto earlier reported that 6.04 million BTC sit in <a href="https://beincrypto.com/nsa-quantum-proof-encryption-bitcoin-exposed/" target="_blank" rel="noreferrer noopener">wallets with exposed keys</a>. Neither OpenAI nor the NSA has said whether the undisclosed finding affects Bitcoin&rsquo;s curve.</p>
+<p>The post <a href="https://beincrypto.com/openai-shkreli-p-bqp-encryption-claim/">New Report Reveals Secret Encryption Discovery as Martin Shkreli Makes Explosive P=BQP Claim</a> appeared first on <a href="https://beincrypto.com">BeInCrypto</a>.</p>
+]]></content:encoded>
+					
+		
+		
+		<media:content url="https://assets.beincrypto.com/img/a4ccy9lKVPvl4ZX5LhdW5VWKO7I=/smart/52b5a705be4d4c45ab8d5ce6d53255e3" medium="image" width="300" height="150" type="image/jpeg" />
+<media:thumbnail url="https://assets.beincrypto.com/img/a4ccy9lKVPvl4ZX5LhdW5VWKO7I=/smart/52b5a705be4d4c45ab8d5ce6d53255e3"/>
+
+	</item>
+		<item>
+		<title>Did Cloudflare CEO Intentionally Crash Bitcoin To Pump His Own Stock?</title>
+		<link>https://beincrypto.com/cloudflare-ceo-bitcoin-crash-stock-manipulation-investigation/</link>
+		
+		<dc:creator><![CDATA[Mohammad Shahid]]></dc:creator>
+		<pubDate>Fri, 04 Dec 2026 19:44:06 +0000</pubDate>
+				<category><![CDATA[Markets]]></category>
+		<category><![CDATA[AI News]]></category>
+		<category><![CDATA[Bitcoin (BTC) News]]></category>
+		<category><![CDATA[Editor's Pick]]></category>
+		<category><![CDATA[Editor’s Choice]]></category>
+		<category><![CDATA[US Crypto News]]></category>
+		<guid isPermaLink="false">https://beincrypto.com/?p=885074</guid>
+
+					<description><![CDATA[<p>Accusations of market manipulation are mounting against Cloudflare CEO Matthew Prince following Bitcoin&#8217;s December 3 crash.&#160; Critics allege that Prince spread fear about Bitcoin&#8217;s cryptographic security before his company promoted its own security services and its stock surged 13%.&#160; BeInCrypto Research independently examined minute-by-minute trading data, blockchain transactions, derivatives markets, SEC filings and the sequence</p>
+<p>The post <a href="https://beincrypto.com/cloudflare-ceo-bitcoin-crash-stock-manipulation-investigation/">Did Cloudflare CEO Intentionally Crash Bitcoin To Pump His Own Stock?</a> appeared first on <a href="https://beincrypto.com">BeInCrypto</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p><strong>Accusations of market manipulation are mounting against Cloudflare CEO Matthew Prince following Bitcoin&rsquo;s December 3 crash.&nbsp;</strong></p>
+
+
+
+<p>Critics allege that Prince spread fear about <a href="https://beincrypto.com/bitcoin-crashes-below-50000-since-2024/" target="_blank" rel="noreferrer noopener">Bitcoin&rsquo;s cryptographic security</a> before his company promoted its own security services and its stock surged 13%.&nbsp;</p>
+
+
+
+<p><strong>BeInCrypto Research independently examined minute-by-minute trading data, blockchain transactions, derivatives markets, SEC filings and the sequence of public announcements.&nbsp;</strong></p>
+
+
+
+<p>Our investigation found insufficient evidence to substantiate the market manipulation allegations. However, serious questions remain about Prince&rsquo;s public communications and his company&rsquo;s commercial interests.</p>
+
+
+
+<figure class="wp-block-image size-full"><img decoding="async" src="https://assets.beincrypto.com/img/crdGlcytaFtZLEc9Uko2RvdpzMo=/smart/8dba163df73f4a1aab11bfa229e83074" alt="cloudflare ceo market manipulation investigation" class="wp-image-885075"></figure>
+
+
+
+<p><strong>Key findings from our investigation:</strong></p>
+
+
+
+<ul class="bic-gutenberg-list wp-list list-disc ">
+<li>Bitcoin fell just 0.2% in the 52 minutes following Prince&rsquo;s initial warning.</li>
+
+
+
+<li>Nearly 60% of the eventual price decline occurred six hours or more after his first post.</li>
+
+
+
+<li>At least 2,900 BTC from early mining rewards moved to fresh addresses, with no subsequent spending identified at our research cutoff.</li>
+
+
+
+<li>7 Cloudflare insiders sold $38.17 million in shares before the rally under previously established trading plans.</li>
+
+
+
+<li>No public evidence reviewed connects Prince or a recipient of the confidential briefing to a profitable event-related trade.</li>
+</ul>
+
+
+
+<h2 class="bic-gutenberg-heading wp-heading wp-block-heading" id="h-did-matthew-prince-s-tweets-really-crash-bitcoin"><strong>Did Matthew Prince&rsquo;s Tweets Really Crash Bitcoin?</strong></h2>
+
+
+
+<p>At 03:25 UTC on December 3, Prince<a href="https://x.com/eastdakota/status/2128329678633287903" target="_blank" rel="noreferrer noopener nofollow"> published a warning</a> that would dominate crypto discussions throughout the day.</p>
+
+
+
+<blockquote class="max-w-xl text-4.5 border-l-2 border-blue-600 pl-11 mb-9 select-all [&amp;_p]:!mb-0 wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p><em>&ldquo;Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it&rsquo;s a big deal.&rdquo;</em></p>
+</blockquote>
+
+
+
+<p>17 minutes later, he advised readers to assume that systems using RSA or elliptic-curve cryptography were within scope.&nbsp;</p>
+
+
+
+<p>When questioned about whether RSA-2048 had been cracked, Prince replied: &ldquo;There are things worse than that.&rdquo;</p>
+
+
+
+<p><strong>That reply was subsequently deleted.</strong></p>
+
+
+
+<p>Bitcoin uses elliptic-curve cryptography to authorize transactions. Understandably, investors were alarmed. Yet our trading data reveals something unexpected.</p>
+
+
+
+<p>Bitcoin barely moved.</p>
+
+
+
+<p>BeInCrypto analysts independently examined one-minute trading data from Hyperliquid and Binance.&nbsp;</p>
+
+
+
+<p><strong>During the first 52 minutes following Prince&rsquo;s main warning, Bitcoin traded within a narrow price range.</strong></p>
+
+
+
+<figure class="wp-block-table"><table class="has-fixed-layout"><tbody><tr><td><strong>Time (UTC)</strong></td><td><strong>Event</strong></td><td><strong>BTC Price (Hyperliquid)</strong></td></tr><tr><td>03:25</td><td>Prince&rsquo;s initial warning</td><td>$59,382</td></tr><tr><td>03:42</td><td>Subsequently deleted reply</td><td>$59,380</td></tr><tr><td>04:17</td><td>First sustained sell-off</td><td>$59,258</td></tr><tr><td>05:18</td><td>Elon Musk issues warning</td><td>$58,404</td></tr><tr><td>09:15</td><td>Steepest selling leg begins</td><td>$55,917</td></tr><tr><td>12:55</td><td>Session low</td><td>$50,823</td></tr></tbody></table><figcaption class="wp-element-caption"><em>Source: BeInCrypto Research, Hyperliquid and</em><a href="https://data.binance.vision/data/spot/daily/klines/BTCUSDT/1m/BTCUSDT-1m-2026-12-03.zip"><em> Binance historical trading data</em></a><em>. Prices represent minute-bar opening prices, except the session low.</em></figcaption></figure>
+
+
+
+<figure class="wp-block-image size-full"><img decoding="async" src="https://assets.beincrypto.com/img/1XUW6Lpj5L3Zzpp-A4ygxnH_X_k=/smart/be51a724457b4cbd9cca2a67ef3303c7" alt="" class="wp-image-885077"><figcaption class="wp-element-caption"><strong>Bitcoin&rsquo;s four-stage crash came almost an hour after the Cloudflare CEO&rsquo;s tweet</strong></figcaption></figure>
+
+
+
+<p>The timing challenges the widely circulated narrative that six words from Cloudflare&rsquo;s CEO directly crashed Bitcoin.</p>
+
+
+
+<h2 class="bic-gutenberg-heading wp-heading wp-block-heading" id="h-what-actually-drove-bitcoin-s-14-crash"><strong>What Actually Drove Bitcoin&rsquo;s 14% Crash?</strong></h2>
+
+
+
+<p>The sell-off developed in four distinct stages.</p>
+
+
+
+<p>Major news accounts relayed Prince&rsquo;s warnings shortly after 05:00 UTC. Selling accelerated around 05:10, eight minutes before Elon Musk<a href="https://x.com/elonmusk/status/2128358091607642482" target="_blank" rel="noreferrer noopener nofollow"> issued his own warning</a> about older cryptographic protocols.</p>
+
+
+
+<p>Bitcoin fell another 3.5% over the following hour.</p>
+
+
+
+<p>Meanwhile, something unusual was happening on the Bitcoin blockchain.</p>
+
+
+
+<p><strong>BeInCrypto&rsquo;s on-chain analysts identified 58 mining rewards from 2009 and 2010 that moved following the warnings. Together, they held 2,900 BTC.</strong></p>
+
+
+
+<p>Sixteen of those rewards had moved before 09:15 UTC, when Bitcoin entered its steepest decline. The cryptocurrency fell 7.2% in just 39 minutes.</p>
+
+
+
+<p>However, the destination addresses tell an important story.</p>
+
+
+
+<figure class="wp-block-table"><table class="has-fixed-layout"><tbody><tr><td><strong>On-Chain Finding</strong></td><td><strong>BeInCrypto Research</strong></td></tr><tr><td>Early mining rewards moved</td><td>58</td></tr><tr><td>Total BTC transferred</td><td>2,900</td></tr><tr><td>Transfers to P2WSH outputs</td><td>55</td></tr><tr><td>Transfers to P2WPKH outputs</td><td>3</td></tr><tr><td>Destination outputs subsequently spent at cutoff</td><td>0</td></tr></tbody></table><figcaption class="wp-element-caption"><em>Source: BeInCrypto Research and independently verified</em><a href="https://findsatoshi.work/cases/early-coins-on-the-move"><em> Bitcoin transactions</em></a><em>.</em></figcaption></figure>
+
+
+
+<p>The transfers concealed previously exposed public keys, making their pattern consistent with precautionary custody upgrades. Blockchain data alone cannot establish the owners&rsquo; intentions or rule out theft.</p>
+
+
+
+<figure class="wp-block-image size-full"><img decoding="async" src="https://assets.beincrypto.com/img/SL1gAsrE1LHv1L9R9ENKueKQcbQ=/smart/a5b41bcc10cb4c5fbc5761147dbe7816" alt="" class="wp-image-885076"><figcaption class="wp-element-caption"><strong>Early Bitcoin mining rewards moving throughout December 3&ndash;4</strong></figcaption></figure>
+
+
+
+<p>There is stronger evidence for another driver of the crash: forced liquidations.</p>
+
+
+
+<p>A separate<a href="https://www.bitquery.io/investigations/bitcoin-crash-quantum-warning-liquidations" target="_blank" rel="noreferrer noopener nofollow"> investigation by Bitquery</a> documented $262 million in Bitcoin positions forcibly closed on Hyperliquid during the 09:00 UTC hour alone.</p>
+
+
+
+<p>Across both exchanges examined by BeInCrypto, approximately 59.5% of Bitcoin&rsquo;s eventual dollar decline occurred after 09:15 UTC.</p>
+
+
+
+<p>The evidence supports a gradually escalating panic intensified by leveraged selling. The individual contribution of Prince&rsquo;s comments, Musk&rsquo;s warnings and the wallet movements cannot be quantified.</p>
+
+
+
+<h2 class="bic-gutenberg-heading wp-heading wp-block-heading" id="h-did-cloudflare-insiders-profit-from-the-quantum-panic"><strong>Did Cloudflare Insiders Profit From the Quantum Panic?</strong></h2>
+
+
+
+<p>Perhaps the most controversial aspect of the episode was the divergence between cryptocurrency and Cloudflare&rsquo;s stock price.</p>
+
+
+
+<p>Cloudflare shares closed 13.23% higher. However, its competitors experienced an equally remarkable rally.</p>
+
+
+
+<figure class="wp-block-image size-full is-resized"><img decoding="async" src="https://assets.beincrypto.com/img/58k-6hjh8x1q7qRveUEBBxboUSs=/smart/5023b9820fc94ad4864da7f67253e540" alt="" class="wp-image-885078" style="width:890px;height:auto"><figcaption class="wp-element-caption"><strong>Cybersecurity stocks rally as Bitcoin crashes</strong></figcaption></figure>
+
+
+
+<p>BeInCrypto also examined Cloudflare&rsquo;s SEC insider trading disclosures.</p>
+
+
+
+<ul class="bic-gutenberg-list wp-list list-disc ">
+<li>Between November 16 and 24, seven insiders sold 128,929 shares worth approximately $38.17 million.</li>
+
+
+
+<li>All seven identified previously established Rule 10b5-1 trading arrangements in their filings.</li>
+
+
+
+<li>Cloudflare co-founder Michelle Zatlyn accounted for approximately $29.51 million of those sales. The shares were sold before the December rally.</li>
+</ul>
+
+
+
+<p>Prince himself had previously established a<a href="https://www.sec.gov/Archives/edgar/data/1477333/000147733326000038/cloud-20260331.htm" target="_blank" rel="noreferrer noopener nofollow"> trading plan</a> covering up to 2.04 million shares. His<a href="https://www.sec.gov/Archives/edgar/data/1477333/000178692526000043/xslF345X06/wk-form4_1794955234.xml" target="_blank" rel="noreferrer noopener nofollow"> latest Form 4</a> recorded equity vesting and tax withholding, rather than an open-market sale.</p>
+
+
+
+<p>As of 18:11 UTC on December 4, BeInCrypto found no new<a href="https://data.sec.gov/submissions/CIK0001477333.json"> SEC filings</a> documenting event-related insider sales.</p>
+
+
+
+<p><strong>Crucially, the relevant reporting deadlines remained open. Public filings also cannot establish whether executives held private cryptocurrency or derivatives positions.</strong></p>
+
+
+
+<h2 class="bic-gutenberg-heading wp-heading wp-block-heading" id="h-where-cloudflare-s-ceo-has-serious-questions-to-answer"><strong>Where Cloudflare&rsquo;s CEO Has Serious Questions to Answer</strong></h2>
+
+
+
+<p>The absence of evidence supporting market manipulation does not resolve concerns about Prince&rsquo;s conduct.</p>
+
+
+
+<p>At 12:13 UTC, while Bitcoin was still falling, Cloudflare published its<a href="https://blog.cloudflare.com/project-quantum-leap/" target="_blank" rel="noreferrer noopener nofollow"> Project Quantum Leap announcement</a>. It accelerated its post-quantum migration deadline from 2029 to 2027 and highlighted several of its security services.</p>
+
+
+
+<p>Cloudflare also stated that its post-quantum upgrades carry no additional charge.</p>
+
+
+
+<p><strong>The sequence nevertheless raises legitimate questions about how a publicly traded company&rsquo;s CEO communicates potentially market-sensitive information.</strong></p>
+
+
+
+<p>Prince referenced a confidential briefing, made alarming claims about widely deployed cryptographic systems and subsequently deleted a particularly controversial response.</p>
+
+
+
+<p>Investors still cannot independently evaluate the underlying discovery. No practical attack against Bitcoin&rsquo;s signature scheme has been publicly demonstrated.</p>
+
+
+
+<p>Gemini co-founder Cameron Winklevoss has since<a href="https://x.com/cameron/status/2128694638877741058" target="_blank" rel="noreferrer noopener nofollow"> announced</a> that his exchange is evaluating a move away from Cloudflare.</p>
+
+
+
+<p>Meanwhile, an SEC spokesperson<a href="https://x.com/EleanorTerrett/status/2128600592788631642" target="_blank" rel="noreferrer noopener nofollow"> declined to comment</a> when approached by Terrett. She has<a href="https://x.com/EleanorTerrett/status/2128599497689207258" target="_blank" rel="noreferrer noopener nofollow"> also contacted the CFTC</a>. Neither agency has publicly confirmed an investigation.</p>
+
+
+
+<figure class="wp-block-embed is-type-rich is-provider-x wp-block-embed-x"><div class="wp-block-embed__wrapper">
+<blockquote class="twitter-tweet" data-width="500" data-dnt="true"><p lang="en" dir="ltr">&#128680;NEW: An <a href="https://x.com/SECGov?ref_src=twsrc%5Etfw">@SECGov</a> spokesperson declined to comment when I asked about potential market manipulation concerns surrounding <a href="https://x.com/Cloudflare?ref_src=twsrc%5Etfw">@Cloudflare</a> CEO Matthew Prince&rsquo;s warnings Wednesday night about threats to the cryptography underpinning Bitcoin and his subsequent promotion of Cloudflare&hellip; <a href="https://t.co/x5B7oebdP2">https://t.co/x5B7oebdP2</a></p>&mdash; Eleanor Terrett (@EleanorTerrett) <a href="https://x.com/EleanorTerrett/status/2128600592788631642?ref_src=twsrc%5Etfw">December 3, 2026</a></blockquote><script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+</div></figure>
+
+
+
+<h2 class="bic-gutenberg-heading wp-heading wp-block-heading" id="h-beincrypto-s-verdict"><strong>BeInCrypto&rsquo;s Verdict</strong></h2>
+
+
+
+<p><strong>Our investigation found no public evidence establishing that Matthew Prince deliberately manipulated Bitcoin or Cloudflare&rsquo;s stock.</strong></p>
+
+
+
+<p>The trading data contradicts claims of an immediate tweet-induced crash. The available insider filings do not substantiate allegations of event-related profiteering.</p>
+
+
+
+<p>We stand by these findings within the scope of the evidence examined.</p>
+
+
+
+<p><strong>Questions about Prince&rsquo;s disclosure practices, the confidential briefing and Cloudflare&rsquo;s commercial incentives remain legitimate. They deserve further scrutiny.</strong></p>
+
+
+
+<p>Establishing market manipulation, however, requires evidence that goes considerably beyond controversial tweets and rising share prices. That evidence has yet to emerge.</p>
+<p>The post <a href="https://beincrypto.com/cloudflare-ceo-bitcoin-crash-stock-manipulation-investigation/">Did Cloudflare CEO Intentionally Crash Bitcoin To Pump His Own Stock?</a> appeared first on <a href="https://beincrypto.com">BeInCrypto</a>.</p>
+]]></content:encoded>
+					
+		
+		
+		<media:content url="https://assets.beincrypto.com/img/68TP79Ev1hisQWxnd6apFVJIiiQ=/smart/af580232dbf94c599bd1160701aa08a0" medium="image" width="300" height="150" type="image/jpeg" />
+<media:thumbnail url="https://assets.beincrypto.com/img/68TP79Ev1hisQWxnd6apFVJIiiQ=/smart/af580232dbf94c599bd1160701aa08a0"/>
+
+	</item>
+		<item>
+		<title>Bitcoin Crashes Below $50,000. Is the Quantum FUD Now Cleared?</title>
+		<link>https://beincrypto.com/bitcoin-crashes-below-50000-since-2024/</link>
+		
+		<dc:creator><![CDATA[Lockridge Okoth]]></dc:creator>
+		<pubDate>Fri, 04 Dec 2026 18:11:02 +0000</pubDate>
+				<category><![CDATA[Markets]]></category>
+		<category><![CDATA[Bitcoin (BTC) News]]></category>
+		<category><![CDATA[Breaking]]></category>
+		<category><![CDATA[Cryptocurrency Market News]]></category>
+		<category><![CDATA[Editor's Pick]]></category>
+		<guid isPermaLink="false">https://beincrypto.com/?p=885043</guid>
+
+					<description><![CDATA[<p>Bitcoin crashed below $50,000 for the first time since 2024, two years after first hitting $100,000.</p>
+<p>The post <a href="https://beincrypto.com/bitcoin-crashes-below-50000-since-2024/">Bitcoin Crashes Below $50,000. Is the Quantum FUD Now Cleared?</a> appeared first on <a href="https://beincrypto.com">BeInCrypto</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p><strong>Bitcoin (BTC) crashed below $50,000 on Friday for the first time since 2024, hitting an intraday low of $49,369. The drop came two years to the day after Bitcoin first topped $100,000.</strong></p>
+
+
+
+<p>Its market value has slipped under $1 trillion. The sell-off was driven by fears that quantum computers could one day crack Bitcoin&rsquo;s security, a worry crypto traders long dismissed as FUD, or fear, uncertainty and doubt. The crash has flushed out borrowed bets, but it has not settled that fear.</p>
+
+
+
+<figure class="wp-block-embed is-type-rich is-provider-x wp-block-embed-x"><div class="wp-block-embed__wrapper">
+<blockquote class="twitter-tweet" data-width="500" data-dnt="true"><p lang="en" dir="ltr">NOW: Bitcoin has fallen below $50,000 for the first time since Feb. 2024. Quantum computing fears continues to rattle investors. <a href="https://x.com/hashtag/Bitcoin?src=hash&amp;ref_src=twsrc%5Etfw">#Bitcoin</a> <a href="https://x.com/hashtag/Market?src=hash&amp;ref_src=twsrc%5Etfw">#Market</a> <a href="https://x.com/hashtag/Crypto?src=hash&amp;ref_src=twsrc%5Etfw">#Crypto</a> <a href="https://t.co/8M4w2vtOVM">pic.twitter.com/8M4w2vtOVM</a></p>&mdash; Roundtable Network (@RTB_io) <a href="https://x.com/RTB_io/status/2128914274886332908?ref_src=twsrc%5Etfw">December 4, 2026</a></blockquote><script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+</div></figure>
+
+
+
+<h2 class="bic-gutenberg-heading wp-heading wp-block-heading" id="h-how-forced-selling-dragged-bitcoin-below-50-000">How Forced Selling Dragged Bitcoin Below $50,000</h2>
+
+
+
+<p>Bitcoin traded near $49,590 at press time, down about 6% in 24 hours, according to CoinGecko. Its market value stood near $997 billion.</p>
+
+
+
+<figure class="wp-block-image size-full is-resized"><img decoding="async" src="https://assets.beincrypto.com/img/-ctVJufBfRnZJ5xxFNeeehkgsYs=/smart/08bae841efed4801ada980ec6d027af1" alt="Bitcoin Price Performance. Source: TradingView" class="wp-image-885071" style="width:1024px;height:auto"><figcaption class="wp-element-caption">Bitcoin Price Performance. Source: <a href="https://www.tradingview.com/chart/bq7iCTkM/" target="_blank" rel="noreferrer noopener nofollow">TradingView</a></figcaption></figure>
+
+
+
+<p>Borrowed money made the fall steeper. Many traders use loans to bet on rising prices, known as long positions. Once prices drop far enough, exchanges close those bets automatically and sell into the decline.</p>
+
+
+
+<p>These forced closures, called liquidations, reached $987 million across crypto in 24 hours, <a href="https://www.coinglass.com/LiquidationData" target="_blank" rel="noreferrer noopener nofollow">CoinGlass</a> data shows. Long positions made up nearly $678 million, and over 191,000 traders were hit.</p>
+
+
+
+<p>The selling peaked in the latest hour. Bitcoin alone recorded $101 million in liquidations, almost 98% from longs. The largest single order, a $6.04 million long on Binance, closed at $50,087.</p>
+
+
+
+<p>The wipeout lands days after Bitcoin&rsquo;s <a href="https://beincrypto.com/bitcoin-capitulation-on-chain-bottom-signals/" target="_blank" rel="noreferrer noopener">leverage flush since 2023</a>, reported on Monday.</p>
+
+
+
+<figure class="wp-block-image size-full"><img decoding="async" src="https://assets.beincrypto.com/img/sLTj0a3kWFlhE1quZkiInwKmQ1c=/smart/a9c4adbf839c4f5b809759c61289916b" alt="Crypto liquidations as Bitcoin crashes below $50,000 | Source CoinGlass" class="wp-image-885058"><figcaption class="wp-element-caption">Crypto liquidations as Bitcoin crashes below $50,000 | Source <a href="https://www.coinglass.com/liquidations" target="_blank" rel="noreferrer noopener nofollow">CoinGlass</a></figcaption></figure>
+
+
+
+<p>The sell-off began Thursday, when Bitcoin fell about 10%, its largest one-day drop since February.</p>
+
+
+
+<p>The slide erases a two-year climb. Bitcoin first crossed $100,000 on the night of Dec. 4, 2024, in New York, as traders bet on a crypto-friendly Trump administration.</p>
+
+
+
+<figure class="wp-block-embed is-type-rich is-provider-x wp-block-embed-x"><div class="wp-block-embed__wrapper">
+<blockquote class="twitter-tweet" data-width="500" data-dnt="true"><p lang="en" dir="ltr">BREAKING: Bitcoin crashes below $50,000 for the first time since 2024.<br><br>4th Dec 2024: Bitcoin hit $100,000 for the first time. <a href="https://t.co/zE6eIkex5L">pic.twitter.com/zE6eIkex5L</a></p>&mdash; Sourov (@mondol_sou16635) <a href="https://x.com/mondol_sou16635/status/2128913944844828697?ref_src=twsrc%5Etfw">December 4, 2026</a></blockquote><script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+</div></figure>
+
+
+
+<p>It went on to a record $126,080 in October 2025 and now trades about 61% below that peak, per BeInCrypto&rsquo;s <a href="https://beincrypto.com/price/bitcoin/" target="_blank" rel="noreferrer noopener">Bitcoin price tracker</a>. It is also on course for a ninth straight weekly loss, which would match the record streak set in May 2022.</p>
+
+
+
+<h2 class="bic-gutenberg-heading wp-heading wp-block-heading" id="h-the-forced-selling-has-largely-run-its-course">The Forced Selling Has Largely Run Its Course</h2>
+
+
+
+<p>Positioning now looks close to neutral. Funding rates on Binance and OKX, the fee that keeps futures prices in line with spot, sat near 0.01% on Friday, their default level.</p>
+
+
+
+<figure class="wp-block-image size-full"><img decoding="async" src="https://assets.beincrypto.com/img/CURsI4kqiJ2EOpYgafh4VhUw9MI=/smart/7a52912f5c5b4cffa8ea3b9a22b23ae0" alt="Bitcoin Funding Rates on Exchanges. Source: Coinglass" class="wp-image-885063"><figcaption class="wp-element-caption">Bitcoin Funding Rates on Exchanges. Source: <a href="https://www.coinglass.com/FundingRate" target="_blank" rel="noreferrer noopener nofollow">Coinglass</a></figcaption></figure>
+
+
+
+<p>In plain terms, futures traders are no longer paying extra to bet on a rebound, and few are paying to bet on deeper losses.</p>
+
+
+
+<h2 class="bic-gutenberg-heading wp-heading wp-block-heading" id="h-why-the-quantum-fud-has-not-cleared">Why the Quantum FUD Has Not Cleared</h2>
+
+
+
+<p>The forced selling has cleared out many leveraged bets. <strong>The quantum question behind it remains open.</strong></p>
+
+
+
+<p>The trigger was a <a href="https://beincrypto.com/nsa-quantum-proof-encryption-bitcoin-exposed/" target="_blank" rel="noreferrer noopener">Dec. 2 notice from the NSA</a>. It told owners of national security systems to move to post-quantum cryptography, encryption built to withstand quantum attacks, without delay.</p>
+
+
+
+<p>The agency pointed to recent discoveries by unnamed companies that affect some encryption in use today. However, it did not say any system had been broken, and it set no deadline.</p>
+
+
+
+<p>CoinShares Head of Research James Butterfill noted that no quantum computer able to attack Bitcoin exists yet. He placed the earliest plausible threat around 2030.</p>
+
+
+
+<p>In his view, investors mistook a distant risk for an urgent one.</p>
+
+
+
+<blockquote class="max-w-xl text-4.5 border-l-2 border-blue-600 pl-11 mb-9 select-all [&amp;_p]:!mb-0 wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p>&ldquo;The market has therefore taken a legitimate long-term risk and priced it increasingly like an immediate failure,&rdquo; Butterfill <a href="https://coinshares.com/ro-en/insights/research-data/market-update-december-3rd-2026/" target="_blank" rel="noreferrer noopener nofollow">wrote</a>.</p>
+</blockquote>
+
+
+
+<p>The NSA warning may also apply to Bitcoin less directly than the sell-off suggests. Diana Pires, co-founder of Bytex, a developer of open-source software for algorithmic and AI-driven trading, told BeInCrypto the market is reacting to timing, not a breach.</p>
+
+
+
+<blockquote class="max-w-xl text-4.5 border-l-2 border-blue-600 pl-11 mb-9 select-all [&amp;_p]:!mb-0 wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p><strong>&ldquo;No machine today can pull a private key off the Bitcoin blockchain, and Bitcoin signs transactions rather than encrypting data, so warnings aimed at enterprise encryption don&rsquo;t map one-to-one onto BTC,&rdquo; Pires said.</strong></p>
+</blockquote>
+
+
+
+<p>In other words, the NSA&rsquo;s concern is mainly about secret data being decrypted later. Bitcoin&rsquo;s risk is a different one: someone forging the signature that moves coins.</p>
+
+
+
+<p>Bitcoin&rsquo;s own fix, however, is still on paper. BIP-360, a plan for a new address type that keeps owners&rsquo; public keys hidden from quantum attackers, remains a <a href="https://www.forbes.com/sites/digital-assets/2026/02/23/bitcoin-took-its-first-step-against-quantum-computers/" target="_blank" rel="noreferrer noopener nofollow">proposal</a>, not an active upgrade.</p>
+
+
+
+<p>Meanwhile, Glassnode counts about 35% of Bitcoin&rsquo;s supply in addresses with exposed keys, including Satoshi&rsquo;s coins. A plan to freeze those coins has split investors, with Strive and Tether opposed, in the <a href="https://beincrypto.com/freezing-satoshi-bitcoin-quantum-bitfinex-hack/" target="_blank" rel="noreferrer noopener">Satoshi freeze debate</a>.</p>
+
+
+
+<p>Butterfill said the hardest part is coordinating the move of millions of coins to safer addresses, a governance problem rather than a technical one. Until Bitcoin&rsquo;s users agree on that path, the fear behind this week&rsquo;s crash stays unresolved.</p>
+
+
+
+<h2 class="bic-gutenberg-heading wp-heading wp-block-heading" id="h-what-would-clear-the-quantum-fear">What Would Clear the Quantum Fear?</h2>
+
+
+
+<p>Two developments could settle it:</p>
+
+
+
+<ul class="bic-gutenberg-list wp-list list-disc ">
+<li>One is the undisclosed discoveries being published and showing no practical threat. </li>
+
+
+
+<li>The other is Bitcoin developers agreeing on an upgrade path.</li>
+</ul>
+
+
+
+<p>Neither has happened. Until one does, a fresh quantum headline could trigger another sell-off, even with the leverage cleared.</p>
+
+
+
+<p>The opposite outcome would deepen it. If those discoveries prove to be a practical break, a distant risk would become a present one.</p>
+
+
+
+<p>Pires said AI is shortening the runway, which makes governance the real risk. In her view, the question is whether developers can agree on a migration plan before coins in older, exposed addresses become a realistic target.</p>
+<p>The post <a href="https://beincrypto.com/bitcoin-crashes-below-50000-since-2024/">Bitcoin Crashes Below $50,000. Is the Quantum FUD Now Cleared?</a> appeared first on <a href="https://beincrypto.com">BeInCrypto</a>.</p>
+]]></content:encoded>
+					
+		
+		
+		<media:content url="https://assets.beincrypto.com/img/qeSFfb65PEf_HtVvsP3OV9ErNIY=/smart/515c8debc9e348318ba496855cdd5d08" medium="image" width="300" height="150" type="image/jpeg" />
+<media:thumbnail url="https://assets.beincrypto.com/img/qeSFfb65PEf_HtVvsP3OV9ErNIY=/smart/515c8debc9e348318ba496855cdd5d08"/>
+<ticker>BTC</ticker>
+	</item>
+		<item>
+		<title>Freezing Satoshi&#039;s Bitcoin: Will a Quantum Thief End Up Like the Bitfinex Hacker?</title>
+		<link>https://beincrypto.com/freezing-satoshi-bitcoin-quantum-bitfinex-hack/</link>
+		
+		<dc:creator><![CDATA[Lockridge Okoth]]></dc:creator>
+		<pubDate>Fri, 04 Dec 2026 18:00:07 +0000</pubDate>
+				<category><![CDATA[Markets]]></category>
+		<category><![CDATA[Bitcoin (BTC) News]]></category>
+		<category><![CDATA[Bitcoin Technology]]></category>
+		<category><![CDATA[Editor's Pick]]></category>
+		<guid isPermaLink="false">https://beincrypto.com/?p=885036</guid>
+
+					<description><![CDATA[<p>Freezing Satoshi's Bitcoin divides investors. Lyn Alden cites the Bitfinex hack as Strive and Tether reject a freeze.</p>
+<p>The post <a href="https://beincrypto.com/freezing-satoshi-bitcoin-quantum-bitfinex-hack/">Freezing Satoshi&#039;s Bitcoin: Will a Quantum Thief End Up Like the Bitfinex Hacker?</a> appeared first on <a href="https://beincrypto.com">BeInCrypto</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p><strong>Calls to freeze Satoshi Nakamoto&rsquo;s roughly 1.1 million Bitcoin (BTC) resurfaced this week on fears a quantum computer could steal and dump them. The closest precedent, the 2016 Bitfinex hack, ended with US authorities seizing most of the loot.</strong></p>
+
+
+
+<p>Satoshi, Bitcoin&rsquo;s anonymous creator, has not touched the coins in over a decade. At $50,410 per BTC, after a 5.2% daily drop, they are worth about $56 billion.</p>
+
+
+
+<figure class="wp-block-image size-full"><img decoding="async" src="https://assets.beincrypto.com/img/IF-OrCQs27JsSbZxiTVteJ_xVls=/smart/977b86da1a8a4981ac93f32d6c38c720" alt="Bitcoin (BTC) Price Performance" class="wp-image-885038"><figcaption class="wp-element-caption">Bitcoin (BTC) Price Performance. Source: <a href="https://beincrypto.com/price/bitcoin/" target="_blank" rel="noreferrer noopener">BeInCrypto</a></figcaption></figure>
+
+
+
+<h2 class="bic-gutenberg-heading wp-heading wp-block-heading" id="h-why-satoshi-s-coins-are-a-quantum-target">Why Satoshi&rsquo;s Coins Are a Quantum Target</h2>
+
+
+
+<p>Satoshi&rsquo;s coins sit in an early address format that displays the owner&rsquo;s public key on the blockchain. A large enough quantum computer could, in theory, reverse that key into the private key that controls the coins.</p>
+
+
+
+<p>Glassnode counts <a href="https://beincrypto.com/one-third-bitcoin-supply-faces-quantum-risk/" target="_blank" rel="noreferrer noopener">35% of Bitcoin supply</a> with exposed keys. Most owners can fix that by moving coins to a safer address. Satoshi has not.</p>
+
+
+
+<p>Without burning Satoshi&rsquo;s coins, crypto investor Mike Ippolito argued, Bitcoin goes to zero.</p>
+
+
+
+<figure class="wp-block-embed is-type-rich is-provider-x wp-block-embed-x"><div class="wp-block-embed__wrapper">
+<blockquote class="twitter-tweet" data-width="500" data-dnt="true"><p lang="en" dir="ltr">Is there a steelman to NOT burn Satoshi's coins?<br><br>I understand the reluctance, but it seems like if we don't do that Bitcoin goes to zero with 100% certainty.<br><br>This isn't my zone of expertise, what am I missing?</p>&mdash; Mippo &#129002; (@MikeIppolito_) <a href="https://x.com/MikeIppolito_/status/2128619658832138387?ref_src=twsrc%5Etfw">December 3, 2026</a></blockquote><script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+</div></figure>
+
+
+
+<h2 class="bic-gutenberg-heading wp-heading wp-block-heading" id="h-what-freezing-satoshi-s-bitcoin-would-actually-do">What Freezing Satoshi&rsquo;s Bitcoin Would Actually Do</h2>
+
+
+
+<p>The most detailed plan, Bitcoin Improvement Proposal (BIP) 361 from Casa co-founder Jameson Lopp and others, would phase out old signatures over about five years.</p>
+
+
+
+<p>Owners of exposed coins would get a rescue route, but Satoshi&rsquo;s fall outside it. The <a href="https://bips.dev/361/" target="_blank" rel="noreferrer noopener nofollow">draft</a> concedes no recovery method is thought possible for that oldest format, so a freeze would lock them for good.</p>
+
+
+
+<h2 class="bic-gutenberg-heading wp-heading wp-block-heading" id="h-would-a-quantum-thief-end-up-like-the-bitfinex-hacker">Would a Quantum Thief End Up Like the Bitfinex Hacker?</h2>
+
+
+
+<p>A thief may struggle to sell. The coins are about 5% of supply and spread across many addresses, each needing its own costly attack, <a href="https://x.com/LynAldenContact/status/2128654530292154746" target="_blank" rel="noreferrer noopener nofollow">noted</a> Lyn Alden, an American investment strategist.</p>
+
+
+
+<p>A hacker took 119,754 BTC from Bitfinex in 2016, and the public ledger let investigators trace it.</p>
+
+
+
+<p>In 2022, the US Justice Department <a href="https://www.justice.gov/archives/opa/pr/two-arrested-alleged-conspiracy-launder-45-billion-stolen-cryptocurrency" target="_blank" rel="noreferrer noopener nofollow">seized</a> over 94,000 of those coins, then worth $3.6 billion, from a New York couple accused of laundering them.</p>
+
+
+
+<figure class="wp-block-image size-full"><img decoding="async" src="https://assets.beincrypto.com/img/th1jQJXhM0MnXIUv6Mg597xgzRM=/smart/87d1108d58184433bf5cea1dd3ac4983" alt="Most of the Bitcoin stolen from Bitfinex in 2016 ended up with US authorities. Source: BeInCrypto" class="wp-image-885039"><figcaption class="wp-element-caption">Most of the Bitcoin stolen from Bitfinex in 2016 ended up with US authorities. Source: BeInCrypto</figcaption></figure>
+
+
+
+<p>BitGo CEO Mike Belshe expects the first quantum machine to come from a public company that cannot risk a theft charge.</p>
+
+
+
+<blockquote class="max-w-xl text-4.5 border-l-2 border-blue-600 pl-11 mb-9 select-all [&amp;_p]:!mb-0 wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p>&ldquo;Taking someone else&rsquo;s coins, even Satoshi&rsquo;s coins, is theft. Instead, they&rsquo;ll take the coins, claim supremacy and give them to the authorities without dumping on the market,&rdquo; the BitGo executive <a href="https://x.com/mikebelshe/status/2128754741320810517" target="_blank" rel="noreferrer noopener nofollow">stated</a>. </p>
+</blockquote>
+
+
+
+<h2 class="bic-gutenberg-heading wp-heading wp-block-heading" id="h-why-strive-and-tether-oppose-a-freeze">Why Strive and Tether Oppose a Freeze</h2>
+
+
+
+<p>The deeper objection is precedent. Alden argues that upgrades give owners a choice, while freezing coins for price is a collective governance decision.</p>
+
+
+
+<p>Tether CEO Paolo Ardoino has <a href="https://x.com/paoloardoino/status/2128885505601273882" target="_blank" rel="noreferrer noopener nofollow">rejected</a> a freeze. Likewise, US-listed Bitcoin buyer Strive plans an activist campaign against one, CEO Matt Cole said.</p>
+
+
+
+<figure class="wp-block-embed is-type-rich is-provider-x wp-block-embed-x"><div class="wp-block-embed__wrapper">
+<blockquote class="twitter-tweet" data-width="500" data-dnt="true"><p lang="en" dir="ltr">Agree. <br><br>We will have a formal long-form piece out on this soon, and Strive will be an activist for not freezing coins.<br><br>At a foundational level, I believe this will not only be the price optimal path, but also the principled path, as well as the winning path.</p>&mdash; Matt Cole (@ColeMacro) <a href="https://x.com/ColeMacro/status/2128885070807339427?ref_src=twsrc%5Etfw">December 4, 2026</a></blockquote><script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+</div></figure>
+
+
+
+<p>Investor Zynx <a href="https://x.com/ZynxBTC/status/2128880341582831981" target="_blank" rel="noreferrer noopener nofollow">warned</a> the fight could prove more divisive than the Blocksize War, Bitcoin&rsquo;s 2015 to 2017 split over transaction capacity.</p>
+
+
+
+<p>BIP-361 remains a draft. With no regulator to impose it, any freeze needs broad support from Bitcoin&rsquo;s users.</p>
+<p>The post <a href="https://beincrypto.com/freezing-satoshi-bitcoin-quantum-bitfinex-hack/">Freezing Satoshi&#039;s Bitcoin: Will a Quantum Thief End Up Like the Bitfinex Hacker?</a> appeared first on <a href="https://beincrypto.com">BeInCrypto</a>.</p>
+]]></content:encoded>
+					
+		
+		
+		<media:content url="https://assets.beincrypto.com/img/mPfcdL7HK9wq8ZYlc-VahIKB6IY=/smart/53eddc62add2412ba2e0314f1905d6ed" medium="image" width="300" height="150" type="image/jpeg" />
+<media:thumbnail url="https://assets.beincrypto.com/img/mPfcdL7HK9wq8ZYlc-VahIKB6IY=/smart/53eddc62add2412ba2e0314f1905d6ed"/>
+
+	</item>
+		<item>
+		<title>US Jobs Shock Won&#039;t Stop the Fed: What Happens to Bitcoin, Gold and Stocks Now?</title>
+		<link>https://beincrypto.com/fed-rate-hike-bets-jobs-report-bitcoin/</link>
+		
+		<dc:creator><![CDATA[Lockridge Okoth]]></dc:creator>
+		<pubDate>Fri, 04 Dec 2026 16:34:19 +0000</pubDate>
+				<category><![CDATA[Macro]]></category>
+		<category><![CDATA[Bitcoin (BTC) News]]></category>
+		<category><![CDATA[Editor's Pick]]></category>
+		<category><![CDATA[Gold (XAU) News]]></category>
+		<category><![CDATA[interest-rates]]></category>
+		<category><![CDATA[Stock Market News]]></category>
+		<guid isPermaLink="false">https://beincrypto.com/?p=885021</guid>
+
+					<description><![CDATA[<p>US jobs fell 6,000 in November, yet Fed rate hike bets hold near 97%. See what it means for Bitcoin, gold, and stocks.</p>
+<p>The post <a href="https://beincrypto.com/fed-rate-hike-bets-jobs-report-bitcoin/">US Jobs Shock Won&#039;t Stop the Fed: What Happens to Bitcoin, Gold and Stocks Now?</a> appeared first on <a href="https://beincrypto.com">BeInCrypto</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p><strong>The US economy lost 6,000 jobs in November, yet traders still price a 97% chance of a Federal Reserve rate hike on December 9.</strong></p>
+
+
+
+<p>Weak hiring normally pushes the Fed toward cutting rates. This time, inflation above the Fed&rsquo;s 2% target is keeping a hike on the table. That leaves Bitcoin holders, gold buyers, and stock investors facing cheaper bond yields and costlier borrowing at once.</p>
+
+
+
+<h2 class="bic-gutenberg-heading wp-heading wp-block-heading" id="h-how-bad-was-the-november-jobs-report">How Bad Was the November Jobs Report?</h2>
+
+
+
+<p>Economists had expected 90,000 new jobs, according to <a href="https://tradingeconomics.com/united-states/non-farm-payrolls" target="_blank" rel="noopener">Trading Economics</a>. Instead, nonfarm payrolls, the government&rsquo;s monthly count of jobs outside farming, fell by 6,000.</p>
+
+
+
+<figure class="wp-block-image size-full"><img decoding="async" src="https://assets.beincrypto.com/img/3cjy95XLEMO0v1rkK8Z0wxZzjF4=/smart/0ddf690e7f064d3fbc512d72d8dffa95" alt="The US economy shed 6K jobs in November 2026" class="wp-image-885023"><figcaption class="wp-element-caption">The US economy shed 6K jobs in November 2026. Source: US Bureau of Labor Statistics</figcaption></figure>
+
+
+
+<p>Revisions made it worse. The Bureau of Labor Statistics cut a combined 78,000 jobs from September and October. September&rsquo;s gain now stands at just 3,000.</p>
+
+
+
+<p>Leisure and hospitality lost 31,000 positions. Health care and manufacturing added 30,000 between them.</p>
+
+
+
+<p>However, the data was not all weak. The unemployment rate fell to 4%. November was also the third monthly decline this year, following one in July.</p>
+
+
+
+<figure class="wp-block-embed is-type-rich is-provider-x wp-block-embed-x"><div class="wp-block-embed__wrapper">
+<blockquote class="twitter-tweet" data-width="500" data-dnt="true"><p lang="en" dir="ltr">U.S. PAYROLLS UNEXPECTEDLY FALL BY 6,000 IN NOVEMBER<br><br>U.S. nonfarm payrolls declined by 6,000 in November, sharply missing expectations for 90,000 new jobs.<br><br>&#128312; November payrolls: -6K vs. +90K expected<br>&#128312; October revised: +144K vs. +165K previously<br>&#128312; September revised: +3K vs.&hellip;</p>&mdash; *Walter Bloomberg (@DeItaone) <a href="https://x.com/DeItaone/status/2128844598336188571?ref_src=twsrc%5Etfw">December 4, 2026</a></blockquote><script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+</div></figure>
+
+
+
+<h2 class="bic-gutenberg-heading wp-heading wp-block-heading" id="h-why-is-the-fed-still-expected-to-raise-rates">Why Is the Fed Still Expected to Raise Rates?</h2>
+
+
+
+<p>Inflation remains the bigger concern. The Fed&rsquo;s preferred price gauge rose 3.8% in the year to October, a <a href="https://beincrypto.com/gold-silver-bitcoin-slide-us-inflation-pce-index/" target="_blank" rel="noreferrer noopener">hot inflation reading</a> that hit gold and Bitcoin last month.</p>
+
+
+
+<p>Market pricing shows a 96.9% chance of a quarter-point hike, lifting the target range to 4.00%&ndash;4.25%. Another 3.1% expects a larger move, while 3% expects a hold.</p>
+
+
+
+<figure class="wp-block-image size-full"><img decoding="async" src="https://assets.beincrypto.com/img/5hVmJ2cEZhYnsbRnifJPvgfuhbg=/smart/4022daeb5f9a49adb7d6e269a43b612c" alt="Target Rate Probabilities for December 9 Fed Meeting. Source: CME FedWatch Tool" class="wp-image-885024"><figcaption class="wp-element-caption">Target Rate Probabilities for December 9 Fed Meeting. Source: <a href="https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool" target="_blank" rel="noreferrer noopener nofollow">CME FedWatch Tool</a></figcaption></figure>
+
+
+
+<p>What shifted is the path beyond December. Traders trimmed bets on further hikes in 2027.</p>
+
+
+
+<p>Former Fed Vice Chair Roger Ferguson <a href="https://stocktwits.com/news-articles/markets/equity/surprise-jobs-report-won-t-change-december-fed-rate-outlook-says-former-fed-vice-chair-roger-ferguson/cN54CPlR9s5" target="_blank" rel="noreferrer noopener nofollow">said</a> the payroll drop weakened the case for a half-point hike.</p>
+
+
+
+<p>Consumers also grew slightly less worried about prices. The University of Michigan survey showed one-year inflation expectations easing to 3.5% from 3.7%.</p>
+
+
+
+<h2 class="bic-gutenberg-heading wp-heading wp-block-heading" id="h-what-it-means-for-bitcoin-gold-and-stocks">What It Means for Bitcoin, Gold, and Stocks</h2>
+
+
+
+<p>Bonds moved first. The 10-year Treasury yield <a href="https://www.bloomberg.com/news/articles/2026-12-04/treasuries-rise-after-weak-jobs-report-pares-fed-rate-hike-bets" target="_blank" rel="noreferrer noopener nofollow">fell</a> four basis points to 5.05%. A basis point is one-hundredth of a percentage point.</p>
+
+
+
+<p>Gold recovered. Spot gold pared an early slide and traded near $3,738 an ounce later in the session, after its <a href="https://beincrypto.com/gold-longest-slump-bring-buyers-back/">longest slump since 2022</a>.</p>
+
+
+
+<figure class="wp-block-image size-full is-resized"><img decoding="async" src="https://assets.beincrypto.com/img/aODDQt3j8009xVtJW_aFK1qV6aY=/smart/a90d481a18f04b029b9f1ef8f6510762" alt="Bitcoin and gold hourly charts after the Fed rate hike jobs data, Source: TradingView" class="wp-image-885025" style="width:1024px;height:auto"><figcaption class="wp-element-caption">Bitcoin and gold hourly charts after the Fed rate hike jobs data, Source: <a href="https://www.tradingview.com/chart/bq7iCTkM/" target="_blank" rel="noreferrer noopener nofollow">TradingView</a></figcaption></figure>
+
+
+
+<p>Bitcoin (BTC) did not follow. It traded at $51,145, down 6.2% in 24 hours, according to <a href="https://beincrypto.com/price/bitcoin/" target="_blank" rel="noreferrer noopener">Bitcoin price data</a>. The sell-off also comes amid fears that quantum computers could one day break the cryptography that secures crypto wallets. </p>
+
+
+
+<p>Coinbase CEO Brian Armstrong declared a company-wide &ldquo;<a href="https://beincrypto.com/coinbase-code-red-bitcoin-quantum-security-threat/" target="_blank" rel="noreferrer noopener">Code Red</a>&rdquo; on Thursday, making post-quantum security the exchange&rsquo;s top priority through year-end, while insisting crypto remains safe.</p>
+
+
+
+<figure class="wp-block-embed is-type-rich is-provider-x wp-block-embed-x"><div class="wp-block-embed__wrapper">
+<blockquote class="twitter-tweet" data-width="500" data-dnt="true"><p lang="en" dir="ltr">Today I sent the following note to our team at Coinbase: <a href="https://t.co/tXQhCZ4RPg">pic.twitter.com/tXQhCZ4RPg</a></p>&mdash; Brian Armstrong (@brian_armstrong) <a href="https://x.com/brian_armstrong/status/2128548577576104301?ref_src=twsrc%5Etfw">December 3, 2026</a></blockquote><script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+</div></figure>
+
+
+
+<p>Stocks face the same tug of war. Lower yields support risky assets, while a higher Fed rate keeps borrowing expensive for companies and households.</p>
+
+
+
+<p>The Fed&rsquo;s two goals, stable prices and maximum employment, now point in opposite directions. The December 9 decision and fresh projections will show which one officials prioritize heading into 2027.</p>
+<p>The post <a href="https://beincrypto.com/fed-rate-hike-bets-jobs-report-bitcoin/">US Jobs Shock Won&#039;t Stop the Fed: What Happens to Bitcoin, Gold and Stocks Now?</a> appeared first on <a href="https://beincrypto.com">BeInCrypto</a>.</p>
+]]></content:encoded>
+					
+		
+		
+		<media:content url="https://assets.beincrypto.com/img/zmVFCjO6r4Rd708TtrF2rH-mPnc=/smart/41fd2ed8fb0c418c998a6ef9f3b16386" medium="image" width="300" height="150" type="image/png" />
+<media:thumbnail url="https://assets.beincrypto.com/img/zmVFCjO6r4Rd708TtrF2rH-mPnc=/smart/41fd2ed8fb0c418c998a6ef9f3b16386"/>
+
+	</item>
+	</channel>
+</rss>

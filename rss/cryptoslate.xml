@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	xmlns:media="http://search.yahoo.com/mrss/"
+>
+
+<channel>
+	<title>CryptoSlate</title>
+	<atom:link href="https://cryptoslate.com/feed/" rel="self" type="application/rss+xml" />
+	<link>https://cryptoslate.com/</link>
+	<description></description>
+	<lastBuildDate>Sat, 05 Dec 2026 10:08:09 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=6.4.14</generator>
+
+<image>
+	<url>https://cryptoslate.com/wp-content/uploads/2023/06/cropped-cryptoslate-transparent-icon-256x256-1-32x32.png</url>
+	<title>CryptoSlate</title>
+	<link>https://cryptoslate.com/</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>Eclair’s Lightning security patch requires Bitcoin Core 32.x</title>
+		<link>https://cryptoslate.com/eclairs-lightning-security-patch-requires-bitcoin-core-32-x/</link>
+		
+		<dc:creator><![CDATA[Liam 'Akiba' Wright]]></dc:creator>
+		<pubDate>Sat, 05 Dec 2026 18:20:37 +0000</pubDate>
+				<category><![CDATA[Featured]]></category>
+		<category><![CDATA[Lightning]]></category>
+		<category><![CDATA[Technology]]></category>
+		<category><![CDATA[Bitcoin]]></category>
+		<category><![CDATA[BTC]]></category>
+		<category><![CDATA[payments]]></category>
+		<guid isPermaLink="false">https://cryptoslate.com/?p=590442</guid>
+
+					<description><![CDATA[<p>Eclair 0.14.8 fixes a crash during payment cleanup after a restart and follows a patch for bugs that could force channels to close.</p>
+<p><a href="https://cryptoslate.com/eclairs-lightning-security-patch-requires-bitcoin-core-32-x/">Read the full story on CryptoSlate</a></p><p>Understand the crypto stories that matter and what to watch next. <a href="https://cryptoslate.com/newsletters/#newsletter-catalyst">Get The Catalyst in your inbox</a></p>]]></description>
+		
+		
+		
+		<media:content url="https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-core-upgrade.webp" medium="image"/>
+<enclosure url="https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-core-upgrade.webp" length="221840" type="image/webp"/>
+	</item>
+		<item>
+		<title>AI data centers are reserving electricity years in advance, and households could end up paying for forecasting mistakes</title>
+		<link>https://cryptoslate.com/ohio-data-center-power-costs/</link>
+		
+		<dc:creator><![CDATA[Andjela Radmilac]]></dc:creator>
+		<pubDate>Sat, 05 Dec 2026 16:10:13 +0000</pubDate>
+				<category><![CDATA[AI]]></category>
+		<category><![CDATA[Analysis]]></category>
+		<category><![CDATA[Featured]]></category>
+		<category><![CDATA[Macro]]></category>
+		<category><![CDATA[Technology]]></category>
+		<guid isPermaLink="false">https://cryptoslate.com/?p=589326</guid>
+
+					<description><![CDATA[<p>On one October afternoon, residents hoping to weigh in on a proposed 450-megawatt natural gas power plant gathered inside the Early Learning Center in New Albany, Ohio. State officials scheduled the Licking County hearing to give neighbors three minutes apiece to provide sworn testimony about a facility whose intended customer was a data center planned…</p>
+<p><a href="https://cryptoslate.com/ohio-data-center-power-costs/">Read the full story on CryptoSlate</a></p><p>Understand the crypto stories that matter and what to watch next. <a href="https://cryptoslate.com/newsletters/#newsletter-catalyst">Get The Catalyst in your inbox</a></p>]]></description>
+		
+		
+		
+		<media:content url="https://cryptoslate.com/wp-content/uploads/2026/12/ohio-power-queue.webp" medium="image"/>
+<enclosure url="https://cryptoslate.com/wp-content/uploads/2026/12/ohio-power-queue.webp" length="213772" type="image/webp"/>
+	</item>
+		<item>
+		<title>Bitcoin heads into Fed week with a quarter-point hike nearly priced in</title>
+		<link>https://cryptoslate.com/bitcoin-heads-into-fed-week-with-a-quarter-point-hike-nearly-priced-in/</link>
+		
+		<dc:creator><![CDATA[Liam 'Akiba' Wright]]></dc:creator>
+		<pubDate>Sat, 05 Dec 2026 15:00:00 +0000</pubDate>
+				<category><![CDATA[Analysis]]></category>
+		<category><![CDATA[Featured]]></category>
+		<category><![CDATA[Macro]]></category>
+		<category><![CDATA[Bitcoin]]></category>
+		<category><![CDATA[BTC]]></category>
+		<category><![CDATA[bureau of labor statistics]]></category>
+		<category><![CDATA[CME group]]></category>
+		<category><![CDATA[Coinbase]]></category>
+		<category><![CDATA[ETF]]></category>
+		<category><![CDATA[federal reserve]]></category>
+		<guid isPermaLink="false">https://cryptoslate.com/?p=590440</guid>
+
+					<description><![CDATA[<p>Futures still favored a quarter-point December hike as US spot Bitcoin ETFs logged another day of outflows.</p>
+<p><a href="https://cryptoslate.com/bitcoin-heads-into-fed-week-with-a-quarter-point-hike-nearly-priced-in/">Read the full story on CryptoSlate</a></p><p>Understand the crypto stories that matter and what to watch next. <a href="https://cryptoslate.com/newsletters/#newsletter-catalyst">Get The Catalyst in your inbox</a></p>]]></description>
+		
+		
+		
+		<media:content url="https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-treasury-yields.webp" medium="image"/>
+<enclosure url="https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-treasury-yields.webp" length="213116" type="image/webp"/>
+	</item>
+		<item>
+		<title>I called a $49,000 Bitcoin bottom. It fell below $42,000</title>
+		<link>https://cryptoslate.com/i-called-a-49000-bitcoin-bottom-it-fell-below-42000/</link>
+		
+		<dc:creator><![CDATA[Liam 'Akiba' Wright]]></dc:creator>
+		<pubDate>Sat, 05 Dec 2026 14:00:25 +0000</pubDate>
+				<category><![CDATA[Bear Market]]></category>
+		<category><![CDATA[Featured]]></category>
+		<category><![CDATA[Opinion]]></category>
+		<category><![CDATA[Price Watch]]></category>
+		<category><![CDATA[Bitcoin]]></category>
+		<category><![CDATA[BTC]]></category>
+		<category><![CDATA[Coinbase]]></category>
+		<category><![CDATA[ETF]]></category>
+		<category><![CDATA[glassnode]]></category>
+		<category><![CDATA[mining]]></category>
+		<guid isPermaLink="false">https://cryptoslate.com/?p=590366</guid>
+
+					<description><![CDATA[<p>The first-half window for my forecast closed months ago. Now I want to know who buys Bitcoin on the next weak day.</p>
+<p><a href="https://cryptoslate.com/i-called-a-49000-bitcoin-bottom-it-fell-below-42000/">Read the full story on CryptoSlate</a></p><p>Understand the crypto stories that matter and what to watch next. <a href="https://cryptoslate.com/newsletters/#newsletter-catalyst">Get The Catalyst in your inbox</a></p>]]></description>
+		
+		
+		
+		<media:content url="https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-forecast-timing.webp" medium="image"/>
+<enclosure url="https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-forecast-timing.webp" length="257966" type="image/webp"/>
+	</item>
+		<item>
+		<title>Metaplanet could sell thousands of Bitcoin just as it stops letting investors track its wallets</title>
+		<link>https://cryptoslate.com/metaplanet-could-sell-thousands-of-bitcoin-just-as-it-stops-letting-investors-track-its-wallets/</link>
+		
+		<dc:creator><![CDATA[Oluwapelumi Adejumo]]></dc:creator>
+		<pubDate>Sat, 05 Dec 2026 12:00:11 +0000</pubDate>
+				<category><![CDATA[Digital Asset Treasuries]]></category>
+		<category><![CDATA[Featured]]></category>
+		<category><![CDATA[Investments]]></category>
+		<category><![CDATA[Bitcoin]]></category>
+		<category><![CDATA[BTC]]></category>
+		<category><![CDATA[Metaplanet]]></category>
+		<guid isPermaLink="false">https://cryptoslate.com/?p=590359</guid>
+
+					<description><![CDATA[<p>Shareholders now see a company-reported total in place of the wallet addresses they used to check balances on-chain.</p>
+<p><a href="https://cryptoslate.com/metaplanet-could-sell-thousands-of-bitcoin-just-as-it-stops-letting-investors-track-its-wallets/">Read the full story on CryptoSlate</a></p><p>Understand the crypto stories that matter and what to watch next. <a href="https://cryptoslate.com/newsletters/#newsletter-catalyst">Get The Catalyst in your inbox</a></p>]]></description>
+		
+		
+		
+		<media:content url="https://cryptoslate.com/wp-content/uploads/2026/12/metaplanet-wallet-visibility.webp" medium="image"/>
+<enclosure url="https://cryptoslate.com/wp-content/uploads/2026/12/metaplanet-wallet-visibility.webp" length="139114" type="image/webp"/>
+	</item>
+		<item>
+		<title>Bitcoin drops below $42,000 as two days of crypto liquidations top $7 billion</title>
+		<link>https://cryptoslate.com/bitcoin-drops-below-42000-as-two-days-of-crypto-liquidations-top-7-billion/</link>
+		
+		<dc:creator><![CDATA[Oluwapelumi Adejumo]]></dc:creator>
+		<pubDate>Sat, 05 Dec 2026 11:00:46 +0000</pubDate>
+				<category><![CDATA[Analysis]]></category>
+		<category><![CDATA[Featured]]></category>
+		<category><![CDATA[Liquidations]]></category>
+		<category><![CDATA[Market]]></category>
+		<category><![CDATA[Price Watch]]></category>
+		<guid isPermaLink="false">https://cryptoslate.com/?p=590459</guid>
+
+					<description><![CDATA[<p>Bitcoin fell below $42,000 on Friday as crypto liquidations topped $7 billion over two days, according to Alphractal’s tally. Data from Alphractal showed that crypto exchanges liquidated more than 832,000 positions on Dec. 3 and 4, as investors rushed to reduce their exposure to digital assets. CoinMarketCap&#039;s Crypto Fear &amp; Greed Index sank to a…</p>
+<p><a href="https://cryptoslate.com/bitcoin-drops-below-42000-as-two-days-of-crypto-liquidations-top-7-billion/">Read the full story on CryptoSlate</a></p><p>Understand the crypto stories that matter and what to watch next. <a href="https://cryptoslate.com/newsletters/#newsletter-catalyst">Get The Catalyst in your inbox</a></p>]]></description>
+		
+		
+		
+		<media:content url="https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-liquidation-cascade.webp" medium="image"/>
+<enclosure url="https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-liquidation-cascade.webp" length="128526" type="image/webp"/>
+	</item>
+		<item>
+		<title>Bitcoin’s quantum threat could expose a hidden weakness in BlackRock’s $38 billion ETF</title>
+		<link>https://cryptoslate.com/bitcoins-quantum-threat-could-expose-a-hidden-weakness-in-blackrocks-38-billion-etf/</link>
+		
+		<dc:creator><![CDATA[Gino Matos]]></dc:creator>
+		<pubDate>Sat, 05 Dec 2026 10:10:21 +0000</pubDate>
+				<category><![CDATA[ETF]]></category>
+		<category><![CDATA[Featured]]></category>
+		<category><![CDATA[Investments]]></category>
+		<category><![CDATA[Quantum]]></category>
+		<category><![CDATA[Bitcoin]]></category>
+		<category><![CDATA[Blackrock]]></category>
+		<category><![CDATA[BTC]]></category>
+		<guid isPermaLink="false">https://cryptoslate.com/?p=590351</guid>
+
+					<description><![CDATA[<p>BlackRock’s IBIT finished the Dec. 3 sell-off near its net asset value, while a future security upgrade could test share redemptions and force a choice between competing chains.</p>
+<p><a href="https://cryptoslate.com/bitcoins-quantum-threat-could-expose-a-hidden-weakness-in-blackrocks-38-billion-etf/">Read the full story on CryptoSlate</a></p><p>Understand the crypto stories that matter and what to watch next. <a href="https://cryptoslate.com/newsletters/#newsletter-catalyst">Get The Catalyst in your inbox</a></p>]]></description>
+		
+		
+		
+		<media:content url="https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-etf-market-risk.webp" medium="image"/>
+<enclosure url="https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-etf-market-risk.webp" length="275564" type="image/webp"/>
+	</item>
+		<item>
+		<title>AI spending boom breaks dot-com bubble record with a familiar risk hiding in corporate balance sheets</title>
+		<link>https://cryptoslate.com/ai-boom-dot-com-lessons/</link>
+		
+		<dc:creator><![CDATA[Andjela Radmilac]]></dc:creator>
+		<pubDate>Sat, 05 Dec 2026 08:40:41 +0000</pubDate>
+				<category><![CDATA[AI]]></category>
+		<category><![CDATA[Analysis]]></category>
+		<category><![CDATA[Investments]]></category>
+		<category><![CDATA[Macro]]></category>
+		<guid isPermaLink="false">https://cryptoslate.com/?p=589322</guid>
+
+					<description><![CDATA[<p>During December 1999, the Federal Reserve Bank of New York pushed roughly $20 billion in physical currency into circulation, setting a single-month record as commercial banks packed their vaults ahead of New Year&#039;s weekend. Financial executives feared anxious depositors might rush to withdraw cash because nobody knew for certain whether older banking software, originally coded…</p>
+<p><a href="https://cryptoslate.com/ai-boom-dot-com-lessons/">Read the full story on CryptoSlate</a></p><p>Understand the crypto stories that matter and what to watch next. <a href="https://cryptoslate.com/newsletters/#newsletter-catalyst">Get The Catalyst in your inbox</a></p>]]></description>
+		
+		
+		
+		<media:content url="https://cryptoslate.com/wp-content/uploads/2026/12/server-rack-hourglass.webp" medium="image"/>
+<enclosure url="https://cryptoslate.com/wp-content/uploads/2026/12/server-rack-hourglass.webp" length="223264" type="image/webp"/>
+	</item>
+		<item>
+		<title>Ethereum&#8217;s anti-censorship upgrade loses support from two of its own authors as quantum concerns mount</title>
+		<link>https://cryptoslate.com/ethereums-anti-censorship-upgrade-loses-support-from-two-of-its-own-authors-as-quantum-concerns-mount/</link>
+		
+		<dc:creator><![CDATA[Liam 'Akiba' Wright]]></dc:creator>
+		<pubDate>Sat, 05 Dec 2026 06:30:07 +0000</pubDate>
+				<category><![CDATA[Censorship]]></category>
+		<category><![CDATA[Featured]]></category>
+		<category><![CDATA[Quantum]]></category>
+		<category><![CDATA[Technology]]></category>
+		<category><![CDATA[Wallets]]></category>
+		<category><![CDATA[ETH]]></category>
+		<category><![CDATA[ethereum]]></category>
+		<category><![CDATA[Ethereum foundation]]></category>
+		<category><![CDATA[payments]]></category>
+		<guid isPermaLink="false">https://cryptoslate.com/?p=590361</guid>
+
+					<description><![CDATA[<p>Execution-client representatives backed removing FOCIL from Hegotá, leaving the timing of the inclusion rule up for consensus-layer review.</p>
+<p><a href="https://cryptoslate.com/ethereums-anti-censorship-upgrade-loses-support-from-two-of-its-own-authors-as-quantum-concerns-mount/">Read the full story on CryptoSlate</a></p><p>Understand the crypto stories that matter and what to watch next. <a href="https://cryptoslate.com/newsletters/#newsletter-catalyst">Get The Catalyst in your inbox</a></p>]]></description>
+		
+		
+		
+		<media:content url="https://cryptoslate.com/wp-content/uploads/2026/12/ethereum-transaction-queue.webp" medium="image"/>
+<enclosure url="https://cryptoslate.com/wp-content/uploads/2026/12/ethereum-transaction-queue.webp" length="232410" type="image/webp"/>
+	</item>
+		<item>
+		<title>AI helps doctors detect stage 1 lung cancer missed in a routine chest X-ray report</title>
+		<link>https://cryptoslate.com/ai-helps-doctors-detect-stage-1-lung-cancer-missed-in-a-routine-chest-x-ray-report/</link>
+		
+		<dc:creator><![CDATA[Liam 'Akiba' Wright]]></dc:creator>
+		<pubDate>Sat, 05 Dec 2026 04:50:14 +0000</pubDate>
+				<category><![CDATA[Adoption]]></category>
+		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Featured]]></category>
+		<category><![CDATA[Research]]></category>
+		<guid isPermaLink="false">https://cryptoslate.com/?p=590037</guid>
+
+					<description><![CDATA[<p>An Ohio trial traced one stage 1 diagnosis from an AI flag through a specialist’s review and follow-up imaging.</p>
+<p><a href="https://cryptoslate.com/ai-helps-doctors-detect-stage-1-lung-cancer-missed-in-a-routine-chest-x-ray-report/">Read the full story on CryptoSlate</a></p><p>Understand the crypto stories that matter and what to watch next. <a href="https://cryptoslate.com/newsletters/#newsletter-catalyst">Get The Catalyst in your inbox</a></p>]]></description>
+		
+		
+		
+		<media:content url="https://cryptoslate.com/wp-content/uploads/2026/12/lung-nodule-specialist-review.webp" medium="image"/>
+<enclosure url="https://cryptoslate.com/wp-content/uploads/2026/12/lung-nodule-specialist-review.webp" length="169800" type="image/webp"/>
+	</item>
+	</channel>
+</rss>

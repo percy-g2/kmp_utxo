@@ -1,0 +1,379 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:wfw="http://wellformedweb.org/CommentAPI/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:sy="http://purl.org/rss/1.0/modules/syndication/" xmlns:slash="http://purl.org/rss/1.0/modules/slash/" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+  <channel>
+    <title>CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data</title>
+    <link>https://www.coindesk.com/</link>
+    <atom:link rel="self" type="application/rss+xml" href="https://www.coindesk.com/arc/outboundfeeds/rss"/>
+    <atom:link rel="hub" href="true"/>
+    <description>Leader in cryptocurrency, Bitcoin, Ethereum, XRP, blockchain, DeFi, digital finance and Web 3.0 news with analysis, video and live price updates.</description>
+    <lastBuildDate>Sat, 05 Dec 2026 18:38:00 +0000</lastBuildDate>
+    <language>en-US</language>
+    <copyright>© 2026 CoinDesk, Inc.</copyright>
+    <generator>CoinDesk</generator>
+    <ttl>5</ttl>
+    <sy:updatePeriod>hourly</sy:updatePeriod>
+    <sy:updateFrequency>1</sy:updateFrequency>
+    <image>
+      <url>https://downloads.coindesk.com/arc/failsafe/feeds/coindesk-feed-logo.png</url>
+      <title>CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data</title>
+      <link>https://www.coindesk.com/</link>
+    </image>
+    <item>
+      <title><![CDATA[Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat]]></title>
+      <link>https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat</link>
+      <media:content url="https://cdn.sanity.io/images/s3y3vcno/production/f7984e16334ada4a66a960f49ac4931cf820bd4b-1124x533.png?fm=jpg&amp;w=800&amp;h=450&amp;crop=focalpoint&amp;fit=clip" type="image/*" medium="image"/>
+      <guid isPermaLink="false">a9754220-6517-452c-8a74-db15a9a0725e</guid>
+      <pubDate>Sat, 05 Dec 2026 17:56:00 +0000</pubDate>
+      <description><![CDATA[OpenAI researcher Dan Roberts and Chief Research Officer Mark Chen confirmed that underlying mathematical weaknesses in internet encryption are not new.]]></description>
+      <dc:creator>Francisco Rodrigues</dc:creator>
+      <content:encoded/>
+      <dc:description/>
+      <category domain="https://www.coindesk.com/markets"><![CDATA[Markets]]></category>
+      <category domain="tag"><![CDATA[Bitcoin News]]></category>
+      <category domain="tag"><![CDATA[Artificial Intelligence]]></category>
+      <category domain="https://www.coindesk.com/">News</category>
+    </item>
+    <item>
+      <title><![CDATA[Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar]]></title>
+      <link>https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar</link>
+      <media:content url="https://cdn.sanity.io/images/s3y3vcno/production/35efd4d2f1355b77e45c3fa0354688b974aa2550-1920x1280.jpg?fm=jpg&amp;w=800&amp;h=450&amp;crop=focalpoint&amp;fit=clip" type="image/*" medium="image"/>
+      <guid isPermaLink="false">19734532-83b0-49f6-b606-d2609ea11ecd</guid>
+      <pubDate>Sat, 05 Dec 2026 16:10:48 +0000</pubDate>
+      <description><![CDATA[The crackdown comes as annual inflation reaches 80% and the rial weakens past 3 million per dollar.]]></description>
+      <dc:creator>Francisco Rodrigues</dc:creator>
+      <content:encoded/>
+      <dc:description/>
+      <category domain="https://www.coindesk.com/business"><![CDATA[Finance]]></category>
+      <category domain="tag"><![CDATA[Crypto News]]></category>
+      <category domain="https://www.coindesk.com/">News</category>
+    </item>
+    <item>
+      <title><![CDATA[FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns]]></title>
+      <link>https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns</link>
+      <media:content url="https://cdn.sanity.io/images/s3y3vcno/production/6610272760e0e819f8da10134cb9e123b5d4b75a-1500x796.jpg?fm=jpg&amp;w=800&amp;h=450&amp;crop=focalpoint&amp;fit=clip" type="image/*" medium="image"/>
+      <guid isPermaLink="false">c9443b4d-cca7-4bf3-b4bd-502953d1a95d</guid>
+      <pubDate>Sat, 05 Dec 2026 14:28:51 +0000</pubDate>
+      <description><![CDATA[The Treasury alleges MEXC facilitated at least $16 billion in illicit transactions over five years.]]></description>
+      <dc:creator>Francisco Rodrigues</dc:creator>
+      <content:encoded/>
+      <dc:description/>
+      <category domain="https://www.coindesk.com/business"><![CDATA[Finance]]></category>
+      <category domain="tag"><![CDATA[Crypto News]]></category>
+      <category domain="https://www.coindesk.com/">News</category>
+    </item>
+    <item>
+      <title><![CDATA[Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper]]></title>
+      <link>https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper</link>
+      <media:content url="https://cdn.sanity.io/images/s3y3vcno/production/1f36f4b6075554c7a225b5bdef6b7d0bb9142a62-1920x1280.jpg?fm=jpg&amp;w=800&amp;h=450&amp;crop=focalpoint&amp;fit=clip" type="image/*" medium="image"/>
+      <guid isPermaLink="false">91a677e3-d504-47b1-80fe-d6f966ea60f8</guid>
+      <pubDate>Sat, 05 Dec 2026 13:00:00 +0000</pubDate>
+      <description><![CDATA[The dollar gained about 0.3% against a broad basket of currencies, reflecting a pattern consistent with foreign demand for U.S. assets.]]></description>
+      <dc:creator>Francisco Rodrigues</dc:creator>
+      <content:encoded/>
+      <dc:description/>
+      <category domain="https://www.coindesk.com/business"><![CDATA[Finance]]></category>
+      <category domain="tag"><![CDATA[Stablecoins]]></category>
+      <category domain="https://www.coindesk.com/">News</category>
+    </item>
+    <item>
+      <title><![CDATA[Lottura unveils blockchain-based transparent global lottery powered by crypto]]></title>
+      <link>https://www.coindesk.com/business/2026/12/05/lottura-unveils-blockchain-based-transparent-global-lottery-powered-by-crypto</link>
+      <media:content url="https://cdn.sanity.io/images/s3y3vcno/production/ae67298326f644aa274bf9999ba37526e7377a80-2560x1920.jpg?fm=jpg&amp;w=800&amp;h=450&amp;crop=focalpoint&amp;fit=clip" type="image/*" medium="image"/>
+      <guid isPermaLink="false">7e8c3c7f-1251-4817-acd1-2723fcbbd0a8</guid>
+      <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
+      <description><![CDATA[The Dubai-based Web3 lottery uses smart contracts and Chainlink's Verifiable Random Function (VRF).]]></description>
+      <dc:creator>Ian Allison</dc:creator>
+      <content:encoded/>
+      <dc:description/>
+      <category domain="https://www.coindesk.com/business"><![CDATA[Finance]]></category>
+      <category domain="tag"><![CDATA[Exclusive]]></category>
+      <category domain="https://www.coindesk.com/">News</category>
+    </item>
+    <item>
+      <title><![CDATA[Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed]]></title>
+      <link>https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed</link>
+      <guid isPermaLink="false">2ee0c6f9-85fe-4620-b7b7-254c214f3fbb</guid>
+      <pubDate>Sat, 05 Dec 2026 02:11:09 +0000</pubDate>
+      <description><![CDATA[The Fear & Greed index hit an 8 — extreme fear — as vague cryptography scares and dropping tech stocks pulled down crypto prices.]]></description>
+      <dc:creator>Oliver Knight</dc:creator>
+      <content:encoded/>
+      <dc:description/>
+      <category domain="https://www.coindesk.com/business"><![CDATA[Finance]]></category>
+      <category domain="https://www.coindesk.com/">News</category>
+    </item>
+    <item>
+      <title><![CDATA[Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says]]></title>
+      <link>https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says</link>
+      <media:content url="https://cdn.sanity.io/images/s3y3vcno/production/aba72e0cd7bb2ff2891420a299173a62128c9a2c-2048x1152.jpg?fm=jpg&amp;w=800&amp;h=450&amp;crop=focalpoint&amp;fit=clip" type="image/*" medium="image"/>
+      <guid isPermaLink="false">8fae7a9e-d4b2-41f9-b617-a522e21c4825</guid>
+      <pubDate>Sat, 05 Dec 2026 01:33:03 +0000</pubDate>
+      <description><![CDATA[The crypto asset manager says its institutional borrowers have all been responsive so far.]]></description>
+      <dc:creator>Cheyenne Ligon</dc:creator>
+      <dc:creator>Will Canny</dc:creator>
+      <content:encoded/>
+      <dc:description/>
+      <category domain="https://www.coindesk.com/business"><![CDATA[Finance]]></category>
+      <category domain="https://www.coindesk.com/">News</category>
+    </item>
+    <item>
+      <title><![CDATA[Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings]]></title>
+      <link>https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings</link>
+      <media:content url="https://cdn.sanity.io/images/s3y3vcno/production/6f58b6261551554863203082a7ca8c1c163f58cd-5680x3787.jpg?fm=jpg&amp;w=800&amp;h=450&amp;crop=focalpoint&amp;fit=clip" type="image/*" medium="image"/>
+      <guid isPermaLink="false">8ec47572-9b2e-45b9-b1bc-9b177637efa1</guid>
+      <pubDate>Fri, 04 Dec 2026 23:59:34 +0000</pubDate>
+      <description><![CDATA[Trump Media twice announced that Anchorage would safeguard its bitcoin. The crypto bank says it never provided custody services to the company.]]></description>
+      <dc:creator>Shaurya Malwa</dc:creator>
+      <content:encoded/>
+      <dc:description/>
+      <category domain="https://www.coindesk.com/markets"><![CDATA[Markets]]></category>
+      <category domain="https://www.coindesk.com/">News</category>
+    </item>
+    <item>
+      <title><![CDATA[Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan]]></title>
+      <link>https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan</link>
+      <media:content url="https://cdn.sanity.io/images/s3y3vcno/production/bdc3e99d8e18ce0244ef24e5c52d4f58eb05f3cc-5242x3496.jpg?fm=jpg&amp;w=800&amp;h=450&amp;crop=focalpoint&amp;fit=clip" type="image/*" medium="image"/>
+      <guid isPermaLink="false">45b0d721-3e16-45fb-8635-5ba7b7c90511</guid>
+      <pubDate>Fri, 04 Dec 2026 23:51:40 +0000</pubDate>
+      <description><![CDATA[Trump Media borrowed $200 million from Blockchain.com earlier this week, but bitcoin's steep plunge since triggered a $25 million margin call on Friday evening, Reuters reported.]]></description>
+      <dc:creator>Nikhilesh De</dc:creator>
+      <content:encoded/>
+      <dc:description/>
+      <category domain="https://www.coindesk.com/markets"><![CDATA[Markets]]></category>
+      <category domain="tag"><![CDATA[Bitcoin News]]></category>
+      <category domain="tag"><![CDATA[Donald Trump]]></category>
+      <category domain="https://www.coindesk.com/">News</category>
+    </item>
+    <item>
+      <title><![CDATA[Kraken parent Payward clears key hurdle to become U.S. crypto trust bank]]></title>
+      <link>https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank</link>
+      <media:content url="https://cdn.sanity.io/images/s3y3vcno/production/60eaa4392d735a85d254d5ac89ec08baf0b7a62e-2048x1152.jpg?fm=jpg&amp;w=800&amp;h=450&amp;crop=focalpoint&amp;fit=clip" type="image/*" medium="image"/>
+      <guid isPermaLink="false">7e4b32e1-4c8d-4e18-9e63-c64ab48e505a</guid>
+      <pubDate>Fri, 04 Dec 2026 23:08:22 +0000</pubDate>
+      <description><![CDATA[The proposed trust bank would offer federally regulated crypto custody to institutions and individuals.]]></description>
+      <dc:creator>Will Canny</dc:creator>
+      <dc:creator>AI Boost</dc:creator>
+      <content:encoded/>
+      <dc:description/>
+      <category domain="https://www.coindesk.com/policy"><![CDATA[Policy]]></category>
+      <category domain="tag"><![CDATA[Payward]]></category>
+      <category domain="https://www.coindesk.com/">News</category>
+    </item>
+    <item>
+      <title><![CDATA[Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan]]></title>
+      <link>https://www.coindesk.com/markets/2026/12/04/bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-usd200-million-loan</link>
+      <media:content url="https://cdn.sanity.io/images/s3y3vcno/production/728f1c4d7d3e3ad57795074a8f7602efad6c0fb7-5636x3170.jpg?fm=jpg&amp;w=800&amp;h=450&amp;crop=focalpoint&amp;fit=clip" type="image/*" medium="image"/>
+      <guid isPermaLink="false">7cf9ee4a-6b14-4584-bf7a-d777b6f19a19</guid>
+      <pubDate>Fri, 04 Dec 2026 20:22:40 +0000</pubDate>
+      <description><![CDATA[The agreement gives Blockchain.com discretion to sell collateral or take additional bitcoin. Public disclosures do not establish whether it has exercised those rights.]]></description>
+      <dc:creator>Shaurya Malwa</dc:creator>
+      <content:encoded/>
+      <dc:description/>
+      <category domain="https://www.coindesk.com/markets"><![CDATA[Markets]]></category>
+      <category domain="https://www.coindesk.com/">News</category>
+    </item>
+    <item>
+      <title><![CDATA[U.S. CFTC issues prediction markets rule to ensure trades are in public interest]]></title>
+      <link>https://www.coindesk.com/policy/2026/12/04/u-s-cftc-issues-prediction-markets-rule-to-ensure-trades-are-in-public-interest</link>
+      <media:content url="https://cdn.sanity.io/images/s3y3vcno/production/4fa4a2a8d5048a9e3deb5174673798ba2a1f3b71-4486x2523.jpg?fm=jpg&amp;w=800&amp;h=450&amp;crop=focalpoint&amp;fit=clip" type="image/*" medium="image"/>
+      <guid isPermaLink="false">1c8ad351-4a74-4e7e-bea9-8efb33f92e01</guid>
+      <pubDate>Fri, 04 Dec 2026 17:11:04 +0000</pubDate>
+      <description><![CDATA[The derivatives watchdog has been on a tear with event contracts regulations, this time a final rule outlining when a war, terrorism or gaming bet may be banned.]]></description>
+      <dc:creator>Jesse Hamilton</dc:creator>
+      <content:encoded/>
+      <dc:description/>
+      <category domain="https://www.coindesk.com/policy"><![CDATA[Policy]]></category>
+      <category domain="tag"><![CDATA[Prediction Markets]]></category>
+      <category domain="tag"><![CDATA[Kalshi]]></category>
+      <category domain="tag"><![CDATA[Regulation]]></category>
+      <category domain="https://www.coindesk.com/">News</category>
+    </item>
+    <item>
+      <title><![CDATA[Bitcoin adds to plunge, falling under $46,000 for first time in nearly three years]]></title>
+      <link>https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years</link>
+      <guid isPermaLink="false">a329e87c-c1dd-4da3-8c6a-be2d76f9f08e</guid>
+      <pubDate>Fri, 04 Dec 2026 16:40:07 +0000</pubDate>
+      <description><![CDATA[As if the quantum threat weren't enough, bitcoin is also under pressure as traditional risk markets tumble on Friday.]]></description>
+      <dc:creator>Stephen Alpher</dc:creator>
+      <content:encoded/>
+      <dc:description/>
+      <category domain="https://www.coindesk.com/markets"><![CDATA[Markets]]></category>
+      <category domain="tag"><![CDATA[Bitcoin News]]></category>
+      <category domain="tag"><![CDATA[Top Stories]]></category>
+      <category domain="tag"><![CDATA[Breaking News]]></category>
+      <category domain="https://www.coindesk.com/">News</category>
+    </item>
+    <item>
+      <title><![CDATA[Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade]]></title>
+      <link>https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade</link>
+      <media:content url="https://cdn.sanity.io/images/s3y3vcno/production/c357579ddef2051b405b9e89f8525dd02709081d-5760x3240.jpg?fm=jpg&amp;w=800&amp;h=450&amp;crop=focalpoint&amp;fit=clip" type="image/*" medium="image"/>
+      <guid isPermaLink="false">f27de570-7289-44a2-a94a-50776c47dde3</guid>
+      <pubDate>Fri, 04 Dec 2026 15:10:31 +0000</pubDate>
+      <description><![CDATA[Ethereum developers have agreed to remove a major anti-censorship feature from the planned Hegotá upgrade as concerns over AI-assisted cryptography attacks accelerate work on quantum-resistant signatures. The network is now targeting a smaller upgrade as early as March.]]></description>
+      <dc:creator>Shaurya Malwa</dc:creator>
+      <content:encoded/>
+      <dc:description/>
+      <category domain="https://www.coindesk.com/tech"><![CDATA[Tech]]></category>
+      <category domain="https://www.coindesk.com/">News</category>
+    </item>
+    <item>
+      <title><![CDATA[U.S. unexpectedly lost 6,000 jobs in November even as unemployment rate dropped to 4%]]></title>
+      <link>https://www.coindesk.com/markets/2026/12/04/u-s-lost-6-000-jobs-in-november-even-as-unemployment-rate-dropped-to-4</link>
+      <media:content url="https://cdn.sanity.io/images/s3y3vcno/production/96315225ecbf1c0d74045ce4e0f98472d39ee7ec-1920x1080.png?fm=jpg&amp;w=800&amp;h=450&amp;crop=focalpoint&amp;fit=clip" type="image/*" medium="image"/>
+      <guid isPermaLink="false">b5dce201-b9e1-4990-b9ea-7eacef8204c6</guid>
+      <pubDate>Fri, 04 Dec 2026 13:32:32 +0000</pubDate>
+      <description><![CDATA[The data isn't likely to sway the Fed from a 25-basis-point rate hike next week and from signaling continued monetary tightening in early 2027.]]></description>
+      <dc:creator>Stephen Alpher</dc:creator>
+      <content:encoded/>
+      <dc:description/>
+      <category domain="https://www.coindesk.com/markets"><![CDATA[Markets]]></category>
+      <category domain="tag"><![CDATA[Bitcoin News]]></category>
+      <category domain="tag"><![CDATA[Top Stories]]></category>
+      <category domain="tag"><![CDATA[Breaking News]]></category>
+      <category domain="https://www.coindesk.com/">News</category>
+    </item>
+    <item>
+      <title><![CDATA[Quantum security scare aside, don’t forget the dollar and U.S. payrolls data]]></title>
+      <link>https://www.coindesk.com/daybook-us/2026/12/04/quantum-security-scare-aside-don-t-forget-the-dollar-and-u-s-payrolls-data</link>
+      <media:content url="https://cdn.sanity.io/images/s3y3vcno/production/65939466cf81d95b9eac594e0324f0b0b9b6c957-1440x1080.jpg?fm=jpg&amp;w=800&amp;h=450&amp;crop=focalpoint&amp;fit=clip" type="image/*" medium="image"/>
+      <guid isPermaLink="false">15e7a2b6-3f9f-49b8-8b69-c39ad6d493d0</guid>
+      <pubDate>Fri, 04 Dec 2026 12:17:26 +0000</pubDate>
+      <description><![CDATA[Your day-ahead look for Dec. 4, 2026]]></description>
+      <dc:creator>Omkar Godbole</dc:creator>
+      <content:encoded/>
+      <dc:description/>
+      <category domain="https://www.coindesk.com/daybook-us"><![CDATA[Crypto Daybook Americas]]></category>
+      <category domain="tag"><![CDATA[Crypto Daybook Americas]]></category>
+      <category domain="https://www.coindesk.com/">News</category>
+    </item>
+    <item>
+      <title><![CDATA[Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally]]></title>
+      <link>https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally</link>
+      <media:content url="https://cdn.sanity.io/images/s3y3vcno/production/36ee743ef95991d373291bcde1ffd918aaf8cb10-1920x1080.png?fm=jpg&amp;w=800&amp;h=450&amp;crop=focalpoint&amp;fit=clip" type="image/*" medium="image"/>
+      <guid isPermaLink="false">81fa2e89-3e93-4d5e-9a46-bafb58b713b3</guid>
+      <pubDate>Fri, 04 Dec 2026 11:55:07 +0000</pubDate>
+      <description><![CDATA[Bitcoin (BTC) has dropped 4.3% since midnight UTC to around $50,400, heading for a ninth straight weekly loss as an AI stock selloff adds to the pressure.]]></description>
+      <dc:creator>Oliver Knight</dc:creator>
+      <dc:creator>Omkar Godbole</dc:creator>
+      <content:encoded/>
+      <dc:description/>
+      <category domain="https://www.coindesk.com/markets"><![CDATA[Markets]]></category>
+      <category domain="tag"><![CDATA[Crypto Markets Today]]></category>
+      <category domain="https://www.coindesk.com/">News</category>
+    </item>
+    <item>
+      <title><![CDATA[Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift]]></title>
+      <link>https://www.coindesk.com/markets/2026/12/04/early-bitcoin-miners-move-usd183-million-in-btc-to-secure-addresses-in-apparent-defensive-shift</link>
+      <media:content url="https://cdn.sanity.io/images/s3y3vcno/production/dbdb1e8ceeb2441705d995c2b24bacd5c72c0738-3840x2160.png?fm=jpg&amp;w=800&amp;h=450&amp;crop=focalpoint&amp;fit=clip" type="image/*" medium="image"/>
+      <guid isPermaLink="false">d1adc8cf-991f-472c-a210-dedf8d42a8f8</guid>
+      <pubDate>Fri, 04 Dec 2026 11:20:46 +0000</pubDate>
+      <description><![CDATA[The move does not signal an immediate sale, but it underscores the growing urgency around bitcoin’s exposure to future cryptographic threats.]]></description>
+      <dc:creator>Omkar Godbole</dc:creator>
+      <content:encoded/>
+      <dc:description/>
+      <category domain="https://www.coindesk.com/markets"><![CDATA[Markets]]></category>
+      <category domain="tag"><![CDATA[Bitcoin News]]></category>
+      <category domain="https://www.coindesk.com/">News</category>
+    </item>
+    <item>
+      <title><![CDATA[Ark buys the market slump with biggest Coinbase, Circle purchases in months]]></title>
+      <link>https://www.coindesk.com/markets/2026/12/04/ark-buys-the-market-slump-with-biggest-coinbase-circle-purchases-in-months</link>
+      <media:content url="https://cdn.sanity.io/images/s3y3vcno/production/b637ddc7f72fd5b52e338fe3ca3ae4ae1f6fcbad-6000x4000.jpg?fm=jpg&amp;w=800&amp;h=450&amp;crop=focalpoint&amp;fit=clip" type="image/*" medium="image"/>
+      <guid isPermaLink="false">34f0591d-d81d-4896-afc9-034673c96bbe</guid>
+      <pubDate>Fri, 04 Dec 2026 11:01:10 +0000</pubDate>
+      <description><![CDATA[Bitcoin fell to $51,000 on Thursday, its lowest level in over two years, taking shares of publicly traded crypto companies with it. ]]></description>
+      <dc:creator>Jamie Crawley</dc:creator>
+      <content:encoded/>
+      <dc:description/>
+      <category domain="https://www.coindesk.com/markets"><![CDATA[Markets]]></category>
+      <category domain="tag"><![CDATA[Coinbase]]></category>
+      <category domain="tag"><![CDATA[Circle]]></category>
+      <category domain="https://www.coindesk.com/">News</category>
+    </item>
+    <item>
+      <title><![CDATA[Live updates: No bottom in sight as bitcoin falls below $50,000, then $49,000]]></title>
+      <link>https://www.coindesk.com/tech/2026/12/04/live-news-bitcoin-tests-usd50-000-as-openai-revenue-report-sparks-global-tech-selloff</link>
+      <guid isPermaLink="false">6e5504e9-1974-4dce-85eb-8eee7cabc266</guid>
+      <pubDate>Fri, 04 Dec 2026 11:00:12 +0000</pubDate>
+      <description><![CDATA[The U.S. unexpectedly lost 6,000 jobs in November, with sizable downward revisions to previously reported gains in October and September.]]></description>
+      <dc:creator>James Van Straten</dc:creator>
+      <dc:creator>Stephen Alpher</dc:creator>
+      <content:encoded/>
+      <dc:description/>
+      <category domain="https://www.coindesk.com/tech"><![CDATA[Tech]]></category>
+      <category domain="tag"><![CDATA[Bitcoin News]]></category>
+      <category domain="tag"><![CDATA[Live News]]></category>
+      <category domain="https://www.coindesk.com/">live_news</category>
+    </item>
+    <item>
+      <title><![CDATA[MakerDAO co-founder Rune Christensen leaves Sky board 3 days after saying he would stay]]></title>
+      <link>https://www.coindesk.com/business/2026/12/04/makerdao-co-founder-rune-christensen-leaves-sky-board-3-days-after-saying-he-would-stay</link>
+      <media:content url="https://cdn.sanity.io/images/s3y3vcno/production/5e5eed47ba3f661d4ead701a9ca72422dc8f1ad1-913x526.png?fm=jpg&amp;w=800&amp;h=450&amp;crop=focalpoint&amp;fit=clip" type="image/*" medium="image"/>
+      <guid isPermaLink="false">0d32dc45-2148-450e-a7f5-7dfa79c1e06b</guid>
+      <pubDate>Fri, 04 Dec 2026 10:45:01 +0000</pubDate>
+      <description><![CDATA[His exit follows a $103 million SKY sale that repaid two loans owed by his company, including one to the foundation itself.]]></description>
+      <dc:creator>Francisco Rodrigues</dc:creator>
+      <dc:creator>AI Boost</dc:creator>
+      <content:encoded/>
+      <dc:description/>
+      <category domain="https://www.coindesk.com/business"><![CDATA[Finance]]></category>
+      <category domain="tag"><![CDATA[DeFi]]></category>
+      <category domain="https://www.coindesk.com/">News</category>
+    </item>
+    <item>
+      <title><![CDATA[OpenAI revenue said to fall short of target, sparking global AI selloff]]></title>
+      <link>https://www.coindesk.com/markets/2026/12/04/openai-revenue-said-to-fall-short-of-target-sparking-global-ai-selloff</link>
+      <media:content url="https://cdn.sanity.io/images/s3y3vcno/production/4296db71a6f4f6a4b72545a11ef0192b23c4645e-2560x1707.jpg?fm=jpg&amp;w=800&amp;h=450&amp;crop=focalpoint&amp;fit=clip" type="image/*" medium="image"/>
+      <guid isPermaLink="false">569f88d2-7129-43b4-aba9-4ec799bd0ac1</guid>
+      <pubDate>Fri, 04 Dec 2026 10:27:10 +0000</pubDate>
+      <description><![CDATA[The AI developer's revenue ended November about 20% below an internal target, renewing concerns about whether sales can justify the industry’s spending on chips and data centers.]]></description>
+      <dc:creator>James Van Straten</dc:creator>
+      <dc:creator>AI Boost</dc:creator>
+      <content:encoded/>
+      <dc:description/>
+      <category domain="https://www.coindesk.com/markets"><![CDATA[Markets]]></category>
+      <category domain="tag"><![CDATA[Artificial Intelligence]]></category>
+      <category domain="tag"><![CDATA[Markets]]></category>
+      <category domain="https://www.coindesk.com/">News</category>
+    </item>
+    <item>
+      <title><![CDATA[Hyperliquid says its main blockchain is ‘well-positioned to move to post-quantum’]]></title>
+      <link>https://www.coindesk.com/business/2026/12/04/hyperliquid-says-its-main-blockchain-is-well-positioned-to-move-to-post-quantum</link>
+      <media:content url="https://cdn.sanity.io/images/s3y3vcno/production/9292fbf8f55ce589ec030c33a429ef4520f5141d-7008x4672.jpg?fm=jpg&amp;w=800&amp;h=450&amp;crop=focalpoint&amp;fit=clip" type="image/*" medium="image"/>
+      <guid isPermaLink="false">0ecd4de6-49b6-4a66-950b-6b89ae2b351e</guid>
+      <pubDate>Fri, 04 Dec 2026 09:41:21 +0000</pubDate>
+      <description><![CDATA[The popular perp DEX has joined many other crypto native firms in announcing that a transition to post-quantum cryptography is a top priority.]]></description>
+      <dc:creator>Ian Allison</dc:creator>
+      <content:encoded/>
+      <dc:description/>
+      <category domain="https://www.coindesk.com/business"><![CDATA[Finance]]></category>
+      <category domain="https://www.coindesk.com/">News</category>
+    </item>
+    <item>
+      <title><![CDATA[Quantum scare makes bitcoin nearly 3 times more risky than gold]]></title>
+      <link>https://www.coindesk.com/markets/2026/12/04/quantum-scare-makes-bitcoin-nearly-3-times-more-risky-than-gold</link>
+      <media:content url="https://cdn.sanity.io/images/s3y3vcno/production/791b6442838fa5ca5b92c6faaf69857fb6be9b1b-1600x900.jpg?fm=jpg&amp;w=800&amp;h=450&amp;crop=focalpoint&amp;fit=clip" type="image/*" medium="image"/>
+      <guid isPermaLink="false">fd5d6657-21a4-4c6f-b985-d40bed845aa6</guid>
+      <pubDate>Fri, 04 Dec 2026 06:48:07 +0000</pubDate>
+      <description><![CDATA[Bitcoin’s volatility premium over gold has surged to its widest level since April 2025 as traders price in an unproven quantum risk.]]></description>
+      <dc:creator>Omkar Godbole</dc:creator>
+      <content:encoded/>
+      <dc:description/>
+      <category domain="https://www.coindesk.com/markets"><![CDATA[Markets]]></category>
+      <category domain="tag"><![CDATA[Bitcoin News]]></category>
+      <category domain="https://www.coindesk.com/">News</category>
+    </item>
+    <item>
+      <title><![CDATA[Nearly 7 million bitcoin face a quantum threat. Here’s what a cryptography break could mean]]></title>
+      <link>https://www.coindesk.com/tech/2026/12/04/could-someone-steal-your-bitcoin-without-your-keys-the-math-behind-the-nsa-warning</link>
+      <media:content url="https://cdn.sanity.io/images/s3y3vcno/production/50b7af90e499c5bbc3291d9e29b21fad2166871b-6001x4001.jpg?fm=jpg&amp;w=800&amp;h=450&amp;crop=focalpoint&amp;fit=clip" type="image/*" medium="image"/>
+      <guid isPermaLink="false">4e2627a0-7709-43f7-8ea4-9f7f7e651d79</guid>
+      <pubDate>Fri, 04 Dec 2026 06:05:43 +0000</pubDate>
+      <description><![CDATA[CoinDesk reported in April that roughly 6.9 million BTC, including Satoshi Nakamoto's early coins, had exposed public keys. Here's how a breakthrough in cryptography could put those holdings at risk without anyone stealing a password or accessing a wallet.]]></description>
+      <dc:creator>Shaurya Malwa</dc:creator>
+      <content:encoded/>
+      <dc:description/>
+      <category domain="https://www.coindesk.com/tech"><![CDATA[Tech]]></category>
+      <category domain="https://www.coindesk.com/">News</category>
+    </item>
+  </channel>
+</rss>
