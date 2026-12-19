@@ -1,0 +1,832 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	xmlns:media="http://search.yahoo.com/mrss/" >
+
+<channel>
+	<title>Bitcoin Magazine</title>
+	<atom:link href="https://bitcoinmagazine.com/feed" rel="self" type="application/rss+xml" />
+	<link>https://bitcoinmagazine.com</link>
+	<description>Bitcoin News, Articles and Expert Insights</description>
+	<lastBuildDate>Fri, 18 Dec 2026 21:00:02 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=7.1.5</generator>
+
+<image>
+	<url>https://bitcoinmagazine.com/wp-content/uploads/2024/09/cropped-Bitcoin-Magazine-glyph-black-01-32x32.png</url>
+	<title>Bitcoin Magazine</title>
+	<link>https://bitcoinmagazine.com</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>Marty Bent: The Real Endgame Behind the AI and Quantum Panic</title>
+		<link>https://bitcoinmagazine.com/videos/marty-bent-the-real-endgame-behind-the-ai-and-quantum-panic</link>
+		
+		<dc:creator><![CDATA[Patrick Green]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 21:00:02 +0000</pubDate>
+				<category><![CDATA[VIDEOS]]></category>
+		<category><![CDATA[Bitcoin]]></category>
+		<category><![CDATA[bitcoin price]]></category>
+		<category><![CDATA[Marty Bent]]></category>
+		<category><![CDATA[quantum computing]]></category>
+		<category><![CDATA[TFTC]]></category>
+		<guid isPermaLink="false">https://bitcoinmagazine.com/videos/marty-bent-the-real-endgame-behind-the-ai-and-quantum-panic</guid>
+
+					<description><![CDATA[<div class="rss-video-container" style="margin-bottom: 20px;"><a href="https://www.youtube.com/watch?v=192E5RG-slE" target="_blank" rel="noopener noreferrer" style="display:block; position:relative; text-decoration:none;"><img src="https://img.youtube.com/vi/192E5RG-slE/hqdefault.jpg" alt="Watch video" style="display:block; width:100%; aspect-ratio:16/9; object-fit:cover; margin:0; border-radius:8px;" /><span style="position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); width:68px; height:48px; background:rgba(255,0,0,0.9); border-radius:12px; display:flex; align-items:center; justify-content:center; color:#fff; font-size:24px; line-height:1;">&#9654;</span></a></div><hr style="border: 0; border-top: 1px solid #eee; margin-bottom: 20px;" /><p><a rel="nofollow" href="https://bitcoinmagazine.com">Bitcoin Magazine</a><br />
+<img src="https://bitcoinmagazine.com/wp-content/uploads/2026/12/marty-bent-the-real-endgame-behind-the-ai-and-quantum-panic-192E5RG-slE.jpg" style="display: block; margin: 1em auto"><br />
+<a rel="nofollow" href="https://bitcoinmagazine.com/videos/marty-bent-the-real-endgame-behind-the-ai-and-quantum-panic">Marty Bent: The Real Endgame Behind the AI and Quantum Panic</a></p>
+<p>TFTC founder Marty Bent argues frontier AI labs and the government have a strong incentive to fearmonger about AI and quantum threats.</p>
+<p>This post <a rel="nofollow" href="https://bitcoinmagazine.com/videos/marty-bent-the-real-endgame-behind-the-ai-and-quantum-panic">Marty Bent: The Real Endgame Behind the AI and Quantum Panic</a> first appeared on <a rel="nofollow" href="https://bitcoinmagazine.com">Bitcoin Magazine</a> and is written by <a rel="nofollow" href="https://bitcoinmagazine.com/authors/patrickgreen">Patrick Green</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<div class="rss-video-container" style="margin-bottom: 20px;"><a href="https://www.youtube.com/watch?v=192E5RG-slE" target="_blank" rel="noopener noreferrer" style="display:block; position:relative; text-decoration:none;"><img src="https://img.youtube.com/vi/192E5RG-slE/hqdefault.jpg" alt="Watch video" style="display:block; width:100%; aspect-ratio:16/9; object-fit:cover; margin:0; border-radius:8px;" /><span style="position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); width:68px; height:48px; background:rgba(255,0,0,0.9); border-radius:12px; display:flex; align-items:center; justify-content:center; color:#fff; font-size:24px; line-height:1;">&#9654;</span></a></div><hr style="border: 0; border-top: 1px solid #eee; margin-bottom: 20px;" /><p><a rel="nofollow" href="https://bitcoinmagazine.com">Bitcoin Magazine</a><br />
+<img src="https://bitcoinmagazine.com/wp-content/uploads/2026/12/marty-bent-the-real-endgame-behind-the-ai-and-quantum-panic-192E5RG-slE.jpg" style="display: block; margin: 1em auto"><br />
+<a rel="nofollow" href="https://bitcoinmagazine.com/videos/marty-bent-the-real-endgame-behind-the-ai-and-quantum-panic">Marty Bent: The Real Endgame Behind the AI and Quantum Panic</a></p>
+<div id="bsf_rt_marker"></div><p>TFTC founder Marty Bent argues frontier AI labs and the government have a strong incentive to fearmonger about AI and quantum threats. He says the real endgame is regulatory control that shuts down open-weight models and forces everyone onto tracked, closed systems. Bent warns that path leads to a digital panopticon, and that Bitcoiners could be socially engineered into changing Bitcoin&#8217;s cryptography. He says AI isn&#8217;t breaking secure systems so much as exposing decades of tech debt in legacy software.   </p>
+<p> <img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f7e7.png" alt="🟧" class="wp-smiley" style="height: 1em; max-height: 1em;" /> Find a Bitcoin exchange, plus web hosting, cards, eSIMs and 1,000+ other businesses that accept Bitcoin, at Bitcoin Lando, the Bitcoin-only business directory: <a href="https://bitcoinlando.com" rel="nofollow noopener noreferrer" target="_blank">https://bitcoinlando.com</a></p>
+<p><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f9f3.png" alt="🧳" class="wp-smiley" style="height: 1em; max-height: 1em;" /> Partnership Enquiries: Let’s find your fit! BMTV offers customized sponsorships tailored to your brand’s goals and target audience.<br />
+ <img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png" alt="👉" class="wp-smiley" style="height: 1em; max-height: 1em;" /> Partner with us: <a href="https://bitcoinmagazine.com/bmtv">https://bitcoinmagazine.com/bmtv</a></p>
+<p>Chapters:<br />
+<a class="yt-rss-ts" href="https://www.youtube.com/watch?v=192E5RG-slE&amp;t=0s" data-yt-seek="0" rel="nofollow noopener noreferrer" target="_blank">0:00</a> Marty Bent on the Quantum Scare<br />
+<a class="yt-rss-ts" href="https://www.youtube.com/watch?v=192E5RG-slE&amp;t=95s" data-yt-seek="95" rel="nofollow noopener noreferrer" target="_blank">1:35</a> Post-Quantum Proposals: Waystone and Hash-Based Options<br />
+<a class="yt-rss-ts" href="https://www.youtube.com/watch?v=192E5RG-slE&amp;t=206s" data-yt-seek="206" rel="nofollow noopener noreferrer" target="_blank">3:26</a> Why Bitcoiners Should Question the Fear Narrative<br />
+<a class="yt-rss-ts" href="https://www.youtube.com/watch?v=192E5RG-slE&amp;t=299s" data-yt-seek="299" rel="nofollow noopener noreferrer" target="_blank">4:59</a> Satoshi&#8217;s Coins, Property Rights and Market Impact<br />
+<a class="yt-rss-ts" href="https://www.youtube.com/watch?v=192E5RG-slE&amp;t=437s" data-yt-seek="437" rel="nofollow noopener noreferrer" target="_blank">7:17</a> AI Fearmongering and Frontier Lab Incentives<br />
+<a class="yt-rss-ts" href="https://www.youtube.com/watch?v=192E5RG-slE&amp;t=680s" data-yt-seek="680" rel="nofollow noopener noreferrer" target="_blank">11:20</a> The AI Bill of Rights and the Threat to Open Models<br />
+<a class="yt-rss-ts" href="https://www.youtube.com/watch?v=192E5RG-slE&amp;t=821s" data-yt-seek="821" rel="nofollow noopener noreferrer" target="_blank">13:41</a> Why Equities Ignore the Risk Bitcoin Is Pricing<br />
+<a class="yt-rss-ts" href="https://www.youtube.com/watch?v=192E5RG-slE&amp;t=946s" data-yt-seek="946" rel="nofollow noopener noreferrer" target="_blank">15:46</a> The Finney Foundation&#8217;s 28th Amendment and AI Chat Logs<br />
+<a class="yt-rss-ts" href="https://www.youtube.com/watch?v=192E5RG-slE&amp;t=1166s" data-yt-seek="1166" rel="nofollow noopener noreferrer" target="_blank">19:26</a> Is OPSEC Over in the Age of AI?<br />
+<a class="yt-rss-ts" href="https://www.youtube.com/watch?v=192E5RG-slE&amp;t=1335s" data-yt-seek="1335" rel="nofollow noopener noreferrer" target="_blank">22:15</a> Why Bitcoin Is Down: Apathy and Lack of Adoption<br />
+<a class="yt-rss-ts" href="https://www.youtube.com/watch?v=192E5RG-slE&amp;t=1536s" data-yt-seek="1536" rel="nofollow noopener noreferrer" target="_blank">25:36</a> Optimism for Bitcoin and Freedom Tech Through 2028</p>
+<p>DISCLAIMER: The views and opinions expressed in this show are those of the participants and do not necessarily reflect the official policy or position of BTC Inc., Bitcoin Magazine, or any affiliated entities. This content is provided for informational and educational purposes only and should not be construed as investment, legal, tax, or accounting advice. Nothing contained in this show constitutes a solicitation, recommendation, endorsement, or offer to buy or sell any securities or financial instruments. Viewers should consult their own advisors before making financial or business decisions.</p>
+<p>This post <a rel="nofollow" href="https://bitcoinmagazine.com/videos/marty-bent-the-real-endgame-behind-the-ai-and-quantum-panic">Marty Bent: The Real Endgame Behind the AI and Quantum Panic</a> first appeared on <a rel="nofollow" href="https://bitcoinmagazine.com">Bitcoin Magazine</a> and is written by <a rel="nofollow" href="https://bitcoinmagazine.com/authors/patrickgreen">Patrick Green</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Tyler Evans: Institutional Capital Will Come Only After Bitcoin Upgrades</title>
+		<link>https://bitcoinmagazine.com/videos/tyler-evans-institutional-capital-will-come-only-after-bitcoin-upgrades</link>
+		
+		<dc:creator><![CDATA[Patrick Green]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 19:16:12 +0000</pubDate>
+				<category><![CDATA[VIDEOS]]></category>
+		<category><![CDATA[Bitcoin]]></category>
+		<category><![CDATA[Nakamoto]]></category>
+		<category><![CDATA[Tyler Evans]]></category>
+		<category><![CDATA[UTXO Management]]></category>
+		<guid isPermaLink="false">https://bitcoinmagazine.com/videos/tyler-evans-institutional-capital-will-come-only-after-bitcoin-upgrades</guid>
+
+					<description><![CDATA[<div class="rss-video-container" style="margin-bottom: 20px;"><a href="https://www.youtube.com/watch?v=ZpCY6NFZQpQ" target="_blank" rel="noopener noreferrer" style="display:block; position:relative; text-decoration:none;"><img src="https://img.youtube.com/vi/ZpCY6NFZQpQ/hqdefault.jpg" alt="Watch video" style="display:block; width:100%; aspect-ratio:16/9; object-fit:cover; margin:0; border-radius:8px;" /><span style="position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); width:68px; height:48px; background:rgba(255,0,0,0.9); border-radius:12px; display:flex; align-items:center; justify-content:center; color:#fff; font-size:24px; line-height:1;">&#9654;</span></a></div><hr style="border: 0; border-top: 1px solid #eee; margin-bottom: 20px;" /><p><a rel="nofollow" href="https://bitcoinmagazine.com">Bitcoin Magazine</a><br />
+<img src="https://bitcoinmagazine.com/wp-content/uploads/2026/12/tyler-evans-institutional-capital-will-come-only-after-bitcoin-upgrades-ZpCY6NFZQpQ.jpg" style="display: block; margin: 1em auto"><br />
+<a rel="nofollow" href="https://bitcoinmagazine.com/videos/tyler-evans-institutional-capital-will-come-only-after-bitcoin-upgrades">Tyler Evans: Institutional Capital Will Come Only After Bitcoin Upgrades</a></p>
+<p>UTXO Management co-founder and CIO Tyler Evans says a lot of institutional capital is sitting on the sidelines waiting on Bitcoin's post-quantum upgrade.</p>
+<p>This post <a rel="nofollow" href="https://bitcoinmagazine.com/videos/tyler-evans-institutional-capital-will-come-only-after-bitcoin-upgrades">Tyler Evans: Institutional Capital Will Come Only After Bitcoin Upgrades</a> first appeared on <a rel="nofollow" href="https://bitcoinmagazine.com">Bitcoin Magazine</a> and is written by <a rel="nofollow" href="https://bitcoinmagazine.com/authors/patrickgreen">Patrick Green</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<div class="rss-video-container" style="margin-bottom: 20px;"><a href="https://www.youtube.com/watch?v=ZpCY6NFZQpQ" target="_blank" rel="noopener noreferrer" style="display:block; position:relative; text-decoration:none;"><img src="https://img.youtube.com/vi/ZpCY6NFZQpQ/hqdefault.jpg" alt="Watch video" style="display:block; width:100%; aspect-ratio:16/9; object-fit:cover; margin:0; border-radius:8px;" /><span style="position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); width:68px; height:48px; background:rgba(255,0,0,0.9); border-radius:12px; display:flex; align-items:center; justify-content:center; color:#fff; font-size:24px; line-height:1;">&#9654;</span></a></div><hr style="border: 0; border-top: 1px solid #eee; margin-bottom: 20px;" /><p><a rel="nofollow" href="https://bitcoinmagazine.com">Bitcoin Magazine</a><br />
+<img src="https://bitcoinmagazine.com/wp-content/uploads/2026/12/tyler-evans-institutional-capital-will-come-only-after-bitcoin-upgrades-ZpCY6NFZQpQ.jpg" style="display: block; margin: 1em auto"><br />
+<a rel="nofollow" href="https://bitcoinmagazine.com/videos/tyler-evans-institutional-capital-will-come-only-after-bitcoin-upgrades">Tyler Evans: Institutional Capital Will Come Only After Bitcoin Upgrades</a></p>
+<div id="bsf_rt_marker"></div><p>UTXO Management co-founder and CIO Tyler Evans says a lot of institutional capital is sitting on the sidelines waiting on Bitcoin&#8217;s post-quantum upgrade. He explains that many investors want a firm soft fork date or changes merged into Bitcoin Core before they commit. Evans says today&#8217;s add-on quantum vaults aren&#8217;t enough to give institutions conviction in Bitcoin&#8217;s scarcity in a post-quantum world. Still, he says progress on SHRINCS and the new opt-in upgrade draft is moving faster than expected heading into early 2027.   </p>
+<p><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f9c2.png" alt="🧂" class="wp-smiley" style="height: 1em; max-height: 1em;" />SALT Lending: Don&#8217;t sell your Bitcoin. Borrow against it.<br />
+BMTV viewers borrow from 6.99% APR, a half point below SALT&#8217;s standard 7.49%. No credit check, no origination fees, no prepayment fees.</p>
+<p>The original Bitcoin-backed lender, lending against BTC since 2016.</p>
+<p>GET YOUR BMTV OFFER: <a href="https://saltlending.com/bmtv/?utm_source=bmtv&amp;utm_medium=youtube&amp;utm_campaign=bmtv_offer" rel="nofollow noopener noreferrer" target="_blank">https://saltlending.com/bmtv/?utm_source=bmtv&#038;utm_medium=youtube&#038;utm_campaign=bmtv_offer</a><br />
+SALT is the official Liquidity Sponsor of BMTV.</p>
+<p>SALT loans are originated by SALT Lending LLC (f/k/a SALT Master Fund II, LLC), NMLS 1711910. Borrowing against collateral involves risk. Not available in all jurisdictions. Digital currency is not legal tender and is not FDIC or SIPC insured. Terms: <a href="https://saltlending.com/terms-of-use/" rel="nofollow noopener noreferrer" target="_blank">https://saltlending.com/terms-of-use/</a> </p>
+<p><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f9f3.png" alt="🧳" class="wp-smiley" style="height: 1em; max-height: 1em;" /> Partnership Enquiries: Let’s find your fit! BMTV offers customized sponsorships tailored to your brand’s goals and target audience.<br />
+ <img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png" alt="👉" class="wp-smiley" style="height: 1em; max-height: 1em;" /> Partner with us: <a href="https://bitcoinmagazine.com/bmtv">https://bitcoinmagazine.com/bmtv</a></p>
+<p>Chapters:<br />
+<a class="yt-rss-ts" href="https://www.youtube.com/watch?v=ZpCY6NFZQpQ&amp;t=0s" data-yt-seek="0" rel="nofollow noopener noreferrer" target="_blank">0:00</a> Tyler Evans on Bitcoin&#8217;s Quantum Upgrade<br />
+<a class="yt-rss-ts" href="https://www.youtube.com/watch?v=ZpCY6NFZQpQ&amp;t=23s" data-yt-seek="23" rel="nofollow noopener noreferrer" target="_blank">0:23</a> UTXO&#8217;s Research Series and the Waypoint Draft<br />
+<a class="yt-rss-ts" href="https://www.youtube.com/watch?v=ZpCY6NFZQpQ&amp;t=110s" data-yt-seek="110" rel="nofollow noopener noreferrer" target="_blank">1:50</a> Optionality, Tripwire&#8217;s Removal and What a Leaf Is<br />
+<a class="yt-rss-ts" href="https://www.youtube.com/watch?v=ZpCY6NFZQpQ&amp;t=254s" data-yt-seek="254" rel="nofollow noopener noreferrer" target="_blank">4:14</a> The Activation Timeline for SHRINCS (BIP 363)<br />
+<a class="yt-rss-ts" href="https://www.youtube.com/watch?v=ZpCY6NFZQpQ&amp;t=398s" data-yt-seek="398" rel="nofollow noopener noreferrer" target="_blank">6:38</a> Lost Coins and 7.16M BTC Behind Exposed Keys<br />
+<a class="yt-rss-ts" href="https://www.youtube.com/watch?v=ZpCY6NFZQpQ&amp;t=558s" data-yt-seek="558" rel="nofollow noopener noreferrer" target="_blank">9:18</a> SHRINCS Trade-Offs: Signature Size and Migration<br />
+<a class="yt-rss-ts" href="https://www.youtube.com/watch?v=ZpCY6NFZQpQ&amp;t=781s" data-yt-seek="781" rel="nofollow noopener noreferrer" target="_blank">13:01</a> Why a Permanent Upgrade Beats Add-On Quantum Vaults<br />
+<a class="yt-rss-ts" href="https://www.youtube.com/watch?v=ZpCY6NFZQpQ&amp;t=899s" data-yt-seek="899" rel="nofollow noopener noreferrer" target="_blank">14:59</a> The Biggest Hurdles Before a Soft Fork</p>
+<p>This video is for informational purposes only and does not constitute an offer to sell or a solicitation of an offer to buy any securities. Past performance is not indicative of future results. Investments in digital assets involve significant risk and may result in loss of capital. Both UTXO Management and BTC Inc., producer of BMTV, are owned by Nakamoto Inc. (NASDAQ: NAKA)</p>
+<p>DISCLAIMER: The views and opinions expressed in this show are those of the participants and do not necessarily reflect the official policy or position of BTC Inc., Bitcoin Magazine, or any affiliated entities. This content is provided for informational and educational purposes only and should not be construed as investment, legal, tax, or accounting advice. Nothing contained in this show constitutes a solicitation, recommendation, endorsement, or offer to buy or sell any securities or financial instruments. Viewers should consult their own advisors before making financial or business decisions.</p>
+<p>This post <a rel="nofollow" href="https://bitcoinmagazine.com/videos/tyler-evans-institutional-capital-will-come-only-after-bitcoin-upgrades">Tyler Evans: Institutional Capital Will Come Only After Bitcoin Upgrades</a> first appeared on <a rel="nofollow" href="https://bitcoinmagazine.com">Bitcoin Magazine</a> and is written by <a rel="nofollow" href="https://bitcoinmagazine.com/authors/patrickgreen">Patrick Green</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>UTXO Management Says Dropping the Tripwire Makes Waystone Bullish for Bitcoin</title>
+		<link>https://bitcoinmagazine.com/news/utxo-management-says-dropping-the-tripwire</link>
+		
+		<dc:creator><![CDATA[Micah Zimmerman]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 16:55:00 +0000</pubDate>
+				<category><![CDATA[NEWS]]></category>
+		<category><![CDATA[Bitcoin]]></category>
+		<category><![CDATA[Quantum]]></category>
+		<category><![CDATA[UTXO Management]]></category>
+		<guid isPermaLink="false">https://bitcoinmagazine.com/?p=58490</guid>
+
+					<description><![CDATA[<p><a rel="nofollow" href="https://bitcoinmagazine.com">Bitcoin Magazine</a><br />
+<img src="https://bitcoinmagazine.com/wp-content/uploads/2026/04/UTXO-Management-Launches-Dual-Class-Digital-Credit-Income-Fund.jpg" style="display: block; margin: 1em auto"><br />
+<a rel="nofollow" href="https://bitcoinmagazine.com/news/utxo-management-says-dropping-the-tripwire">UTXO Management Says Dropping the Tripwire Makes Waystone Bullish for Bitcoin</a></p>
+<p>UTXO Management said dropping the built-in Tripwire from Bitcoin’s revised cryptography proposal removed its most contentious piece and showed institutions that developers chose consensus over speed.</p>
+<p>This post <a rel="nofollow" href="https://bitcoinmagazine.com/news/utxo-management-says-dropping-the-tripwire">UTXO Management Says Dropping the Tripwire Makes Waystone Bullish for Bitcoin</a> first appeared on <a rel="nofollow" href="https://bitcoinmagazine.com">Bitcoin Magazine</a> and is written by <a rel="nofollow" href="https://bitcoinmagazine.com/authors/micahzimmerman">Micah Zimmerman</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p><a rel="nofollow" href="https://bitcoinmagazine.com">Bitcoin Magazine</a><br />
+<img src="https://bitcoinmagazine.com/wp-content/uploads/2026/04/UTXO-Management-Launches-Dual-Class-Digital-Credit-Income-Fund.jpg" style="display: block; margin: 1em auto"><br />
+<a rel="nofollow" href="https://bitcoinmagazine.com/news/utxo-management-says-dropping-the-tripwire">UTXO Management Says Dropping the Tripwire Makes Waystone Bullish for Bitcoin</a></p>
+<div id="bsf_rt_marker"></div>
+<p class="wp-block-paragraph">UTXO Management called Waystone, the revised proposal for upgrading Bitcoin’s cryptography, “the best quantum news we’ve had this month” in an <a href="https://x.com/UTXOmgmt/status/2133932122079379788" target="_blank" rel="noopener">analysis published on X</a> on Friday morning, arguing that dropping a built-in “Tripwire” made the plan easier to support.</p>
+
+
+
+<p class="wp-block-paragraph">Bitcoin Core developer Pieter Wuille posted&nbsp;<a href="https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789" rel="noopener" target="_blank">Waystone</a>&nbsp;on the Delving Bitcoin forum on Thursday evening. It updates a&nbsp;<a href="https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338" rel="noopener" target="_blank">Dec. 7 design</a>&nbsp;from Antoine Poinsot and nine other developers. The Dec. 7 version built in a Tripwire meant to disable the new P-521 path if someone showed they could break a P-521 key, with SHRINCS backup branches required.</p>
+
+
+
+<p class="wp-block-paragraph">“Ten days after the first draft, Bitcoin’s cryptography upgrade got smaller, less divisive and much easier to rally behind,” the firm wrote in its X Article, titled “The Tripwire Is Gone, and That’s Bullish for Bitcoin.” UTXO Management said it opposes freezing coins except as a last resort, and that the upgrade should help owners move to stronger keys without pulling the network into that fight.</p>
+
+
+
+<h2 class="wp-block-heading">The biggest fight leaves the room</h2>
+
+
+
+<p class="wp-block-paragraph">The Tripwire “wasn’t a side detail,” UTXO Management wrote, because it pulled the conversation toward the freeze-and-burn debate, “the one argument in Bitcoin that never seems to end.” On Dec. 11, the authors of&nbsp;<a href="https://delvingbitcoin.org/t/hashcover-safeguard-ecc-break-with-mimimal-change/3559" rel="noopener" target="_blank">Hashcover</a>, a smaller alternative, called the Tripwire a “complex, novel design with unclear motivations.” On Dec. 12, Bitcoin developer Greg Maxwell described a non-opt-in Tripwire as “an unacceptable concession to tokenomics fueled freeze proposals.”</p>
+
+
+
+<p class="wp-block-paragraph">“Waystone listens,” the firm wrote. By removing the Tripwire and the expected disabling from the core proposal, it said, the authors left a design that people can judge on its cryptography. UTXO Management argued that this raises the odds of broad support for a proposal before the end-of-January draft deadline nine developers set on Dec. 3.</p>
+
+
+
+<p class="wp-block-paragraph">Disagreement over P-521 remains. The Hashcover authors called P-521 “unnecessary at this time,” while Maxwell argued that a larger curve is “critical” and called P-521 “the obvious choice.” UTXO Management called that a debate about engineering tradeoffs, “and those are the kind Bitcoin actually knows how to settle.”</p>
+
+
+
+<h2 class="wp-block-heading">A focus on the most urgent problem</h2>
+
+
+
+<p class="wp-block-paragraph">The second reason is a change in approach, the firm wrote, as Waystone focuses on getting stronger cryptography into Bitcoin and stops trying to solve the next migration at the same time.</p>
+
+
+
+<p class="wp-block-paragraph">Waystone would add a new Pay-to-Merkle-Root output type, described in the draft&nbsp;<a href="https://github.com/bitcoin/bips/blob/master/bip-0360.mediawiki" rel="noopener" target="_blank">BIP-360</a>, with addresses that start with “bc1z.” Each public key would carry a prefix byte naming its type: P-521 Schnorr, which has a larger safety margin than Bitcoin’s current secp256k1 curve but is not quantum-safe; SHRINCS, a hash-based post-quantum scheme in draft BIP-363; or a hybrid of the two. Any of the three could add a secp256k1 key. The design leaves out standalone secp256k1, ECDSA, and ML-DSA or other lattice-based schemes.</p>
+
+
+
+<p class="wp-block-paragraph">The authors were open about the tradeoff, UTXO Management wrote, quoting Wuille that the new focus “prioritizes the ease of adoption of secp521r1 (optionally combined with secp256k1), at the expense of complicating a potential future migration to even stronger cryptography.” UTXO Management agreed, writing that with weeks left before the January drafts, “shipping one clean, reviewable step beats a perfect design that nobody can agree on.” It pointed to the name itself: “We are taking one step on Bitcoin’s path to stronger cryptography, but it is likely not the last.”</p>
+
+
+
+<p class="wp-block-paragraph">Speaking on Bitcoin Magazine TV, UTXO Management co-founder and managing partner Tyler Evans said, “What I like about Waystone and the other proposals is that they preserve the optionality for elliptic curve signatures,” adding that “for the rest of the Bitcoin that’s not sitting behind exposed public keys today, there really is much, much less urgency.”</p>
+
+
+
+<figure class="wp-block-embed is-type-rich is-provider-x wp-block-embed-x"><div class="wp-block-embed__wrapper">
+<blockquote class="twitter-tweet" data-width="550" data-dnt="true"><p lang="en" dir="ltr"><a href="https://x.com/UTXOmgmt?ref_src=twsrc%5Etfw">@UTXOmgmt</a> <a href="https://x.com/tylev?ref_src=twsrc%5Etfw">@tylev</a> on the new post-quantum proposals:<br><br>&quot;What I like about Waystone and the other proposals is that they preserve the optionality for elliptic curve signatures.&quot;<br><br>&quot;For the rest of the Bitcoin that&#39;s not sitting behind exposed public keys today, there really is much,… <a href="https://t.co/bKylpJcpLu">pic.twitter.com/bKylpJcpLu</a></p>&mdash; BMTV (@watchbmtv) <a href="https://x.com/watchbmtv/status/2133950414861091085?ref_src=twsrc%5Etfw">December 18, 2026</a></blockquote><script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+</div></figure>
+
+
+
+<h2 class="wp-block-heading">A governance signal for institutions</h2>
+
+
+
+<p class="wp-block-paragraph">The third reason carries the greatest weight with outside observers, the firm wrote, and it compared Bitcoin governance to “a family group chat,” where nothing happens until most people agree, and said the worst move a proposal can make is to force a contested rule onto users.</p>
+
+
+
+<p class="wp-block-paragraph">Waystone went the other way. The first design went up on Dec. 7, the Hashcover and Maxwell objections followed on Dec. 11 and Dec. 12, and by Dec. 17 the authors had dropped the contested mechanism. They wrote that “a migration like this cannot go anywhere without consensus and adoption.”</p>
+
+
+
+<p class="wp-block-paragraph">For institutions, that process is the signal, UTXO Management wrote. Anyone holding bitcoin for clients wants “a credible plan to strengthen the cryptography, and proof that the plan won’t be forced on holders,” and Waystone meets both tests, it said. The firm cited Galaxy’s Alex Thorn, who&nbsp;<a href="https://x.com/intangiblecoins/status/2132801294955864167" rel="noopener" target="_blank">noted on Dec. 15</a>&nbsp;that five entities moved at least 604,431 BTC out of addresses with exposed public keys and into fresh ones after the NSA’s Dec. 2 alert. Those holders “will notice that the developers chose consensus over speed,” the firm wrote.</p>
+
+
+
+<p class="wp-block-paragraph">UTXO Management closed with caveats. SHRINCS received the number BIP-363 on Dec. 15, but the pull request adding it to the BIP repository is open and unmerged, and BIP-360 is merged as a Draft. No activation timeline exists, the P-521 debate continues, and the end-of-January drafts are a target, not a promise. “It turns out the fastest way to upgrade Bitcoin is to ask it for less,” it wrote.</p>
+
+
+
+<p class="wp-block-paragraph">A&nbsp;<a href="https://bitcoinmagazine.com/news/nakamoto-and-utxo-report-explains-bitcoins" rel="noopener" target="_blank">Nakamoto and UTXO research report</a>&nbsp;published Tuesday explained the Dec. 7 design and its Tripwire. The work follows the Dec. 3 pledge by nine developers to&nbsp;<a href="https://bitcoinmagazine.com/news/bitcoin-developers-post-quantum-signatures" rel="noopener" target="_blank">make post-quantum signatures their top priority</a>, made on the day the bitcoin price&nbsp;<a href="https://bitcoinmagazine.com/markets/bitcoin-price-crashes-quantum-fears" rel="noopener" target="_blank">crashed 15% on quantum fears</a>.</p>
+
+
+
+<p class="wp-block-paragraph"><em>Disclosure: UTXO Management is affiliated with Nakamoto Inc. (NAKA), which owns BTC Inc., the parent company of Bitcoin Magazine.</em></p>
+<p>This post <a rel="nofollow" href="https://bitcoinmagazine.com/news/utxo-management-says-dropping-the-tripwire">UTXO Management Says Dropping the Tripwire Makes Waystone Bullish for Bitcoin</a> first appeared on <a rel="nofollow" href="https://bitcoinmagazine.com">Bitcoin Magazine</a> and is written by <a rel="nofollow" href="https://bitcoinmagazine.com/authors/micahzimmerman">Micah Zimmerman</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Bitcoin Developers Publish Waystone Proposal to Upgrade Bitcoin’s Cryptography, Dropping Tripwire</title>
+		<link>https://bitcoinmagazine.com/news/bitcoin-developers-publish-waystone</link>
+		
+		<dc:creator><![CDATA[Micah Zimmerman]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 16:30:00 +0000</pubDate>
+				<category><![CDATA[NEWS]]></category>
+		<category><![CDATA[Bitcoin]]></category>
+		<category><![CDATA[Cryptography]]></category>
+		<category><![CDATA[Quantum]]></category>
+		<guid isPermaLink="false">https://bitcoinmagazine.com/?p=58486</guid>
+
+					<description><![CDATA[<p><a rel="nofollow" href="https://bitcoinmagazine.com">Bitcoin Magazine</a><br />
+<img src="https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitcoin-Developers-Publish-Waystone-Proposal-to-Upgrade-Bitcoins-Cryptography-Dropping-Tripwire.jpg" style="display: block; margin: 1em auto"><br />
+<a rel="nofollow" href="https://bitcoinmagazine.com/news/bitcoin-developers-publish-waystone">Bitcoin Developers Publish Waystone Proposal to Upgrade Bitcoin’s Cryptography, Dropping Tripwire</a></p>
+<p>Several Bitcoin developers published Waystone, a revised proposal for upgrading Bitcoin’s cryptography.</p>
+<p>This post <a rel="nofollow" href="https://bitcoinmagazine.com/news/bitcoin-developers-publish-waystone">Bitcoin Developers Publish Waystone Proposal to Upgrade Bitcoin’s Cryptography, Dropping Tripwire</a> first appeared on <a rel="nofollow" href="https://bitcoinmagazine.com">Bitcoin Magazine</a> and is written by <a rel="nofollow" href="https://bitcoinmagazine.com/authors/micahzimmerman">Micah Zimmerman</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p><a rel="nofollow" href="https://bitcoinmagazine.com">Bitcoin Magazine</a><br />
+<img src="https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitcoin-Developers-Publish-Waystone-Proposal-to-Upgrade-Bitcoins-Cryptography-Dropping-Tripwire.jpg" style="display: block; margin: 1em auto"><br />
+<a rel="nofollow" href="https://bitcoinmagazine.com/news/bitcoin-developers-publish-waystone">Bitcoin Developers Publish Waystone Proposal to Upgrade Bitcoin’s Cryptography, Dropping Tripwire</a></p>
+<div id="bsf_rt_marker"></div>
+<p class="wp-block-paragraph">A group of Bitcoin developers published Waystone, a revised proposal for upgrading Bitcoin’s cryptography, on&nbsp;<a href="https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789" rel="noopener" target="_blank">Delving Bitcoin</a>&nbsp;on Thursday evening. The revision drops a built-in “Tripwire” tied to a required post-quantum backup branch, a change the authors made after community pushback on a design the group shared on Dec. 7.</p>
+
+
+
+<p class="wp-block-paragraph">Bitcoin Core developer Pieter Wuille posted the proposal under the name sipa at 5:16 p.m. ET, and co-author Matt Corallo shared it on X. “We received a lot of push-back on this approach, and a migration like this cannot go anywhere without consensus and adoption, so we are dropping that aspect,” the proposal says.</p>
+
+
+
+<h2 class="wp-block-heading">What Waystone would add to Bitcoin</h2>
+
+
+
+<p class="wp-block-paragraph">Waystone would add a new output type called Pay-to-Merkle-Root (P2MR), the design described in the draft&nbsp;<a href="https://github.com/bitcoin/bips/blob/01b72c1d9261c9c8fef2708387824180c217ee4f/bip-0360.mediawiki" rel="noopener" target="_blank">BIP-360</a>. In plain terms, a P2MR address locks coins to a tree of spending conditions, and public keys stay hidden until the coins are spent. Its scripts would use the same rules and opcodes as Taproot.</p>
+
+
+
+<p class="wp-block-paragraph">Each public key would carry a one-byte tag showing which kind of key it is. Holders could choose three options:</p>
+
+
+
+<ul class="wp-block-list">
+<li><strong>P-521,</strong> a larger elliptic curve, with 66-byte public keys and 131-byte signatures. It keeps the small signatures and familiar wallet features of today’s curve, but it is not quantum-safe.</li>
+
+
+
+<li><strong>SHRINCS,</strong> a hash-based signature scheme described in draft BIP-363 whose security rests on SHA256. Its signatures run from 548 bytes, for signers that can keep track of state, to 5,777 bytes.</li>
+
+
+
+<li><strong>A hybrid</strong> of P-521 and SHRINCS, which stays secure as long as one of the two holds.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">Each option could add a secp256k1 key, Bitcoin’s current curve, so a spend would need both signatures. There is no option to use secp256k1 on its own. The authors said any address starting with “bc1z” would mean “safe against a weakened secp256k1,” which would let anyone see on chain how many coins had moved to stronger cryptography.</p>
+
+
+
+<p class="wp-block-paragraph">The authors chose P-521 because it is the largest standardized prime-field elliptic curve, and they said findings about the origins of its parameters make it “exceedingly unlikely” they contain hidden weaknesses. They passed on ML-DSA and other standardized post-quantum schemes, citing “the recent breakthrough in lattice-based cryptography” and the youth of non-hash-based systems. Waystone would arrive through a soft fork, a change that older nodes can accept.</p>
+
+
+
+<h2 class="wp-block-heading">Why the Tripwire was dropped</h2>
+
+
+
+<p class="wp-block-paragraph">The&nbsp;<a href="https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338" rel="noopener" target="_blank">Dec. 7 design</a>, posted by Antoine Poinsot with nine other developers, split the new output into two kinds of branches. Branches secured by P-521 could be disabled in a future soft fork if P-521 came under threat, and a Tripwire would set the expectation of that shutdown. Wallets would have had to include a SHRINCS backup branch so coins stayed spendable. The group added a hybrid secp256k1 option to both kinds of branches on Dec. 8.</p>
+
+
+
+<p class="wp-block-paragraph">Waystone removes that requirement. “That means backup SHRINCS branches will no longer be required, though they will still be possible,” the authors wrote. They described it as “a change in focus” that makes P-521 easier to adopt, at the cost of making a future move to stronger cryptography harder. An opt-in version of the Tripwire could be discussed on its own or added through a separate change, they said.</p>
+
+
+
+<h2 class="wp-block-heading">The fight over secp256k1</h2>
+
+
+
+<p class="wp-block-paragraph">Dropping the Tripwire won praise from critics of the Dec. 7 design, but the lack of a standalone secp256k1 option drew fresh objections. Forum user darioAnongba, known as Dario, welcomed the removal of “the mandatory tripwire and forced SHRINCS backup branch” in the thread and wrote that banning standalone secp256k1 “feels like a softer version of the exact same steering that made tripwire so contentious.”</p>
+
+
+
+<p class="wp-block-paragraph">On X, Hashcover co-author James O’Beirne&nbsp;<a href="https://x.com/jamesob/status/2133792795164885099" rel="noopener" target="_blank">wrote</a>&nbsp;that “Disallowing bare secp256k1 is a non-starter for me.” Wallet developer Francis Pouliot&nbsp;<a href="https://x.com/francispouliot_/status/2133755088963354664" rel="noopener" target="_blank">said</a>&nbsp;he does not support “Waystone as is” and said holders who want to keep using secp256k1 should be able to add stronger protection without moving their coins after an attack.</p>
+
+
+
+<p class="wp-block-paragraph">Others backed the choice. “I fully support Waystone as proposed,” forum user jla wrote, adding that the secp256k1 and P-521 hybrid gives “additive security over what we have today.” Developer Wei Tang pointed out that a holder could pair secp256k1 with a P-521 key that anyone knows, which would work like secp256k1 on its own, and he called Waystone “a good compromise.”</p>
+
+
+
+<p class="wp-block-paragraph">The debate runs alongside&nbsp;<a href="https://delvingbitcoin.org/t/hashcover-safeguard-ecc-break-with-mimimal-change/3559" rel="noopener" target="_blank">Hashcover</a>, a smaller proposal from O’Beirne and others posted on Dec. 11 that would add P2MR and SHRINCS and keep secp256k1 available. Dario argued on Delving Bitcoin that if Waystone allowed standalone secp256k1, the two proposals “basically merge into one.”</p>
+
+
+
+<p class="wp-block-paragraph">The work started on Dec. 3, when nine Bitcoin developers said they would&nbsp;<a href="https://bitcoinmagazine.com/news/bitcoin-developers-post-quantum-signatures" rel="noopener" target="_blank">make post-quantum signatures their top priority</a>&nbsp;and aim to publish draft proposals by the end of January 2027. That pledge came on the same day the bitcoin price&nbsp;<a href="https://bitcoinmagazine.com/markets/bitcoin-price-crashes-quantum-fears" rel="noopener" target="_blank">crashed 15% on quantum fears</a>. A&nbsp;<a href="https://bitcoinmagazine.com/news/nakamoto-and-utxo-report-explains-bitcoins" rel="noopener" target="_blank">Nakamoto and UTXO research report</a>&nbsp;published Tuesday explained the Dec. 7 design and its Tripwire.</p>
+<p>This post <a rel="nofollow" href="https://bitcoinmagazine.com/news/bitcoin-developers-publish-waystone">Bitcoin Developers Publish Waystone Proposal to Upgrade Bitcoin’s Cryptography, Dropping Tripwire</a> first appeared on <a rel="nofollow" href="https://bitcoinmagazine.com">Bitcoin Magazine</a> and is written by <a rel="nofollow" href="https://bitcoinmagazine.com/authors/micahzimmerman">Micah Zimmerman</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title> Block (XYZ) Charged With Bank Secrecy Act Violation, Agrees to $964 Million Cash App Deal</title>
+		<link>https://bitcoinmagazine.com/news/block-xyz-charged-with-bank-secrecy</link>
+		
+		<dc:creator><![CDATA[Micah Zimmerman]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 15:45:00 +0000</pubDate>
+				<category><![CDATA[NEWS]]></category>
+		<category><![CDATA[Block]]></category>
+		<category><![CDATA[Cash App]]></category>
+		<guid isPermaLink="false">https://bitcoinmagazine.com/?p=58482</guid>
+
+					<description><![CDATA[<p><a rel="nofollow" href="https://bitcoinmagazine.com">Bitcoin Magazine</a><br />
+<img src="https://bitcoinmagazine.com/wp-content/uploads/2026/11/Jack-Dorseys-Block-XYZ-Sets-Aside-764-Million-for-DOJ-Settlement-as-Bitcoin-Profit-Halves.jpg" style="display: block; margin: 1em auto"><br />
+<a rel="nofollow" href="https://bitcoinmagazine.com/news/block-xyz-charged-with-bank-secrecy"> Block (XYZ) Charged With Bank Secrecy Act Violation, Agrees to $964 Million Cash App Deal</a></p>
+<p>Block (XYZ) was charged with a willful violation of the Bank Secrecy Act at Cash App and agreed to a three-year deferred prosecution agreement with a $964.4 million penalty.</p>
+<p>This post <a rel="nofollow" href="https://bitcoinmagazine.com/news/block-xyz-charged-with-bank-secrecy"> Block (XYZ) Charged With Bank Secrecy Act Violation, Agrees to $964 Million Cash App Deal</a> first appeared on <a rel="nofollow" href="https://bitcoinmagazine.com">Bitcoin Magazine</a> and is written by <a rel="nofollow" href="https://bitcoinmagazine.com/authors/micahzimmerman">Micah Zimmerman</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p><a rel="nofollow" href="https://bitcoinmagazine.com">Bitcoin Magazine</a><br />
+<img src="https://bitcoinmagazine.com/wp-content/uploads/2026/11/Jack-Dorseys-Block-XYZ-Sets-Aside-764-Million-for-DOJ-Settlement-as-Bitcoin-Profit-Halves.jpg" style="display: block; margin: 1em auto"><br />
+<a rel="nofollow" href="https://bitcoinmagazine.com/news/block-xyz-charged-with-bank-secrecy"> Block (XYZ) Charged With Bank Secrecy Act Violation, Agrees to $964 Million Cash App Deal</a></p>
+<div id="bsf_rt_marker"></div>
+<p class="wp-block-paragraph">Block (XYZ), the company behind Cash App, was charged Thursday with violating the Bank Secrecy Act and agreed to pay $964.4 million under a three-year deferred prosecution agreement, federal prosecutors in Manhattan&nbsp;<a href="https://www.justice.gov/usao-sdny/pr/cash-app-operator-block-charged-violating-bank-secrecy-act" rel="noopener" target="_blank">announced</a>, in a case that cites internal warnings that Cash App’s bitcoin features had become a channel for laundering fraud proceeds.</p>
+
+
+
+<p class="wp-block-paragraph">The Manhattan U.S. Attorney’s Office and the Justice Department’s Criminal Division filed a one-count&nbsp;<a href="https://www.justice.gov/usao-sdny/media/1478176/dl" rel="noopener" target="_blank">information</a>&nbsp;charging Block with a willful failure to maintain an effective anti-money laundering program from November 2019 through March 2023. Block admitted the conduct in a statement of facts attached to the&nbsp;<a href="https://www.justice.gov/usao-sdny/media/1478171/dl" rel="noopener" target="_blank">agreement</a>. If Block meets the terms, prosecutors will move to dismiss the charge with prejudice after three years.</p>
+
+
+
+<p class="wp-block-paragraph">“Block knowingly and willfully failed to implement an effective anti-money laundering program for years in order to maximize its profits,” Deputy U.S. Attorney Sean S. Buckley said in the&nbsp;<a href="https://x.com/SDNYnews/status/2133667465095737676" rel="noopener" target="_blank">announcement</a>&nbsp;the office posted on X. “As a result, criminals used Cash App to commit fraud, launder money, and facilitate other serious offenses, like human trafficking and child exploitation.”</p>
+
+
+
+<h2 class="wp-block-heading">What prosecutors say went wrong at Cash App</h2>
+
+
+
+<p class="wp-block-paragraph">According to the information, Cash App removed two controls in November 2019. One, “hardblock,” stopped terminated users from opening new accounts, and the other, “denylist propagation,” closed linked accounts. A compliance leader warned the removal “creates a major gap in our program.”</p>
+
+
+
+<p class="wp-block-paragraph">The filing says Cash App set no limit on accounts per customer until January 2023. A December 2020 internal review found 269,431 accounts created that year using 2,305 Social Security numbers. By July 21, 2020, a compliance program manager estimated that Cash App had processed more than $2 billion in fraudulent state unemployment deposits, and in August 2020, the filing says, Cash App’s head of bitcoin wrote to another executive, “I mean we were FRAUD BOOSTING. Hundo p.”</p>
+
+
+
+<p class="wp-block-paragraph">Bitcoin runs through the filing. In June 2019, a compliance program manager warned that weak monitoring of bitcoin transactions meant that by “allowing BTC deposits and withdrawals,” Cash App was becoming “the most optimal money laundering platform the world has ever seen.” A January 2021 sample found that about 53% of sampled Cash App bitcoin accounts were created with falsified or unverifiable IDs or selfies, and an internal estimate found that about 47% of peer-to-peer bitcoin volume from January 2022 to February 2023, totaling $423,958,224, was tied to customers whose accounts had been suspended or closed.</p>
+
+
+
+<h2 class="wp-block-heading">Block’s response and the terms of the deal</h2>
+
+
+
+<p class="wp-block-paragraph">Block said in a&nbsp;<a href="https://block.xyz/inside/moving-forward-reaching-a-resolution-with-the-doj" rel="noopener" target="_blank">blog post</a>&nbsp;Thursday that it would pay about $764.4 million after the $200 million credit and that the agreement includes no monitor. “We take our commitment to protecting our customers seriously and continually work to strengthen the safety of our platform,” the company said, adding that it had tightened onboarding controls and account limits.</p>
+
+
+
+<p class="wp-block-paragraph">The $964,432,110 total consists of a $200 million criminal penalty and $764,432,110 in forfeiture, with the credit covering 2025 regulatory penalties. Block must pay the forfeiture in two halves, within 20 days and within 120 days of signing. The agreement says prosecutors decided an independent compliance monitor was not necessary, citing Block’s remediation and existing state oversight. It states that it “does not provide any protection against prosecution of any individuals,” and the information names no executives.</p>
+
+
+
+<p class="wp-block-paragraph">Block said in an&nbsp;<a href="https://www.sec.gov/Archives/edgar/data/1512673/000162828026080049/xyz-20261214.htm" rel="noopener" target="_blank">8-K</a>&nbsp;that it had accrued $764 million for the matter as of Sept. 30. Block shares closed Thursday at $73.54, up 1.1%, and traded near $73.10 in premarket trading Friday. Block agreed in principle in November to a $442.5 million securities class action settlement that needs court approval.</p>
+
+
+
+<h2 class="wp-block-heading">Regulatory history and what it means for bitcoin users</h2>
+
+
+
+<p class="wp-block-paragraph">State regulators moved before federal prosecutors. The New York Department of Financial Services fined Block $40 million in April 2025 over anti-money laundering failures on Cash App. In July 2026, New York Attorney General Letitia James and a coalition of&nbsp;<a href="https://ag.ny.gov/press-release/2026/attorney-general-james-secures-45-million-block-enabling-fraud-and-misleading" rel="noopener" target="_blank">45 other attorneys general</a>&nbsp;secured $45 million from Block over allegations that it misled Cash App users about fraud protection.</p>
+
+
+
+<p class="wp-block-paragraph">Block&nbsp;<a href="https://bitcoinmagazine.com/news/block-xyz-sets-aside-764-million" rel="noopener" target="_blank">set aside $764 million</a>&nbsp;for the deal in its third-quarter report, and the SEC closed its own inquiry in March without recommending enforcement.</p>
+
+
+
+<p class="wp-block-paragraph">The case comes under a Justice Department that narrowed crypto enforcement in April 2025. In an “<a href="https://www.justice.gov/dag/media/1395781/dl" rel="noopener" target="_blank">Ending Regulation By Prosecution</a>” memo, Deputy Attorney General Todd Blanche said prosecutors should not charge Bank Secrecy Act violations in digital asset cases “unless there is evidence that the defendant knew of the licensing or registration requirement at issue and violated such a requirement willfully.” The Block case rests on a willful violation, which the memo allows, and targets a licensed money services business.</p>
+
+
+
+<p class="wp-block-paragraph">For bitcoin users, the filing is a record of how fraud proceeds moved through a mainstream app’s bitcoin features, not a finding against bitcoin itself. Weak anti-money laundering programs have drawn penalties in other jurisdictions, including&nbsp;<a href="https://bitcoinmagazine.com/news/south-korea-fines-bithumb-over-aml" rel="noopener" target="_blank">South Korea’s $24.6 million fine</a>&nbsp;against exchange Bithumb, while the Justice Department pursues a&nbsp;<a href="https://bitcoinmagazine.com/news/doj-largest-ever-scam-crackdown-crypto" rel="noopener" target="_blank">record scam crackdown</a>&nbsp;it said had reached more than 800 defendants.</p>
+<p>This post <a rel="nofollow" href="https://bitcoinmagazine.com/news/block-xyz-charged-with-bank-secrecy"> Block (XYZ) Charged With Bank Secrecy Act Violation, Agrees to $964 Million Cash App Deal</a> first appeared on <a rel="nofollow" href="https://bitcoinmagazine.com">Bitcoin Magazine</a> and is written by <a rel="nofollow" href="https://bitcoinmagazine.com/authors/micahzimmerman">Micah Zimmerman</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>VanEck Says Bitcoin Whale Buying Is Address Migration, Not Accumulation</title>
+		<link>https://bitcoinmagazine.com/news/vaneck-says-bitcoin-whale-buying</link>
+		
+		<dc:creator><![CDATA[Micah Zimmerman]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 14:49:21 +0000</pubDate>
+				<category><![CDATA[NEWS]]></category>
+		<category><![CDATA[Vaneck]]></category>
+		<category><![CDATA[Whale]]></category>
+		<guid isPermaLink="false">https://bitcoinmagazine.com/?p=58479</guid>
+
+					<description><![CDATA[<p><a rel="nofollow" href="https://bitcoinmagazine.com">Bitcoin Magazine</a><br />
+<img src="https://bitcoinmagazine.com/wp-content/uploads/2025/12/Despite-a-Volatile-December-For-Bitcoin-Bullish-Signals-Are-Emerging-VanEck.jpg" style="display: block; margin: 1em auto"><br />
+<a rel="nofollow" href="https://bitcoinmagazine.com/news/vaneck-says-bitcoin-whale-buying">VanEck Says Bitcoin Whale Buying Is Address Migration, Not Accumulation</a></p>
+<p>VanEck’s ChainCheck read 1.01 million BTC of aged coins moving in 30 days as a shift to newer address types, and Matthew Sigel said a chart of whale accumulation was “Not accumulation.”</p>
+<p>This post <a rel="nofollow" href="https://bitcoinmagazine.com/news/vaneck-says-bitcoin-whale-buying">VanEck Says Bitcoin Whale Buying Is Address Migration, Not Accumulation</a> first appeared on <a rel="nofollow" href="https://bitcoinmagazine.com">Bitcoin Magazine</a> and is written by <a rel="nofollow" href="https://bitcoinmagazine.com/authors/micahzimmerman">Micah Zimmerman</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p><a rel="nofollow" href="https://bitcoinmagazine.com">Bitcoin Magazine</a><br />
+<img src="https://bitcoinmagazine.com/wp-content/uploads/2025/12/Despite-a-Volatile-December-For-Bitcoin-Bullish-Signals-Are-Emerging-VanEck.jpg" style="display: block; margin: 1em auto"><br />
+<a rel="nofollow" href="https://bitcoinmagazine.com/news/vaneck-says-bitcoin-whale-buying">VanEck Says Bitcoin Whale Buying Is Address Migration, Not Accumulation</a></p>
+<div id="bsf_rt_marker"></div>
+<p class="wp-block-paragraph">VanEck said aged bitcoin that moved during this month’s selloff looks like holders shifting coins to newer address types, not selling, and its head of digital assets research, Matthew Sigel,&nbsp;<a href="https://x.com/matthew_sigel/status/2133660789688893704" rel="noopener" target="_blank">wrote on X</a>&nbsp;on Thursday that a chart showing large holders piling into bitcoin was “Not accumulation.”</p>
+
+
+
+<p class="wp-block-paragraph">VanEck’s&nbsp;<a href="https://www.vaneck.com/us/en/blogs/digital-assets/vaneck-mid-december-2026-bitcoin-chaincheck/" rel="noopener" target="_blank">Mid-December 2026 Bitcoin ChainCheck</a>, published Thursday by Sigel and senior investment analyst Patrick Bush, found that 1.01 million BTC older than one year moved over 30 days, compared with 0.23 million BTC in the prior 30 days. About 37% of the movement came on Dec. 6.</p>
+
+
+
+<p class="wp-block-paragraph">At 9:39 a.m. ET Thursday, on-chain analyst Joao Wedson posted an Alphractal chart on X and called it “<a href="https://x.com/joao_wedson/status/2133572713323135453" rel="noopener" target="_blank">the largest Bitcoin accumulation</a>&nbsp;by addresses holding between 10K and 100K BTC in the past decade.” Sigel quoted the post that afternoon.</p>
+
+
+
+<p class="wp-block-paragraph">“Not accumulation. This is coins consolidating into new address types after the quantum/cryptography scare,” Sigel wrote. “Entity-adjusted, the 10K–100K cohort is up only ~35K BTC, not ~517K.”</p>
+
+
+
+<p class="wp-block-paragraph">The distinction matters because address balances can jump when a holder moves coins from an old address into a new one, which a raw count of large addresses can read as buying. VanEck’s report makes the same point about aged coins. “It looks like a shift to newer address types, not selling,” the authors wrote.</p>
+
+
+
+<h2 class="wp-block-heading">Why VanEck reads the moves as migration</h2>
+
+
+
+<p class="wp-block-paragraph">The report adjusts for coins moving between addresses owned by the same holder. On that measure, about 0.42 million BTC of aged coins moved, compared with 0.20 million BTC in the prior 30 days. The adjusted total is not a record, VanEck said.</p>
+
+
+
+<p class="wp-block-paragraph">The 5-to-7-year age band led the gross measure, moving about 374,000 BTC, which the report called the largest 30-day total on record for that band. That band’s balance fell 335,000 BTC on Dec. 6, while bitcoin deposits to exchanges fell to about 37,000 BTC from 112,000 BTC the day before.</p>
+
+
+
+<p class="wp-block-paragraph">Adjusted for entities, about 31,000 BTC moved from the band, which “points to holders shifting coins between their own addresses, most likely to newer address types that do not expose public keys, rather than depositing on exchanges to sell,” the authors wrote. They added that moving coins resets their age to zero, so the migration “will keep pulling supply out of the older bands and make aged-supply metrics a less reliable read on holder conviction until it runs its course.”</p>
+
+
+
+<p class="wp-block-paragraph">The pattern matches moves by holders of older addresses. Wallets&nbsp;<a href="https://bitcoinmagazine.com/news/dormant-2009-bitcoin-wallets-move-800-btc" rel="noopener" target="_blank">dormant since 2009</a>&nbsp;moved 800 BTC into newer address types in early December, and Binance&nbsp;<a href="https://bitcoinmagazine.com/news/binance-moves-15b-in-bitcoin-to-quantum" rel="noopener" target="_blank">moved $15 billion in bitcoin</a>&nbsp;to quantum-safe addresses on Dec. 7.</p>
+
+
+
+<p class="wp-block-paragraph">VanEck said about 33% of supply, or 6.6 million BTC, sits in outputs with an exposed public key, down from 35.6% the prior month. About 525,000 BTC left exposed outputs in 30 days, including about 400,000 BTC from exchange addresses that had been reused, which the report said fits the migration.</p>
+
+
+
+<h2 class="wp-block-heading">Losses, liquidations and record demand for puts</h2>
+
+
+
+<p class="wp-block-paragraph">The report covers the 30 days from Nov. 11 through Dec. 10, when bitcoin fell from about $73,900 to $46,900, a 37% drop that left it near the $47,300 level of Dec. 10, 2021. Holders realized $67 billion in losses, the largest 30-day total in at least six years of data.</p>
+
+
+
+<p class="wp-block-paragraph">The drop came in two waves. A hot October inflation report and the prospect of a December rate hike drove a 20% fall from Nov. 11 to Nov. 20, and the NSA’s Dec. 2 advisory on post-quantum cryptography set off a 27% drop over three sessions. Bitcoin&nbsp;<a href="https://bitcoinmagazine.com/markets/bitcoin-price-flash-crash-42000" rel="noopener" target="_blank">fell toward $42,000 in a flash crash</a>&nbsp;on the evening of Dec. 4 and dropped below $41,000 during intraday trading on Dec. 5.</p>
+
+
+
+<p class="wp-block-paragraph">Bitcoin futures liquidations totaled $6.4 billion over the 30 days, about 2.9 times the prior period, and $4.65 billion of that came from long positions. Investors paid $1.42 billion in put premiums, which VanEck called the highest on record, and the put-to-call premium ratio reached 2.24.</p>
+
+
+
+<p class="wp-block-paragraph">Net unrealized profit and loss fell to -0.10 on Dec. 10 after bottoming at -0.20 on Dec. 5, its lowest reading in four years, and 41.7% of supply was in profit. “Past episodes with similar readings are too few and too mixed to treat as a bottom signal,” the authors wrote.</p>
+
+
+
+<h2 class="wp-block-heading">January drafts are the first test</h2>
+
+
+
+<p class="wp-block-paragraph">VanEck described its 12-month outlook as “cautiously optimistic,” saying the causes of the decline “can be managed.” The authors added that regaining the trust of institutions and advisors “will take time and require concrete progress on the fundamental cryptographic issues.”</p>
+
+
+
+<p class="wp-block-paragraph">They said the risk is real for Bitcoin’s secp256k1 keys, though no official statement has established that the new AI findings affect them. Bitcoin has no way to move to new signatures unless holders move their coins, and the proposals known as BIP-360 and BIP-361 are drafted but not live.</p>
+
+
+
+<p class="wp-block-paragraph">The next test comes at the end of January, when nine Bitcoin Core developers who&nbsp;<a href="https://bitcoinmagazine.com/news/bitcoin-developers-post-quantum-signatures" rel="noopener" target="_blank">made post-quantum signatures their top priority</a>&nbsp;have pledged to publish draft proposals. VanEck noted that competing designs have surfaced, including a rival “Hashcover” proposal that leaves secp256k1 unchanged, and said “widespread agreement on one design would be the first concrete progress.”</p>
+<p>This post <a rel="nofollow" href="https://bitcoinmagazine.com/news/vaneck-says-bitcoin-whale-buying">VanEck Says Bitcoin Whale Buying Is Address Migration, Not Accumulation</a> first appeared on <a rel="nofollow" href="https://bitcoinmagazine.com">Bitcoin Magazine</a> and is written by <a rel="nofollow" href="https://bitcoinmagazine.com/authors/micahzimmerman">Micah Zimmerman</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Bitcoin Price Falls Below $44,000 as Micron Slides and Bank of Japan Hikes Rates</title>
+		<link>https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-44000-as-micron</link>
+		
+		<dc:creator><![CDATA[Micah Zimmerman]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 14:03:57 +0000</pubDate>
+				<category><![CDATA[MARKETS]]></category>
+		<category><![CDATA[bank of japan]]></category>
+		<category><![CDATA[bitcoin price]]></category>
+		<guid isPermaLink="false">https://bitcoinmagazine.com/?p=58476</guid>
+
+					<description><![CDATA[<p><a rel="nofollow" href="https://bitcoinmagazine.com">Bitcoin Magazine</a><br />
+<img src="https://bitcoinmagazine.com/wp-content/uploads/2026/07/Bitcoin-Price-Down-Clarity-Act.jpg" style="display: block; margin: 1em auto"><br />
+<a rel="nofollow" href="https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-44000-as-micron">Bitcoin Price Falls Below $44,000 as Micron Slides and Bank of Japan Hikes Rates</a></p>
+<p>The bitcoin price fell to $43,773.67 at 8:36 a.m. ET Friday, its lowest level since Wednesday evening, as Micron shares dropped 6.7% in premarket trading after its results and Strategy and Strive shares slid more than 6%.</p>
+<p>This post <a rel="nofollow" href="https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-44000-as-micron">Bitcoin Price Falls Below $44,000 as Micron Slides and Bank of Japan Hikes Rates</a> first appeared on <a rel="nofollow" href="https://bitcoinmagazine.com">Bitcoin Magazine</a> and is written by <a rel="nofollow" href="https://bitcoinmagazine.com/authors/micahzimmerman">Micah Zimmerman</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p><a rel="nofollow" href="https://bitcoinmagazine.com">Bitcoin Magazine</a><br />
+<img src="https://bitcoinmagazine.com/wp-content/uploads/2026/07/Bitcoin-Price-Down-Clarity-Act.jpg" style="display: block; margin: 1em auto"><br />
+<a rel="nofollow" href="https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-44000-as-micron">Bitcoin Price Falls Below $44,000 as Micron Slides and Bank of Japan Hikes Rates</a></p>
+<div id="bsf_rt_marker"></div>
+<p class="wp-block-paragraph">The bitcoin price fell below $44,000 on Friday morning, dropping to $43,773.67 at 8:30 a.m. ET, its lowest level since Wednesday evening, as Micron Technology shares slid in premarket trading after the chipmaker’s results and the Bank of Japan raised interest rates.</p>
+
+
+
+<p class="wp-block-paragraph">Bitcoin price traded near $44,000 at 8:48 a.m. ET, down about 1.7% from its Thursday 7 p.m. ET close of a bitcoin price of $44,770.85. The morning low sits about 5.8% below Thursday’s high of $46,444.44 at 1:15 p.m. ET, when the price <a href="https://bitcoinmagazine.com/markets/bitcoin-price-soars-above-46000" target="_blank" rel="noopener">soared above $46,000</a> as Strategy and Strive shares jumped about 10%.</p>
+
+
+
+<p class="wp-block-paragraph">The slide started Thursday evening, when bitcoin price fell to $44,453.11 at 6:40 p.m. ET. It recovered to $45,456.34 at 8:35 p.m. before dropping to $44,257.34 at 9:43 p.m. The price rose above $45,000 at 1:20 a.m. Friday, reaching a bitcoin price of $45,046.46, and stayed below $45,000 through the morning.</p>
+
+
+
+<h2 class="wp-block-heading">A Bank of Japan hike and a Micron slide</h2>
+
+
+
+<p class="wp-block-paragraph">The Bank of Japan&nbsp;<a href="https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf" rel="noopener" target="_blank">raised its policy rate</a>&nbsp;to around 1.5% from around 1.25% on Friday in a 7-2 vote, its third increase this year and the first time since 1989 that the bank has raised rates three times in a single year, according to the BBC. The new rate is the highest since April 1995.</p>
+
+
+
+<p class="wp-block-paragraph">“The Bank will continue to raise the policy interest rate and adjust the degree of monetary accommodation, in response to developments in economic activity and prices as well as financial conditions,” the bank said in its statement.</p>
+
+
+
+<p class="wp-block-paragraph">The two dissenters, Toichiro Asada and Ayano Sato, wanted to keep rates unchanged. Governor Kazuo Ueda said at a news conference that the direction of policy was to keep increasing interest rates, the BBC reported.</p>
+
+
+
+<p class="wp-block-paragraph">The yen weakened against the dollar after the decision. The dollar bought about 160.78 yen at 1 a.m. ET and about 161.60 yen at 8:48 a.m. ET. For years, investors have borrowed yen at low rates to buy higher-yielding assets, and a stronger yen can force those trades to unwind.</p>
+
+
+
+<p class="wp-block-paragraph">Micron, the largest U.S. memory chipmaker,&nbsp;<a href="https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html" rel="noopener" target="_blank">reported</a>&nbsp;fiscal first-quarter revenue of $63.61 billion after the close Thursday, above the $62.12 billion analysts expected, and forecast about $68 billion for the current quarter. Its shares fell after the report, and traded at $802.45 in premarket action at 8:47 a.m. ET Friday, down 6.7% from Thursday’s close of $859.81.</p>
+
+
+
+<p class="wp-block-paragraph">Micron CEO Sanjay Mehrotra cited “consumer market weakness” among factors that “have impacted our demand outlook,” Reuters reported. Nvidia fell 1.5% in premarket trading to $135.68 after jumping 11.8% on Thursday.</p>
+
+
+
+<p class="wp-block-paragraph">U.S. stock futures slipped. S&amp;P 500 futures were down 0.3% and Nasdaq 100 futures were down 0.6% at 8:38 a.m. ET, compared with Thursday’s settlement. The 10-year Treasury yield stood at 4.981%, near Thursday&#8217;s 4.971%. Gold futures fell 2.1% to about $3,657 an ounce, and the dollar index rose 0.2% to 106.21.</p>
+
+
+
+<h2 class="wp-block-heading">Bitcoin-linked stocks slide before the open</h2>
+
+
+
+<p class="wp-block-paragraph">Bitcoin treasury stocks lost part of Thursday’s gains before the open. Strategy (MSTR), the largest corporate holder of bitcoin, traded at $55.21 in premarket trading at 8:47 a.m. ET, down 6.1% from Thursday’s close of $58.80. Strive (ASST), the second-largest public bitcoin holder, fell 7.4% to $8.50 from $9.18.</p>
+
+
+
+<p class="wp-block-paragraph">Coinbase (COIN) dropped 4.0% to $89.12, and Robinhood (HOOD) fell 3.4% to $69.99. Among miners, MARA Holdings lost 4.4%, CleanSpark fell 3.8%, Galaxy Digital dropped 3.1%, Cipher Mining fell 2.8%, IREN lost 2.6% and Riot Platforms slipped 1.4%.</p>
+
+
+
+<p class="wp-block-paragraph">A Form 4 filed with the SEC on Thursday showed Strategy director Jarrod Patten exercised options for 2,850 shares and sold the same number on Dec. 15 and 16. Neither Strategy nor Strive had filed a new bitcoin purchase update as of Friday morning.</p>
+
+
+
+<p class="wp-block-paragraph">Data from OKX shows forced selling of bets on higher prices during the overnight drops. Long liquidations on OKX’s bitcoin perpetual swaps totaled about $13.8 million from 5 p.m. ET Thursday through 8:45 a.m. ET Friday, compared with about $3.8 million in short liquidations. About $4.7 million of those long liquidations came between 6:25 p.m. and 6:50 p.m. Thursday, and about $1.6 million came after 8 a.m. Friday.</p>
+
+
+
+<h2 class="wp-block-heading">Rate hikes and a thin calendar for bitcoin price</h2>
+
+
+
+<p class="wp-block-paragraph">Central banks have kept raising rates this month, a headwind for bitcoin price, which pays no interest. The Federal Reserve raised rates by a quarter point on Dec. 9, and the European Central Bank <a href="https://bitcoinmagazine.com/news/ecb-raises-rates-and-bank-of-england" target="_blank" rel="noopener">raised rates</a> on Thursday while the Bank of England held at 4%. New York Fed President John Williams <a href="https://bitcoinmagazine.com/news/new-york-feds-williams-sees-tightening" target="_blank" rel="noopener">said Tuesday</a> that his outlook assumes “some further tightening of the stance of policy will likely be appropriate next year.”</p>
+
+
+
+<p class="wp-block-paragraph">No major U.S. government economic reports are due Friday. The University of Michigan’s final December consumer sentiment reading comes at 10 a.m. ET, after a preliminary reading of 55.7. Friday is the quarterly triple witching expiration, when stock options, index options and index futures expire on the same day, which can lift trading volume at the open and the close.</p>
+
+
+
+<p class="wp-block-paragraph">Bitcoin price sits about 65% below its all-time high of $126,296, set on Oct. 6, 2025. It is about 3.1% above Wednesday’s low of $42,450, its lowest level since Dec. 5. On the upside, $44,000 and $45,000 are the next levels, and Wednesday’s low of $42,450 marks the next support level.</p>
+
+
+
+<p class="wp-block-paragraph">At the time of writing, the bitcoin price is near $44,000</p>
+<p>This post <a rel="nofollow" href="https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-44000-as-micron">Bitcoin Price Falls Below $44,000 as Micron Slides and Bank of Japan Hikes Rates</a> first appeared on <a rel="nofollow" href="https://bitcoinmagazine.com">Bitcoin Magazine</a> and is written by <a rel="nofollow" href="https://bitcoinmagazine.com/authors/micahzimmerman">Micah Zimmerman</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>JPMorgan Says Bitcoin Positioning Turns Bearish on Quantum Fears as Dimon Sets July Target</title>
+		<link>https://bitcoinmagazine.com/news/jpmorgan-says-bitcoin-positioning-bearish</link>
+		
+		<dc:creator><![CDATA[Micah Zimmerman]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 13:54:50 +0000</pubDate>
+				<category><![CDATA[NEWS]]></category>
+		<category><![CDATA[Jpmorgan]]></category>
+		<category><![CDATA[Quantum]]></category>
+		<guid isPermaLink="false">https://bitcoinmagazine.com/?p=58474</guid>
+
+					<description><![CDATA[<p><a rel="nofollow" href="https://bitcoinmagazine.com">Bitcoin Magazine</a><br />
+<img src="https://bitcoinmagazine.com/wp-content/uploads/2026/07/JPMorgan-Says-the-Real-Threat-to-Bitcoin-Isnt-Strategy-MSTR-—-Its-Private-Blockchains.jpg" style="display: block; margin: 1em auto"><br />
+<a rel="nofollow" href="https://bitcoinmagazine.com/news/jpmorgan-says-bitcoin-positioning-bearish">JPMorgan Says Bitcoin Positioning Turns Bearish on Quantum Fears as Dimon Sets July Target</a></p>
+<p>JPMorgan analysts said bitcoin positioning gauges reached record bearish levels amid quantum fears, before Reuters reported that CEO Jamie Dimon told bank CEOs the bank targets July 1, 2027, for post-quantum encryption.</p>
+<p>This post <a rel="nofollow" href="https://bitcoinmagazine.com/news/jpmorgan-says-bitcoin-positioning-bearish">JPMorgan Says Bitcoin Positioning Turns Bearish on Quantum Fears as Dimon Sets July Target</a> first appeared on <a rel="nofollow" href="https://bitcoinmagazine.com">Bitcoin Magazine</a> and is written by <a rel="nofollow" href="https://bitcoinmagazine.com/authors/micahzimmerman">Micah Zimmerman</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<p><a rel="nofollow" href="https://bitcoinmagazine.com">Bitcoin Magazine</a><br />
+<img src="https://bitcoinmagazine.com/wp-content/uploads/2026/07/JPMorgan-Says-the-Real-Threat-to-Bitcoin-Isnt-Strategy-MSTR-—-Its-Private-Blockchains.jpg" style="display: block; margin: 1em auto"><br />
+<a rel="nofollow" href="https://bitcoinmagazine.com/news/jpmorgan-says-bitcoin-positioning-bearish">JPMorgan Says Bitcoin Positioning Turns Bearish on Quantum Fears as Dimon Sets July Target</a></p>
+<div id="bsf_rt_marker"></div>
+<p class="wp-block-paragraph">JPMorgan analysts said several of the bank’s bitcoin positioning and flow indicators have moved into “extreme bearish territory” amid concerns over the threat quantum computing could pose to Bitcoin, according to a research note from a team led by Nikolaos Panigirtzoglou, <a href="https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018" data-type="link" data-id="https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018" target="_blank" rel="noopener">reported</a> on by The Block. </p>
+
+
+
+<p class="wp-block-paragraph">Short interest in BlackRock’s iShares Bitcoin Trust (IBIT), the largest spot bitcoin ETF, rose to an all-time high, and the fund’s put-to-call open interest ratio hit a record in early December, the analysts said. The two measures suggest that “investors’ concerns about bitcoin downside reached historically extreme levels at the beginning of the month,” they wrote.</p>
+
+
+
+<p class="wp-block-paragraph">The decline in CME bitcoin futures positioning since early December “appears to be the sharpest on record,” the analysts said. Commodity trading advisors, or CTAs, and other momentum traders increased their short positions, pushing JPMorgan’s momentum indicator below -2, its lowest level on record.</p>
+
+
+
+<p class="wp-block-paragraph">Bitcoin is seen as more vulnerable to quantum attacks than other cryptocurrencies in part because it has no central foundation or governing body, which could slow agreement on protocol changes and has contributed to “extreme market pessimism,” the analysts said.</p>
+
+
+
+<p class="wp-block-paragraph">On Friday,&nbsp;<a href="https://www.reuters.com/world/dimon-told-bank-ceos-jpmorgan-is-targeting-july-post-quantum-encryption-2026-12-18/" rel="noopener" target="_blank">Reuters reported</a>&nbsp;that JPMorgan CEO Jamie Dimon told fellow bank chief executives in a private December meeting that the bank is targeting July 1, 2027, for post-quantum encryption. The two developments show that quantum preparations are advancing at Wall Street banks and in bitcoin.</p>
+
+
+
+<h2 class="wp-block-heading">What JPMorgan’s bitcoin note says about quantum risk</h2>
+
+
+
+<p class="wp-block-paragraph">The analysts said the Bitcoin community has paid closer attention to quantum risk since the U.S. National Security Agency called for a faster shift to post-quantum cryptography. Nine Bitcoin developers said on Dec. 3 that they would make&nbsp;<a href="https://bitcoinmagazine.com/news/bitcoin-developers-post-quantum-signatures" rel="noopener" target="_blank">post-quantum signatures their top priority</a>&nbsp;and aim to draft proposals by the end of January 2027.</p>
+
+
+
+<p class="wp-block-paragraph">Another question is what to do with bitcoin whose owners have lost their private keys. Quantum computers could be used to steal those coins, but restricting them could go against Bitcoin’s principle of letting owners spend their coins, the analysts said.</p>
+
+
+
+<p class="wp-block-paragraph">The analysts pointed to past upgrades as a guide to how long agreement can take. SegWit was proposed in 2015 but did not go live until 2017 because of limited miner support, while Taproot had broad support and was activated in 2021 without a chain split.</p>
+
+
+
+<p class="wp-block-paragraph">“It is encouraging that developers have made quantum-resistant signatures a priority, and there is a good chance that a broad consensus could emerge following the end-January target for submitted proposals,” the analysts wrote.</p>
+
+
+
+<p class="wp-block-paragraph">The analysts pointed to the&nbsp;<a href="https://bitcoinmagazine.com/news/blackrock-coinbase-strategy-back-quantum" rel="noopener" target="_blank">Bitcoin Security Consortium</a>, which includes Coinbase, BlackRock, Fidelity Digital Assets and Strategy, as a sign that institutions are taking a larger role in Bitcoin’s security.</p>
+
+
+
+<h2 class="wp-block-heading">Dimon sets a July 2027 target for JPMorgan</h2>
+
+
+
+<p class="wp-block-paragraph">Dimon told the other bank CEOs that JPMorgan is pushing to be ready for quantum computing by the middle of next year, according to two people familiar with the matter. The bank does not expect all of the work to be finished by July 1, 2027, but one of the sources said certain areas of the business will be using the new encryption by the deadline.</p>
+
+
+
+<p class="wp-block-paragraph">The work covers systems that protect online banking, messaging applications and software updates. Dimon said JPMorgan is working with its vendors so they can be ready, and one source said his comments have pushed others in the industry to aim for a similar deadline.</p>
+
+
+
+<p class="wp-block-paragraph">The push follows warnings this month from the NSA and a group of U.S. technology companies about the risks that quantum computing and artificial intelligence pose to current encryption. Bank of America Securities analysts wrote this week that the NSA warning accelerated the banking industry’s shift to post-quantum cryptography, with banks reassessing timelines that had stretched to 2030 and past it.</p>
+
+
+
+<p class="wp-block-paragraph">JPMorgan Chief Financial Officer Jeremy Barnum told Goldman Sachs’ Financial Services Conference last week that the bank was not compromising on cybersecurity readiness. He acknowledged that the transition would “consume some capacity that we otherwise would have spent on developing new products and services,” adding that the bank would “get this done in a reasonable period of time.”</p>
+
+
+
+<h2 class="wp-block-heading">Quantum fears weigh on the bitcoin price</h2>
+
+
+
+<p class="wp-block-paragraph">The bitcoin price&nbsp;<a href="https://bitcoinmagazine.com/markets/bitcoin-price-crashes-quantum-fears" rel="noopener" target="_blank">crashed 15% to below $51,000</a>&nbsp;on Dec. 3, a day after a&nbsp;<a href="https://bitcoinmagazine.com/news/white-house-nsa-ai-cryptography-not-threat" rel="noopener" target="_blank">joint statement</a>&nbsp;from the NSA, CISA and the White House cyber office said AI discoveries affect some cryptography in use but “do not present an immediate and widespread threat.”</p>
+
+
+
+<p class="wp-block-paragraph">The JPMorgan analysts said spot bitcoin ETFs recorded their largest monthly outflow in November, followed by one of their largest weekly outflows since launch in the first week of December.</p>
+
+
+
+<p class="wp-block-paragraph">Strategy CEO Phong Le rejected the fears in a Fox Business interview on Wednesday. “There is no proof that the cryptography that runs Bitcoin, runs banks, runs technology companies in defense has any threat to it mathematically or physically,” Le said.</p>
+
+
+
+<p class="wp-block-paragraph">The bitcoin price lost Thursday’s gains on Friday morning, falling from Thursday’s 7 p.m. ET close of $44,770.85 to a low of $43,773.67 at 8:36 a.m. ET.</p>
+
+
+
+<p class="wp-block-paragraph">For bitcoin, the next test the analysts named is the end of January, when developers plan to submit their draft proposals for quantum-resistant signatures.</p>
+
+
+
+<p class="wp-block-paragraph">At the time of writing, the bitcoin price is near $44,000.</p>
+<p>This post <a rel="nofollow" href="https://bitcoinmagazine.com/news/jpmorgan-says-bitcoin-positioning-bearish">JPMorgan Says Bitcoin Positioning Turns Bearish on Quantum Fears as Dimon Sets July Target</a> first appeared on <a rel="nofollow" href="https://bitcoinmagazine.com">Bitcoin Magazine</a> and is written by <a rel="nofollow" href="https://bitcoinmagazine.com/authors/micahzimmerman">Micah Zimmerman</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin</title>
+		<link>https://bitcoinmagazine.com/videos/daniel-holbrook-why-distressed-real-estate-capital-could-flow-into-bitcoin</link>
+		
+		<dc:creator><![CDATA[Patrick Green]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 22:27:14 +0000</pubDate>
+				<category><![CDATA[VIDEOS]]></category>
+		<guid isPermaLink="false">https://bitcoinmagazine.com/videos/daniel-holbrook-why-distressed-real-estate-capital-could-flow-into-bitcoin</guid>
+
+					<description><![CDATA[<div class="rss-video-container" style="margin-bottom: 20px;"><a href="https://www.youtube.com/watch?v=aeRmboXM7CU" target="_blank" rel="noopener noreferrer" style="display:block; position:relative; text-decoration:none;"><img src="https://img.youtube.com/vi/aeRmboXM7CU/hqdefault.jpg" alt="Watch video" style="display:block; width:100%; aspect-ratio:16/9; object-fit:cover; margin:0; border-radius:8px;" /><span style="position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); width:68px; height:48px; background:rgba(255,0,0,0.9); border-radius:12px; display:flex; align-items:center; justify-content:center; color:#fff; font-size:24px; line-height:1;">&#9654;</span></a></div><hr style="border: 0; border-top: 1px solid #eee; margin-bottom: 20px;" /><p><a rel="nofollow" href="https://bitcoinmagazine.com">Bitcoin Magazine</a><br />
+<img src="https://bitcoinmagazine.com/wp-content/uploads/2026/12/daniel-holbrook-why-distressed-real-estate-capital-could-flow-into-bitcoin-aeRmboXM7CU.jpg" style="display: block; margin: 1em auto"><br />
+<a rel="nofollow" href="https://bitcoinmagazine.com/videos/daniel-holbrook-why-distressed-real-estate-capital-could-flow-into-bitcoin">Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin</a></p>
+<p>BitHedge founder and managing partner Daniel Holbrook explains why stress in commercial real estate could push capital toward Bitcoin.</p>
+<p>This post <a rel="nofollow" href="https://bitcoinmagazine.com/videos/daniel-holbrook-why-distressed-real-estate-capital-could-flow-into-bitcoin">Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin</a> first appeared on <a rel="nofollow" href="https://bitcoinmagazine.com">Bitcoin Magazine</a> and is written by <a rel="nofollow" href="https://bitcoinmagazine.com/authors/patrickgreen">Patrick Green</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<div class="rss-video-container" style="margin-bottom: 20px;"><a href="https://www.youtube.com/watch?v=aeRmboXM7CU" target="_blank" rel="noopener noreferrer" style="display:block; position:relative; text-decoration:none;"><img src="https://img.youtube.com/vi/aeRmboXM7CU/hqdefault.jpg" alt="Watch video" style="display:block; width:100%; aspect-ratio:16/9; object-fit:cover; margin:0; border-radius:8px;" /><span style="position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); width:68px; height:48px; background:rgba(255,0,0,0.9); border-radius:12px; display:flex; align-items:center; justify-content:center; color:#fff; font-size:24px; line-height:1;">&#9654;</span></a></div><hr style="border: 0; border-top: 1px solid #eee; margin-bottom: 20px;" /><p><a rel="nofollow" href="https://bitcoinmagazine.com">Bitcoin Magazine</a><br />
+<img src="https://bitcoinmagazine.com/wp-content/uploads/2026/12/daniel-holbrook-why-distressed-real-estate-capital-could-flow-into-bitcoin-aeRmboXM7CU.jpg" style="display: block; margin: 1em auto"><br />
+<a rel="nofollow" href="https://bitcoinmagazine.com/videos/daniel-holbrook-why-distressed-real-estate-capital-could-flow-into-bitcoin">Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin</a></p>
+<div id="bsf_rt_marker"></div><p>BitHedge founder and managing partner Daniel Holbrook explains why stress in commercial real estate could push capital toward Bitcoin. He says the 40-year decline in interest rates has reversed, leaving owners with trapped equity, rising expenses and expanding cap rates. Holbrook points to the United Fidelity Bank failure as a sign of wider multifamily stress, and says it all ends in money printing. He believes even a small slice of real estate wealth moving into Bitcoin would significantly move its price.   </p>
+<p><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f7e9.png" alt="🟩" class="wp-smiley" style="height: 1em; max-height: 1em;" /> Cash App: For a limited time, new customers can get $21 added to their balance. Just use the code BMTV21 when you sign up, and send at least $5 to a friend in the first two weeks. Terms apply. Bitcoin services by Block, Inc. See the Bitcoin disclosures at cash.app/legal/podcast.</p>
+<p><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f9f3.png" alt="🧳" class="wp-smiley" style="height: 1em; max-height: 1em;" /> Partnership Enquiries: Let’s find your fit! BMTV offers customized sponsorships tailored to your brand’s goals and target audience.<br />
+ <img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png" alt="👉" class="wp-smiley" style="height: 1em; max-height: 1em;" /> Partner with us: <a href="https://bitcoinmagazine.com/bmtv">https://bitcoinmagazine.com/bmtv</a></p>
+<p>Chapters:<br />
+<a class="yt-rss-ts" href="https://www.youtube.com/watch?v=aeRmboXM7CU&amp;t=0s" data-yt-seek="0" rel="nofollow noopener noreferrer" target="_blank">0:00</a> Introduction: Daniel Holbrook and BitHedge&#8217;s First Fund<br />
+<a class="yt-rss-ts" href="https://www.youtube.com/watch?v=aeRmboXM7CU&amp;t=20s" data-yt-seek="20" rel="nofollow noopener noreferrer" target="_blank">0:20</a> Pairing Bitcoin With Commercial Real Estate<br />
+<a class="yt-rss-ts" href="https://www.youtube.com/watch?v=aeRmboXM7CU&amp;t=98s" data-yt-seek="98" rel="nofollow noopener noreferrer" target="_blank">1:38</a> How BitHedge Differs From Cardone Capital<br />
+<a class="yt-rss-ts" href="https://www.youtube.com/watch?v=aeRmboXM7CU&amp;t=180s" data-yt-seek="180" rel="nofollow noopener noreferrer" target="_blank">3:00</a> Rising Rates and Trapped Equity in Real Estate<br />
+<a class="yt-rss-ts" href="https://www.youtube.com/watch?v=aeRmboXM7CU&amp;t=284s" data-yt-seek="284" rel="nofollow noopener noreferrer" target="_blank">4:44</a> Bitcoin for Upside, Real Estate for Downside<br />
+<a class="yt-rss-ts" href="https://www.youtube.com/watch?v=aeRmboXM7CU&amp;t=393s" data-yt-seek="393" rel="nofollow noopener noreferrer" target="_blank">6:33</a> Fund Mechanics: Two-to-One Backing and Liens<br />
+<a class="yt-rss-ts" href="https://www.youtube.com/watch?v=aeRmboXM7CU&amp;t=597s" data-yt-seek="597" rel="nofollow noopener noreferrer" target="_blank">9:57</a> United Fidelity Bank Failure and Bank Stress<br />
+<a class="yt-rss-ts" href="https://www.youtube.com/watch?v=aeRmboXM7CU&amp;t=718s" data-yt-seek="718" rel="nofollow noopener noreferrer" target="_blank">11:58</a> Fed Pivot, Liquidity and Real Estate Wealth<br />
+<a class="yt-rss-ts" href="https://www.youtube.com/watch?v=aeRmboXM7CU&amp;t=836s" data-yt-seek="836" rel="nofollow noopener noreferrer" target="_blank">13:56</a> Quantum Fears and Structured Bitcoin Products<br />
+<a class="yt-rss-ts" href="https://www.youtube.com/watch?v=aeRmboXM7CU&amp;t=979s" data-yt-seek="979" rel="nofollow noopener noreferrer" target="_blank">16:19</a> Public Bitcoin-Real Estate Strategies and Cardone IPO<br />
+<a class="yt-rss-ts" href="https://www.youtube.com/watch?v=aeRmboXM7CU&amp;t=1103s" data-yt-seek="1103" rel="nofollow noopener noreferrer" target="_blank">18:23</a> Will Real Estate Wealth Rotate Into Bitcoin?</p>
+<p>DISCLAIMER: The views and opinions expressed in this show are those of the participants and do not necessarily reflect the official policy or position of BTC Inc., Bitcoin Magazine, or any affiliated entities. This content is provided for informational and educational purposes only and should not be construed as investment, legal, tax, or accounting advice. Nothing contained in this show constitutes a solicitation, recommendation, endorsement, or offer to buy or sell any securities or financial instruments. Viewers should consult their own advisors before making financial or business decisions.</p>
+<p>This post <a rel="nofollow" href="https://bitcoinmagazine.com/videos/daniel-holbrook-why-distressed-real-estate-capital-could-flow-into-bitcoin">Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin</a> first appeared on <a rel="nofollow" href="https://bitcoinmagazine.com">Bitcoin Magazine</a> and is written by <a rel="nofollow" href="https://bitcoinmagazine.com/authors/patrickgreen">Patrick Green</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Joe Consorti: Fed Risks Massive Policy Error &#8211; Bitcoin to be the “Fastest Horse” in 2027</title>
+		<link>https://bitcoinmagazine.com/videos/joe-consorti-fed-risks-massive-policy-error-bitcoin-to-be-the-fastest-horse-in-2027</link>
+		
+		<dc:creator><![CDATA[Patrick Green]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 20:35:38 +0000</pubDate>
+				<category><![CDATA[VIDEOS]]></category>
+		<guid isPermaLink="false">https://bitcoinmagazine.com/videos/joe-consorti-fed-risks-massive-policy-error-bitcoin-to-be-the-fastest-horse-in-2027</guid>
+
+					<description><![CDATA[<div class="rss-video-container" style="margin-bottom: 20px;"><a href="https://www.youtube.com/watch?v=sDZ0PExJwYQ" target="_blank" rel="noopener noreferrer" style="display:block; position:relative; text-decoration:none;"><img src="https://img.youtube.com/vi/sDZ0PExJwYQ/hqdefault.jpg" alt="Watch video" style="display:block; width:100%; aspect-ratio:16/9; object-fit:cover; margin:0; border-radius:8px;" /><span style="position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); width:68px; height:48px; background:rgba(255,0,0,0.9); border-radius:12px; display:flex; align-items:center; justify-content:center; color:#fff; font-size:24px; line-height:1;">&#9654;</span></a></div><hr style="border: 0; border-top: 1px solid #eee; margin-bottom: 20px;" /><p><a rel="nofollow" href="https://bitcoinmagazine.com">Bitcoin Magazine</a><br />
+<img src="https://bitcoinmagazine.com/wp-content/uploads/2026/12/joe-consorti-fed-risks-massive-policy-error-bitcoin-to-be-the-fastest-horse-in-2027-sDZ0PExJwYQ.jpg" style="display: block; margin: 1em auto"><br />
+<a rel="nofollow" href="https://bitcoinmagazine.com/videos/joe-consorti-fed-risks-massive-policy-error-bitcoin-to-be-the-fastest-horse-in-2027">Joe Consorti: Fed Risks Massive Policy Error &#8211; Bitcoin to be the “Fastest Horse” in 2027</a></p>
+<p>Theya head of growth Joe Consorti warns the Fed risks a massive policy error by hiking rates to fight oil-driven inflation.</p>
+<p>This post <a rel="nofollow" href="https://bitcoinmagazine.com/videos/joe-consorti-fed-risks-massive-policy-error-bitcoin-to-be-the-fastest-horse-in-2027">Joe Consorti: Fed Risks Massive Policy Error &#8211; Bitcoin to be the “Fastest Horse” in 2027</a> first appeared on <a rel="nofollow" href="https://bitcoinmagazine.com">Bitcoin Magazine</a> and is written by <a rel="nofollow" href="https://bitcoinmagazine.com/authors/patrickgreen">Patrick Green</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<div class="rss-video-container" style="margin-bottom: 20px;"><a href="https://www.youtube.com/watch?v=sDZ0PExJwYQ" target="_blank" rel="noopener noreferrer" style="display:block; position:relative; text-decoration:none;"><img src="https://img.youtube.com/vi/sDZ0PExJwYQ/hqdefault.jpg" alt="Watch video" style="display:block; width:100%; aspect-ratio:16/9; object-fit:cover; margin:0; border-radius:8px;" /><span style="position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); width:68px; height:48px; background:rgba(255,0,0,0.9); border-radius:12px; display:flex; align-items:center; justify-content:center; color:#fff; font-size:24px; line-height:1;">&#9654;</span></a></div><hr style="border: 0; border-top: 1px solid #eee; margin-bottom: 20px;" /><p><a rel="nofollow" href="https://bitcoinmagazine.com">Bitcoin Magazine</a><br />
+<img src="https://bitcoinmagazine.com/wp-content/uploads/2026/12/joe-consorti-fed-risks-massive-policy-error-bitcoin-to-be-the-fastest-horse-in-2027-sDZ0PExJwYQ.jpg" style="display: block; margin: 1em auto"><br />
+<a rel="nofollow" href="https://bitcoinmagazine.com/videos/joe-consorti-fed-risks-massive-policy-error-bitcoin-to-be-the-fastest-horse-in-2027">Joe Consorti: Fed Risks Massive Policy Error &#8211; Bitcoin to be the “Fastest Horse” in 2027</a></p>
+<div id="bsf_rt_marker"></div><p>Theya head of growth Joe Consorti warns the Fed risks a massive policy error by hiking rates to fight oil-driven inflation. He argues higher rates won&#8217;t lower oil prices and will only strangle consumers already squeezed by a strong dollar. Consorti says Bitcoin has historically been the fastest horse after Fed policy errors, rebounding from about $3,000 in 2020 to over $60,000 a year later. He sees Bitcoin finding its base and moving higher into 2027 once the Fed stops hiking.   </p>
+<p><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f532.png" alt="🔲" class="wp-smiley" style="height: 1em; max-height: 1em;" /> Square: Get up to $200 off Square hardware when you sign up at <a href="http://square.com/go/bmtv" rel="nofollow noopener noreferrer" target="_blank">http://square.com/go/bmtv</a>!  Offer expires December 31, 2026 at 11:59 pm PST.</p>
+<p>Offer for $40 off the cost of one Square Stand, $75 off the cost of one Square Terminal, $100 off the cost of one Square Handheld, or $200 off the cost of one Square Register, excluding applicable taxes. Limited to one discount per product type per seller account. Each code is limited to one redemption per account holder. Valid for new Square customers located in the US only. Offer not valid with guest checkout. Square reserves the right to modify, revoke or cancel the offer at any time. Offer cannot be combined with any other coupon. Void where prohibited, not redeemable for cash, and non-transferable.   </p>
+<p><img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f9f3.png" alt="🧳" class="wp-smiley" style="height: 1em; max-height: 1em;" /> Partnership Enquiries: Let’s find your fit! BMTV offers customized sponsorships tailored to your brand’s goals and target audience.<br />
+ <img src="https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png" alt="👉" class="wp-smiley" style="height: 1em; max-height: 1em;" /> Partner with us: <a href="https://bitcoinmagazine.com/bmtv">https://bitcoinmagazine.com/bmtv</a></p>
+<p>Chapters:<br />
+<a class="yt-rss-ts" href="https://www.youtube.com/watch?v=sDZ0PExJwYQ&amp;t=0s" data-yt-seek="0" rel="nofollow noopener noreferrer" target="_blank">0:00</a> The 10-Year Yield Near 5%<br />
+<a class="yt-rss-ts" href="https://www.youtube.com/watch?v=sDZ0PExJwYQ&amp;t=41s" data-yt-seek="41" rel="nofollow noopener noreferrer" target="_blank">0:41</a> The Dollar Wrecking Ball and Bitcoin&#8217;s Bear Market<br />
+<a class="yt-rss-ts" href="https://www.youtube.com/watch?v=sDZ0PExJwYQ&amp;t=123s" data-yt-seek="123" rel="nofollow noopener noreferrer" target="_blank">2:03</a> A Hawkish Fed, Waller and the Treasury Curve<br />
+<a class="yt-rss-ts" href="https://www.youtube.com/watch?v=sDZ0PExJwYQ&amp;t=238s" data-yt-seek="238" rel="nofollow noopener noreferrer" target="_blank">3:58</a> Reserve Management Purchases: New Liquidity?<br />
+<a class="yt-rss-ts" href="https://www.youtube.com/watch?v=sDZ0PExJwYQ&amp;t=444s" data-yt-seek="444" rel="nofollow noopener noreferrer" target="_blank">7:24</a> Oil, Hormuz and the Fed&#8217;s Inflation Risk<br />
+<a class="yt-rss-ts" href="https://www.youtube.com/watch?v=sDZ0PExJwYQ&amp;t=650s" data-yt-seek="650" rel="nofollow noopener noreferrer" target="_blank">10:50</a> Does a Fed Pivot Matter for Bitcoin?<br />
+<a class="yt-rss-ts" href="https://www.youtube.com/watch?v=sDZ0PExJwYQ&amp;t=714s" data-yt-seek="714" rel="nofollow noopener noreferrer" target="_blank">11:54</a> Rate Path, Policy Error and Bitcoin&#8217;s Fastest Horse<br />
+<a class="yt-rss-ts" href="https://www.youtube.com/watch?v=sDZ0PExJwYQ&amp;t=954s" data-yt-seek="954" rel="nofollow noopener noreferrer" target="_blank">15:54</a> AI, Quantum Fears and Bitcoin&#8217;s Security Narrative<br />
+<a class="yt-rss-ts" href="https://www.youtube.com/watch?v=sDZ0PExJwYQ&amp;t=1230s" data-yt-seek="1230" rel="nofollow noopener noreferrer" target="_blank">20:30</a> Wrap-Up</p>
+<p>DISCLAIMER: The views and opinions expressed in this show are those of the participants and do not necessarily reflect the official policy or position of BTC Inc., Bitcoin Magazine, or any affiliated entities. This content is provided for informational and educational purposes only and should not be construed as investment, legal, tax, or accounting advice. Nothing contained in this show constitutes a solicitation, recommendation, endorsement, or offer to buy or sell any securities or financial instruments. Viewers should consult their own advisors before making financial or business decisions.</p>
+<p>This post <a rel="nofollow" href="https://bitcoinmagazine.com/videos/joe-consorti-fed-risks-massive-policy-error-bitcoin-to-be-the-fastest-horse-in-2027">Joe Consorti: Fed Risks Massive Policy Error &#8211; Bitcoin to be the “Fastest Horse” in 2027</a> first appeared on <a rel="nofollow" href="https://bitcoinmagazine.com">Bitcoin Magazine</a> and is written by <a rel="nofollow" href="https://bitcoinmagazine.com/authors/patrickgreen">Patrick Green</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+	</channel>
+</rss>

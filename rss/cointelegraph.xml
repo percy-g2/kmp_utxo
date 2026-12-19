@@ -1,0 +1,476 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:wfw="http://wellformedweb.org/CommentAPI/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:sy="http://purl.org/rss/1.0/modules/syndication/" xmlns:slash="http://purl.org/rss/1.0/modules/slash/">
+  <channel>
+    <title>Cointelegraph.com News</title>
+    <link>https://cointelegraph.com</link>
+    <atom:link href="https://cointelegraph.com/rss" rel="self" type="application/rss+xml"/>
+    <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
+    <generator>cointelegraph.com</generator>
+    <lastBuildDate>Sat, 19 Dec 2026 12:32:08 +0000</lastBuildDate>
+    <language>en</language>
+    <sy:updatePeriod>hourly</sy:updatePeriod>
+    <sy:updateFrequency>1</sy:updateFrequency>
+    <image>
+      <title>Cointelegraph.com News</title>
+      <link>https://cointelegraph.com</link>
+      <url>https://s3.cointelegraph.com/storage/uploads/view/b9ea15d46738b4df64e6e100ab59b373.png</url>
+      <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
+    </image>
+    <item>
+      <title>Binance restricts KuCoin transactions following EU sanctions</title>
+      <pubDate>Fri, 18 Dec 2026 22:05:48 +0000</pubDate>
+      <atom:updated>Fri, 18 Dec 2026 22:14:51 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions</guid>
+      <link><![CDATA[https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA57STP125225TBXJXC4REPA/hi-kucoin-ban-austria.png" alt="Binance restricts KuCoin transactions following EU sanctions" class="type:primaryImage"></p><p>The crypto exchange warned that attempted transactions involving sanctioned entities could trigger compliance reviews and wallet restrictions.</p>]]></description>
+      <dc:creator>Cointelegraph by Nate Kostar</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA57STP125225TBXJXC4REPA/hi-kucoin-ban-austria.png" fileSize="1382608" type="image/png" medium="image" height="832" width="1264">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA57STP125225TBXJXC4REPA/hi-kucoin-ban-austria.png" length="1382608" type="image/png"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Here’s what happened in crypto today</title>
+      <pubDate>Fri, 18 Dec 2026 21:58:56 +0000</pubDate>
+      <atom:updated>Fri, 18 Dec 2026 22:08:02 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/what-happened-in-crypto-today</guid>
+      <link><![CDATA[https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" alt="Here’s what happened in crypto today" class="type:primaryImage"></p><p>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</p>]]></description>
+      <dc:creator>Cointelegraph by Ana Paula Pereira</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" fileSize="848525" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg" length="848525" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’</title>
+      <pubDate>Fri, 18 Dec 2026 21:31:21 +0000</pubDate>
+      <atom:updated>Fri, 18 Dec 2026 21:42:31 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch</guid>
+      <link><![CDATA[https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA5DQSMEFAS76705S58ABTR5/hi-what-are-quantum-resistant-tokens-and-why-do-they-matter-for-crypto-1.png" alt="Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’" class="type:primaryImage"></p><p>The decentralized AI network says it has secured its core infrastructure against quantum threats without requiring TAO holders to migrate their wallets.</p>]]></description>
+      <dc:creator>Cointelegraph by Nate Kostar</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA5DQSMEFAS76705S58ABTR5/hi-what-are-quantum-resistant-tokens-and-why-do-they-matter-for-crypto-1.png" fileSize="1858738" type="image/png" medium="image" height="848" width="1264">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA5DQSMEFAS76705S58ABTR5/hi-what-are-quantum-resistant-tokens-and-why-do-they-matter-for-crypto-1.png" length="1858738" type="image/png"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Texas adopts new power grid fees for Bitcoin miners, AI data centers</title>
+      <pubDate>Fri, 18 Dec 2026 21:09:22 +0000</pubDate>
+      <atom:updated>Fri, 18 Dec 2026 21:27:39 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers</guid>
+      <link><![CDATA[https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7JEWHRV64CGR31PRV4XXWS7/hi-the-power-in-energy-and-how-new-technologies-can-shift-bitcoin-ai.jpg" alt="Texas adopts new power grid fees for Bitcoin miners, AI data centers" class="type:primaryImage"></p><p>The rules could drive up electricity costs for large power users, despite opposition from the Trump family-backed mining company American Bitcoin.</p>]]></description>
+      <dc:creator>Cointelegraph by Jona Jaupi</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7JEWHRV64CGR31PRV4XXWS7/hi-the-power-in-energy-and-how-new-technologies-can-shift-bitcoin-ai.jpg" fileSize="318057" type="image/jpeg" medium="image" height="966" width="1450">
+        <caption>mining and AI data centers</caption>
+        <credit>Cointelegraph</credit>
+        <media:description type="plain">mining and AI data centers</media:description>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7JEWHRV64CGR31PRV4XXWS7/hi-the-power-in-energy-and-how-new-technologies-can-shift-bitcoin-ai.jpg" length="318057" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>French Parliament passes 2027 budget without stablecoin swap tax</title>
+      <pubDate>Fri, 18 Dec 2026 20:49:01 +0000</pubDate>
+      <atom:updated>Fri, 18 Dec 2026 21:14:13 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations</guid>
+      <link><![CDATA[https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4FT35RCS7WXQT4HAHHT14GK/regulations-france-crypto.jpg" alt="French Parliament passes 2027 budget without stablecoin swap tax" class="type:primaryImage"></p><p>A separate bill would tax gains on swaps into certain stablecoins and require wallet reporting if self-custodied holdings exceed 50,000 euros.</p>]]></description>
+      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4FT35RCS7WXQT4HAHHT14GK/regulations-france-crypto.jpg" fileSize="377012" type="image/jpeg" medium="image" height="1080" width="1620">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4FT35RCS7WXQT4HAHHT14GK/regulations-france-crypto.jpg" length="377012" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>SEC staff grants relief for Bullish, Equiniti stock tokenization</title>
+      <pubDate>Fri, 18 Dec 2026 20:42:03 +0000</pubDate>
+      <atom:updated>Fri, 18 Dec 2026 20:55:01 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization</guid>
+      <link><![CDATA[https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA5CFC48GJZJS625EFR583Z1/hi-10k-report-sec.png" alt="SEC staff grants relief for Bullish, Equiniti stock tokenization" class="type:primaryImage"></p><p>The decision marks the second instance of regulatory relief involving tokenized securities this week, following a similar move involving asset manager WisdomTree.</p>]]></description>
+      <dc:creator>Cointelegraph by Nate Kostar</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA5CFC48GJZJS625EFR583Z1/hi-10k-report-sec.png" fileSize="1468212" type="image/png" medium="image" height="848" width="1264">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA5CFC48GJZJS625EFR583Z1/hi-10k-report-sec.png" length="1468212" type="image/png"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Bitcoin reclaims $45K as Japan raises interest rates to 31-year high</title>
+      <pubDate>Fri, 18 Dec 2026 17:40:44 +0000</pubDate>
+      <atom:updated>Fri, 18 Dec 2026 18:41:16 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high</guid>
+      <link><![CDATA[https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA502FRBQ7RZ74756ZM4KGB5/people-street-bitcoin.jpg" alt="Bitcoin reclaims $45K as Japan raises interest rates to 31-year high" class="type:primaryImage"></p><p>Bitcoin recovered above $45,000 as Japan raised interest rates to their highest level since 1995.</p>]]></description>
+      <dc:creator>Cointelegraph by Jona Jaupi</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA502FRBQ7RZ74756ZM4KGB5/people-street-bitcoin.jpg" fileSize="343481" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA502FRBQ7RZ74756ZM4KGB5/people-street-bitcoin.jpg" length="343481" type="image/jpeg"/>
+      <category>Markets</category>
+    </item>
+    <item>
+      <title>Bitget secures Dubai license for spot and margin crypto trading</title>
+      <pubDate>Fri, 18 Dec 2026 14:35:31 +0000</pubDate>
+      <atom:updated>Fri, 18 Dec 2026 16:02:04 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara</guid>
+      <link><![CDATA[https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA4PBPWY38NRNSY4VR13P0KA/hi-follow-up-license-blockchain-bitget-1.jpg" alt="Bitget secures Dubai license for spot and margin crypto trading" class="type:primaryImage"></p><p>Bitget plans to offer eligible UAE residents margin trading with up to 5x leverage once it receives the necessary operational approval.</p>]]></description>
+      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA4PBPWY38NRNSY4VR13P0KA/hi-follow-up-license-blockchain-bitget-1.jpg" fileSize="224589" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA4PBPWY38NRNSY4VR13P0KA/hi-follow-up-license-blockchain-bitget-1.jpg" length="224589" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs</title>
+      <pubDate>Fri, 18 Dec 2026 13:51:47 +0000</pubDate>
+      <atom:updated>Fri, 18 Dec 2026 16:00:42 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/world-liberty-pay-365k-justin-sun-legal-fees</guid>
+      <link><![CDATA[https://cointelegraph.com/news/world-liberty-pay-365k-justin-sun-legal-fees?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA4GT3NHMK2P5RPDHR6ERBSG/justin-sun-wlfi.jpg" alt="World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs" class="type:primaryImage"></p><p>The Tron founder sought nearly $264,000 in sanctions after World Liberty Financial failed to disclose its ownership ties to the UAE.</p>]]></description>
+      <dc:creator>Cointelegraph by Helen Partz</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA4GT3NHMK2P5RPDHR6ERBSG/justin-sun-wlfi.jpg" fileSize="441740" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA4GT3NHMK2P5RPDHR6ERBSG/justin-sun-wlfi.jpg" length="441740" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum</title>
+      <pubDate>Fri, 18 Dec 2026 12:00:07 +0000</pubDate>
+      <atom:updated>Fri, 18 Dec 2026 16:01:43 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt</guid>
+      <link><![CDATA[https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XKB1FTQA2Y3RP924NCJ48P/round-table-negotiation-regulation-aave.jpg" alt="Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum" class="type:primaryImage"></p><p>Liquidation revenue from December’s sell-off helped Aave close the funding gap on Ethereum, but a $40 million shortfall remains on Arbitrum.</p>]]></description>
+      <dc:creator>Cointelegraph by Yohan Yun</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XKB1FTQA2Y3RP924NCJ48P/round-table-negotiation-regulation-aave.jpg" fileSize="406819" type="image/jpeg" medium="image" height="967" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XKB1FTQA2Y3RP924NCJ48P/round-table-negotiation-regulation-aave.jpg" length="406819" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>OKX credits regulated derivatives for its European volume surge</title>
+      <pubDate>Fri, 18 Dec 2026 11:03:17 +0000</pubDate>
+      <atom:updated>Fri, 18 Dec 2026 16:07:33 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026</guid>
+      <link><![CDATA[https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA44VTJNK152NDP15Y7MQENN/cross-border-transaction-crypto-eu.jpg" alt="OKX credits regulated derivatives for its European volume surge" class="type:primaryImage"></p><p>Coinbase and Kraken have also expanded regulated crypto derivatives offerings in Europe as exchanges compete for traders in the region.</p>]]></description>
+      <dc:creator>Cointelegraph by Helen Partz</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA44VTJNK152NDP15Y7MQENN/cross-border-transaction-crypto-eu.jpg" fileSize="468073" type="image/jpeg" medium="image" height="967" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA44VTJNK152NDP15Y7MQENN/cross-border-transaction-crypto-eu.jpg" length="468073" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft</title>
+      <pubDate>Fri, 18 Dec 2026 09:54:19 +0000</pubDate>
+      <atom:updated>Fri, 18 Dec 2026 15:59:40 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone</guid>
+      <link><![CDATA[https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA45KR86PNQAVG2ZKHRH5RBC/who-is-satoshi-again-quantum-computer.jpg" alt="Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft" class="type:primaryImage"></p><p>The revised proposal would give Bitcoin users more control over how they protect their funds against future quantum computing attacks.</p>]]></description>
+      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA45KR86PNQAVG2ZKHRH5RBC/who-is-satoshi-again-quantum-computer.jpg" fileSize="667043" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA45KR86PNQAVG2ZKHRH5RBC/who-is-satoshi-again-quantum-computer.jpg" length="667043" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K</title>
+      <pubDate>Fri, 18 Dec 2026 07:24:15 +0000</pubDate>
+      <atom:updated>Fri, 18 Dec 2026 15:57:18 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below</guid>
+      <link><![CDATA[https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA3X4WBRWQRN3CP6RYNVS6XJ/hi-ethereum-eth-vs-tether.jpg" alt="Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K" class="type:primaryImage"></p><p>Ether regained its position as the second-largest cryptocurrency as social media optimism reached a five-month high and ETH ETF inflows rebounded.</p>]]></description>
+      <dc:creator>Cointelegraph by Helen Partz</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA3X4WBRWQRN3CP6RYNVS6XJ/hi-ethereum-eth-vs-tether.jpg" fileSize="260044" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA3X4WBRWQRN3CP6RYNVS6XJ/hi-ethereum-eth-vs-tether.jpg" length="260044" type="image/jpeg"/>
+      <category>Markets</category>
+    </item>
+    <item>
+      <title>Crypto firms make case for flexibility in Ethereum’s quantum upgrade</title>
+      <pubDate>Fri, 18 Dec 2026 04:43:46 +0000</pubDate>
+      <atom:updated>Fri, 18 Dec 2026 16:05:33 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade</guid>
+      <link><![CDATA[https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA3PPZJCCNCNM7TMAQZM5GR8/hi-coinbase-wallet-users-can-back-keys-on-google-drive.jpg" alt="Crypto firms make case for flexibility in Ethereum’s quantum upgrade" class="type:primaryImage"></p><p>Crypto firms have warned that Ethereum developers’ choices for supported quantum-resistant signature schemes could have regulatory compliance and cost implications.</p>]]></description>
+      <dc:creator>Cointelegraph by Felix Ng</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA3PPZJCCNCNM7TMAQZM5GR8/hi-coinbase-wallet-users-can-back-keys-on-google-drive.jpg" fileSize="291000" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA3PPZJCCNCNM7TMAQZM5GR8/hi-coinbase-wallet-users-can-back-keys-on-google-drive.jpg" length="291000" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Coinbase joins OKX in offering retail perpetual futures in Australia</title>
+      <pubDate>Fri, 18 Dec 2026 01:45:14 +0000</pubDate>
+      <atom:updated>Fri, 18 Dec 2026 16:07:48 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia</guid>
+      <link><![CDATA[https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA3BQY9GN0C6GSX7YM3BVFM9/hi-an-overview-of-the-cryptocurrency-regulations-in-australia.jpg" alt="Coinbase joins OKX in offering retail perpetual futures in Australia" class="type:primaryImage"></p><p>The launch adds to competition among crypto exchanges racing to become “everything exchanges” in Australia and globally. </p>]]></description>
+      <dc:creator>Cointelegraph by Felix Ng</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA3BQY9GN0C6GSX7YM3BVFM9/hi-an-overview-of-the-cryptocurrency-regulations-in-australia.jpg" fileSize="287166" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA3BQY9GN0C6GSX7YM3BVFM9/hi-an-overview-of-the-cryptocurrency-regulations-in-australia.jpg" length="287166" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Block agrees to $964M penalty over Cash App anti-money laundering failures</title>
+      <pubDate>Fri, 18 Dec 2026 00:18:02 +0000</pubDate>
+      <atom:updated>Fri, 18 Dec 2026 02:52:06 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures</guid>
+      <link><![CDATA[https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M22T4WSTAGZ7E6YW1EWZGJDW/dollar-fiat-money-bitcoin-1.jpg" alt="Block agrees to $964M penalty over Cash App anti-money laundering failures" class="type:primaryImage"></p><p>Prosecutors said Block failed to adequately address the money laundering risks associated with Bitcoin transactions despite knowing criminals were exploiting the platform. </p>]]></description>
+      <dc:creator>Cointelegraph by Felix Ng</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M22T4WSTAGZ7E6YW1EWZGJDW/dollar-fiat-money-bitcoin-1.jpg" fileSize="805167" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M22T4WSTAGZ7E6YW1EWZGJDW/dollar-fiat-money-bitcoin-1.jpg" length="805167" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express</title>
+      <pubDate>Thu, 17 Dec 2026 22:02:28 +0000</pubDate>
+      <atom:updated>Fri, 18 Dec 2026 01:24:35 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest</guid>
+      <link><![CDATA[https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2ZKRN45ZAMAX08TVXXF7VC/seoul-neon-alley-asia.png" alt="North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express" class="type:primaryImage"></p><p>North Korean hackers have stolen almost $8 billion in crypto this year. Bybit CEO says DeepSeek and Open AI’s IPOs could suck investment from crypto over the next six months.</p>]]></description>
+      <dc:creator>Cointelegraph by Andrew Fenton</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2ZKRN45ZAMAX08TVXXF7VC/seoul-neon-alley-asia.png" fileSize="7502547" type="image/png" medium="image" height="1530" width="2720">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2ZKRN45ZAMAX08TVXXF7VC/seoul-neon-alley-asia.png" length="7502547" type="image/png"/>
+      <category>Magazine</category>
+    </item>
+    <item>
+      <title>Base forms quantum security group with Coinbase, Ledger and Uniswap</title>
+      <pubDate>Thu, 17 Dec 2026 21:44:08 +0000</pubDate>
+      <atom:updated>Fri, 18 Dec 2026 01:20:37 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap</guid>
+      <link><![CDATA[https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2WXMWKQ8JSDD9BZ4HZP3YB/hi-a-simple-breakdown-bitcoins-post-quantum-migration.png" alt="Base forms quantum security group with Coinbase, Ledger and Uniswap" class="type:primaryImage"></p><p>The Ethereum layer-2 network is targeting a first-quarter 2027 rollout of quantum-resistant accounts, with 33 founding members coordinating technical upgrades.</p>]]></description>
+      <dc:creator>Cointelegraph by Nate Kostar</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2WXMWKQ8JSDD9BZ4HZP3YB/hi-a-simple-breakdown-bitcoins-post-quantum-migration.png" fileSize="1594635" type="image/png" medium="image" height="848" width="1264">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2WXMWKQ8JSDD9BZ4HZP3YB/hi-a-simple-breakdown-bitcoins-post-quantum-migration.png" length="1594635" type="image/png"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Japan’s megabanks near stablecoin trading approval: Report</title>
+      <pubDate>Thu, 17 Dec 2026 20:55:43 +0000</pubDate>
+      <atom:updated>Fri, 18 Dec 2026 09:35:51 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report</guid>
+      <link><![CDATA[https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2QN2A35212W0B0EV78Y6DC/skjapan.png" alt="Japan’s megabanks near stablecoin trading approval: Report" class="type:primaryImage"></p><p>The registrations would be a first for Japanese banks as the three lenders aim to begin commercial transactions with their joint stablecoin by March 2027.</p>]]></description>
+      <dc:creator>Cointelegraph by Nate Kostar</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2QN2A35212W0B0EV78Y6DC/skjapan.png" fileSize="1590928" type="image/png" medium="image" height="848" width="1264">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2QN2A35212W0B0EV78Y6DC/skjapan.png" length="1590928" type="image/png"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title><![CDATA[S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base]]></title>
+      <pubDate>Thu, 17 Dec 2026 20:05:06 +0000</pubDate>
+      <atom:updated>Fri, 18 Dec 2026 06:26:51 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base</guid>
+      <link><![CDATA[https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2NP3V7QEBPMSYNS0591QJF/super-ethereum-1.jpg" alt="S&amp;P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base" class="type:primaryImage"></p><p>S&P Global Ratings assessed four major blockchains, highlighting concerns over network security, reliability and centralization as DeFi faces market pressure.</p>]]></description>
+      <dc:creator>Cointelegraph by Jona Jaupi</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2NP3V7QEBPMSYNS0591QJF/super-ethereum-1.jpg" fileSize="336159" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2NP3V7QEBPMSYNS0591QJF/super-ethereum-1.jpg" length="336159" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Russia, Brazil move to close gaps in crypto regulation</title>
+      <pubDate>Thu, 17 Dec 2026 18:45:33 +0000</pubDate>
+      <atom:updated>Fri, 18 Dec 2026 02:53:50 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation</guid>
+      <link><![CDATA[https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2JAEH0MGD2NR7DBDD5YWXC/book-regulation-lawnew.png" alt="Russia, Brazil move to close gaps in crypto regulation" class="type:primaryImage"></p><p>Russian lawmakers approved a stablecoin tax exemption, while Brazil’s Senate passed a bill to shield customers’ crypto assets from corporate creditors.</p>]]></description>
+      <dc:creator>Cointelegraph by Nate Kostar</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2JAEH0MGD2NR7DBDD5YWXC/book-regulation-lawnew.png" fileSize="1726713" type="image/png" medium="image" height="848" width="1264">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2JAEH0MGD2NR7DBDD5YWXC/book-regulation-lawnew.png" length="1726713" type="image/png"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Bitcoin holds above $45K as tech stocks rally, ECB raises rates</title>
+      <pubDate>Thu, 17 Dec 2026 17:35:38 +0000</pubDate>
+      <atom:updated>Fri, 18 Dec 2026 01:11:20 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates</guid>
+      <link><![CDATA[https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3KCZXGV1C50ET53JWS4RJ0V/hi-can-bitcoins-hard-cap-be-changed-3.jpg" alt="Bitcoin holds above $45K as tech stocks rally, ECB raises rates" class="type:primaryImage"></p><p>Bitcoin jumped nearly 5% on Thursday despite tighter monetary policy in Europe and over $1 billion in ETF outflows across five trading sessions.</p>]]></description>
+      <dc:creator>Cointelegraph by Jona Jaupi</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3KCZXGV1C50ET53JWS4RJ0V/hi-can-bitcoins-hard-cap-be-changed-3.jpg" fileSize="698273" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3KCZXGV1C50ET53JWS4RJ0V/hi-can-bitcoins-hard-cap-be-changed-3.jpg" length="698273" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Crypto lobby resets Washington strategy as Democrats take Congress</title>
+      <pubDate>Thu, 17 Dec 2026 17:12:06 +0000</pubDate>
+      <atom:updated>Fri, 18 Dec 2026 01:22:05 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms</guid>
+      <link><![CDATA[https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0DK1MEVPJT6H4HB4B2BWJZ/congress-green-glow" alt="Crypto lobby resets Washington strategy as Democrats take Congress" class="type:primaryImage"></p><p>With sweeping crypto legislation unlikely to advance, advocacy groups are prioritizing lawmaker education, bipartisan engagement and federal rulemaking.</p>]]></description>
+      <dc:creator>Cointelegraph by Isabelle Castro</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0DK1MEVPJT6H4HB4B2BWJZ/congress-green-glow" fileSize="2798563" type="image/png" medium="image" height="966" width="1450">
+        <caption>bitcoin and a token looking through curtains to a green glow from congress</caption>
+        <credit>Cointelegraph</credit>
+        <media:description type="plain">bitcoin and a token looking through curtains to a green glow from congress</media:description>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0DK1MEVPJT6H4HB4B2BWJZ/congress-green-glow" length="2798563" type="image/png"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis</title>
+      <pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
+      <atom:updated>Thu, 17 Dec 2026 15:11:15 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis</guid>
+      <link><![CDATA[https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA080GQPFBA2ZHBX2AD5TW57/hi-north-korea-hack-ai.png" alt="Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis" class="type:primaryImage"></p><p>Suspected North Korean hackers stole nearly $8 billion in 2026, as the release of new AI models coincided with a rise in code-related crypto exploits.</p>]]></description>
+      <dc:creator>Cointelegraph by Nate Kostar</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA080GQPFBA2ZHBX2AD5TW57/hi-north-korea-hack-ai.png" fileSize="1778058" type="image/png" medium="image" height="848" width="1264">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA080GQPFBA2ZHBX2AD5TW57/hi-north-korea-hack-ai.png" length="1778058" type="image/png"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Crypto ETFs face uncertain 2027 recovery after billions in US outflows</title>
+      <pubDate>Thu, 17 Dec 2026 13:13:17 +0000</pubDate>
+      <atom:updated>Thu, 17 Dec 2026 20:57:08 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027</guid>
+      <link><![CDATA[https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9TB9GHZX23SVF3P7YQYGY1N/11111.jpeg" alt="Crypto ETFs face uncertain 2027 recovery after billions in US outflows" class="type:primaryImage"></p><p>Bitcoin and Ether ETFs suffered heavy withdrawals in 2026 as demand for newer crypto funds persisted, though further product closures are expected in 2027.</p>]]></description>
+      <dc:creator>Cointelegraph by Helen Partz</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9TB9GHZX23SVF3P7YQYGY1N/11111.jpeg" fileSize="388528" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9TB9GHZX23SVF3P7YQYGY1N/11111.jpeg" length="388528" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Tokenized stocks find an unlikely growth engine in memecoins</title>
+      <pubDate>Thu, 17 Dec 2026 13:00:00 +0000</pubDate>
+      <atom:updated>Thu, 17 Dec 2026 15:18:26 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins</guid>
+      <link><![CDATA[https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XTT45HF7DNVDFWQYX09A81/memecoin-rain.png" alt="Tokenized stocks find an unlikely growth engine in memecoins" class="type:primaryImage"></p><p>A Birdeye report found that tokenized stocks were the fastest-growing real-world asset class in 2026, with memecoin pairings helping fuel trading volumes.</p>]]></description>
+      <dc:creator>Cointelegraph by Isabelle Castro</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XTT45HF7DNVDFWQYX09A81/memecoin-rain.png" fileSize="3898438" type="image/png" medium="image" height="966" width="1450">
+        <caption>bank with memecoins falling from the sky </caption>
+        <credit>Cointelegraph</credit>
+        <media:description type="plain">bank with memecoins falling from the sky </media:description>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XTT45HF7DNVDFWQYX09A81/memecoin-rain.png" length="3898438" type="image/png"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Fireblocks claims its security tool prevented $500M in potential crypto theft</title>
+      <pubDate>Thu, 17 Dec 2026 12:30:46 +0000</pubDate>
+      <atom:updated>Fri, 18 Dec 2026 10:03:54 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft</guid>
+      <link><![CDATA[https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA1XX3XTX54JWVMQ8H83YQVF/hi-dollar-pegged-stablecoin-the-ultimate-growth-driver-for-crypto-lending-fireblocks.jpg" alt="Fireblocks claims its security tool prevented $500M in potential crypto theft" class="type:primaryImage"></p><p>Fireblocks detected AI-powered attack tools in more than half of the API key compromise incidents it investigated since September.</p>]]></description>
+      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA1XX3XTX54JWVMQ8H83YQVF/hi-dollar-pegged-stablecoin-the-ultimate-growth-driver-for-crypto-lending-fireblocks.jpg" fileSize="353325" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA1XX3XTX54JWVMQ8H83YQVF/hi-dollar-pegged-stablecoin-the-ultimate-growth-driver-for-crypto-lending-fireblocks.jpg" length="353325" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Solana co-founder eyes quantum-resistant block finality in Q1 2027</title>
+      <pubDate>Thu, 17 Dec 2026 11:39:11 +0000</pubDate>
+      <atom:updated>Fri, 18 Dec 2026 06:14:28 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality</guid>
+      <link><![CDATA[https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2J0C2PCAGZC7WZDC6R7BJFX/hi-solana-ecosystem-expands-institutional-push-with-europe-focused-research-arm-1.jpg" alt="Solana co-founder eyes quantum-resistant block finality in Q1 2027" class="type:primaryImage"></p><p>The proposal would let validators use quantum-resistant signatures to prove block finality without changing how users sign transactions.</p>]]></description>
+      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2J0C2PCAGZC7WZDC6R7BJFX/hi-solana-ecosystem-expands-institutional-push-with-europe-focused-research-arm-1.jpg" fileSize="484476" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2J0C2PCAGZC7WZDC6R7BJFX/hi-solana-ecosystem-expands-institutional-push-with-europe-focused-research-arm-1.jpg" length="484476" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>EU adopts 22nd Russia sanctions package targeting crypto firms</title>
+      <pubDate>Thu, 17 Dec 2026 10:51:54 +0000</pubDate>
+      <atom:updated>Thu, 17 Dec 2026 15:46:15 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms</guid>
+      <link><![CDATA[https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA1S61STASSJKJJNBSYS4A9P/hi-crypto-offers-russia-no-way-out-from-western-sanctions.jpg" alt="EU adopts 22nd Russia sanctions package targeting crypto firms" class="type:primaryImage"></p><p>The European Union has expanded its Russia sanctions to target crypto payment networks linked to A7 and ban transactions with platforms in Kyrgyzstan.</p>]]></description>
+      <dc:creator>Cointelegraph by Helen Partz</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA1S61STASSJKJJNBSYS4A9P/hi-crypto-offers-russia-no-way-out-from-western-sanctions.jpg" fileSize="665463" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA1S61STASSJKJJNBSYS4A9P/hi-crypto-offers-russia-no-way-out-from-western-sanctions.jpg" length="665463" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Zcash activates quantum-resistant payments in latest network upgrade</title>
+      <pubDate>Thu, 17 Dec 2026 09:26:02 +0000</pubDate>
+      <atom:updated>Thu, 17 Dec 2026 15:12:32 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade</guid>
+      <link><![CDATA[https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2QD479E84FW5KWH0FVCRS42/hi-how-zcash-went-from-low-profile-token-to-the-most-searched-asset-in-november-2.jpg" alt="Zcash activates quantum-resistant payments in latest network upgrade" class="type:primaryImage"></p><p>Zcash holders can now move their funds to addresses secured by hash-based signatures as the network begins phasing out its older privacy pool.</p>]]></description>
+      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
+      <media:content url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2QD479E84FW5KWH0FVCRS42/hi-how-zcash-went-from-low-profile-token-to-the-most-searched-asset-in-november-2.jpg" fileSize="474431" type="image/jpeg" medium="image" height="966" width="1450">
+        <credit>Cointelegraph</credit>
+        <media:credit role="publishing company">Cointelegraph</media:credit>
+      </media:content>
+      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2QD479E84FW5KWH0FVCRS42/hi-how-zcash-went-from-low-profile-token-to-the-most-searched-asset-in-november-2.jpg" length="474431" type="image/jpeg"/>
+      <category>Latest News</category>
+    </item>
+  </channel>
+</rss>

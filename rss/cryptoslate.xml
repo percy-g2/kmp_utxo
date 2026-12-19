@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	xmlns:media="http://search.yahoo.com/mrss/"
+>
+
+<channel>
+	<title>CryptoSlate</title>
+	<atom:link href="https://cryptoslate.com/feed/" rel="self" type="application/rss+xml" />
+	<link>https://cryptoslate.com/</link>
+	<description></description>
+	<lastBuildDate>Fri, 18 Dec 2026 23:57:27 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=6.4.14</generator>
+
+<image>
+	<url>https://cryptoslate.com/wp-content/uploads/2023/06/cropped-cryptoslate-transparent-icon-256x256-1-32x32.png</url>
+	<title>CryptoSlate</title>
+	<link>https://cryptoslate.com/</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>Why Evernorth needed 20 million more XRP just to stand still</title>
+		<link>https://cryptoslate.com/why-evernorth-needed-20-million-more-xrp-just-to-stand-still/</link>
+		
+		<dc:creator><![CDATA[Andjela Radmilac]]></dc:creator>
+		<pubDate>Sat, 19 Dec 2026 08:30:39 +0000</pubDate>
+				<category><![CDATA[Analysis]]></category>
+		<category><![CDATA[Digital Asset Treasuries]]></category>
+		<category><![CDATA[Featured]]></category>
+		<category><![CDATA[Research]]></category>
+		<guid isPermaLink="false">https://cryptoslate.com/?p=593303</guid>
+
+					<description><![CDATA[<p>Anyone holding 100 shares of Evernorth when the company completed its public merger in October held an indirect claim on roughly 607 XRP inside its corporate treasury. Over the following seven weeks, Evernorth bought roughly 28 million more tokens, nudging the backing behind those same 100 shares up to 616 XRP by the end of…</p>
+<p><a href="https://cryptoslate.com/why-evernorth-needed-20-million-more-xrp-just-to-stand-still/">Read the full story on CryptoSlate</a></p><p>Understand the crypto stories that matter and what to watch next. <a href="https://cryptoslate.com/newsletters/#newsletter-catalyst">Get The Catalyst in your inbox</a></p>]]></description>
+		
+		
+		
+		<media:content url="https://cryptoslate.com/wp-content/uploads/2026/12/evernorth-xrp-share-press.webp" medium="image"/>
+<enclosure url="https://cryptoslate.com/wp-content/uploads/2026/12/evernorth-xrp-share-press.webp" length="224206" type="image/webp"/>
+	</item>
+		<item>
+		<title>SEC staff’s new crypto lending position puts Aave and Morpho’s control over yields in focus</title>
+		<link>https://cryptoslate.com/sec-staffs-new-crypto-lending-position-puts-aave-and-morphos-control-over-yields-in-focus/</link>
+		
+		<dc:creator><![CDATA[Liam 'Akiba' Wright]]></dc:creator>
+		<pubDate>Sat, 19 Dec 2026 03:30:01 +0000</pubDate>
+				<category><![CDATA[DeFi]]></category>
+		<category><![CDATA[Featured]]></category>
+		<category><![CDATA[Lending]]></category>
+		<category><![CDATA[Regulation]]></category>
+		<category><![CDATA[Aave]]></category>
+		<category><![CDATA[ethereum]]></category>
+		<category><![CDATA[USDC]]></category>
+		<guid isPermaLink="false">https://cryptoslate.com/?p=594257</guid>
+
+					<description><![CDATA[<p>Aave’s proposed rate changes and Morpho Blue’s fee switch show how pool administrators can reshape returns after users deposit.</p>
+<p><a href="https://cryptoslate.com/sec-staffs-new-crypto-lending-position-puts-aave-and-morphos-control-over-yields-in-focus/">Read the full story on CryptoSlate</a></p><p>Understand the crypto stories that matter and what to watch next. <a href="https://cryptoslate.com/newsletters/#newsletter-catalyst">Get The Catalyst in your inbox</a></p>]]></description>
+		
+		
+		
+		<media:content url="https://cryptoslate.com/wp-content/uploads/2026/12/morpho-yield-diverter.webp" medium="image"/>
+<enclosure url="https://cryptoslate.com/wp-content/uploads/2026/12/morpho-yield-diverter.webp" length="222550" type="image/webp"/>
+	</item>
+		<item>
+		<title>Tether destroys $474 million in Iran-linked USDT after US court authorizes liquidation</title>
+		<link>https://cryptoslate.com/tether-destroys-474-million-in-iran-linked-usdt-after-us-court-authorizes-liquidation/</link>
+		
+		<dc:creator><![CDATA[Liam 'Akiba' Wright]]></dc:creator>
+		<pubDate>Sat, 19 Dec 2026 02:10:16 +0000</pubDate>
+				<category><![CDATA[Featured]]></category>
+		<category><![CDATA[Legal]]></category>
+		<category><![CDATA[Regulation]]></category>
+		<category><![CDATA[Stablecoins]]></category>
+		<category><![CDATA[Bitfinex]]></category>
+		<category><![CDATA[payments]]></category>
+		<category><![CDATA[stablecoins]]></category>
+		<category><![CDATA[Tether]]></category>
+		<category><![CDATA[USDT]]></category>
+		<guid isPermaLink="false">https://cryptoslate.com/?p=594198</guid>
+
+					<description><![CDATA[<p>A nearly matching amount reached a wallet tagged Bitfinex minutes later, and payment to judgment creditors remains unconfirmed.</p>
+<p><a href="https://cryptoslate.com/tether-destroys-474-million-in-iran-linked-usdt-after-us-court-authorizes-liquidation/">Read the full story on CryptoSlate</a></p><p>Understand the crypto stories that matter and what to watch next. <a href="https://cryptoslate.com/newsletters/#newsletter-catalyst">Get The Catalyst in your inbox</a></p>]]></description>
+		
+		
+		
+		<media:content url="https://cryptoslate.com/wp-content/uploads/2026/12/tether-emptied-evidence-tray.webp" medium="image"/>
+<enclosure url="https://cryptoslate.com/wp-content/uploads/2026/12/tether-emptied-evidence-tray.webp" length="189162" type="image/webp"/>
+	</item>
+		<item>
+		<title>Russia could reverse months of USDT tax charges under new legislation</title>
+		<link>https://cryptoslate.com/russia-could-reverse-months-of-usdt-tax-charges-under-new-legislation/</link>
+		
+		<dc:creator><![CDATA[Liam 'Akiba' Wright]]></dc:creator>
+		<pubDate>Sat, 19 Dec 2026 00:50:58 +0000</pubDate>
+				<category><![CDATA[Featured]]></category>
+		<category><![CDATA[Regulation]]></category>
+		<category><![CDATA[Stablecoins]]></category>
+		<category><![CDATA[Taxes]]></category>
+		<category><![CDATA[Bitcoin]]></category>
+		<category><![CDATA[ethereum]]></category>
+		<category><![CDATA[stablecoins]]></category>
+		<category><![CDATA[Tether]]></category>
+		<category><![CDATA[USDT]]></category>
+		<guid isPermaLink="false">https://cryptoslate.com/?p=594196</guid>
+
+					<description><![CDATA[<p>Qualifying sales could be exempt back to Sept. 1 once the law is officially published, with any VAT adjustment depending on the transaction.</p>
+<p><a href="https://cryptoslate.com/russia-could-reverse-months-of-usdt-tax-charges-under-new-legislation/">Read the full story on CryptoSlate</a></p><p>Understand the crypto stories that matter and what to watch next. <a href="https://cryptoslate.com/newsletters/#newsletter-catalyst">Get The Catalyst in your inbox</a></p>]]></description>
+		
+		
+		
+		<media:content url="https://cryptoslate.com/wp-content/uploads/2026/12/usdt-receipt-return-slot.webp" medium="image"/>
+<enclosure url="https://cryptoslate.com/wp-content/uploads/2026/12/usdt-receipt-return-slot.webp" length="168014" type="image/webp"/>
+	</item>
+		<item>
+		<title>Bitcoin users may need custodians to prove their wallets have quantum protection</title>
+		<link>https://cryptoslate.com/bitcoin-users-may-need-custodians-to-prove-their-wallets-have-quantum-protection/</link>
+		
+		<dc:creator><![CDATA[Liam 'Akiba' Wright]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 23:40:53 +0000</pubDate>
+				<category><![CDATA[Featured]]></category>
+		<category><![CDATA[Quantum]]></category>
+		<category><![CDATA[Technology]]></category>
+		<category><![CDATA[Wallets]]></category>
+		<category><![CDATA[Bitcoin]]></category>
+		<category><![CDATA[BTC]]></category>
+		<guid isPermaLink="false">https://cryptoslate.com/?p=594200</guid>
+
+					<description><![CDATA[<p>Waystone would make a hash-based backup optional, so the same address format could represent different defenses against quantum attacks.</p>
+<p><a href="https://cryptoslate.com/bitcoin-users-may-need-custodians-to-prove-their-wallets-have-quantum-protection/">Read the full story on CryptoSlate</a></p><p>Understand the crypto stories that matter and what to watch next. <a href="https://cryptoslate.com/newsletters/#newsletter-catalyst">Get The Catalyst in your inbox</a></p>]]></description>
+		
+		
+		
+		<media:content url="https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-archive-reserve-layer.webp" medium="image"/>
+<enclosure url="https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-archive-reserve-layer.webp" length="227942" type="image/webp"/>
+	</item>
+		<item>
+		<title>Block estimated suspected unemployment fraud accounted for 15.4% of its Bitcoin profits in one quarter</title>
+		<link>https://cryptoslate.com/block-estimated-suspected-unemployment-fraud-accounted-for-15-4-of-its-bitcoin-profits-in-one-quarter/</link>
+		
+		<dc:creator><![CDATA[Liam 'Akiba' Wright]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 22:30:12 +0000</pubDate>
+				<category><![CDATA[Crime]]></category>
+		<category><![CDATA[Featured]]></category>
+		<category><![CDATA[Legal]]></category>
+		<category><![CDATA[Payments]]></category>
+		<category><![CDATA[Bitcoin]]></category>
+		<category><![CDATA[Block]]></category>
+		<category><![CDATA[BTC]]></category>
+		<category><![CDATA[payments]]></category>
+		<category><![CDATA[regulation]]></category>
+		<guid isPermaLink="false">https://cryptoslate.com/?p=594136</guid>
+
+					<description><![CDATA[<p>A Cash App employee estimated that suspect unemployment payments converted to Bitcoin for withdrawal accounted for 15.4% of Block’s Q2 2020 Bitcoin profits.</p>
+<p><a href="https://cryptoslate.com/block-estimated-suspected-unemployment-fraud-accounted-for-15-4-of-its-bitcoin-profits-in-one-quarter/">Read the full story on CryptoSlate</a></p><p>Understand the crypto stories that matter and what to watch next. <a href="https://cryptoslate.com/newsletters/#newsletter-catalyst">Get The Catalyst in your inbox</a></p>]]></description>
+		
+		
+		
+		<media:content url="https://cryptoslate.com/wp-content/uploads/2026/12/cash-app-audit-dossier.webp" medium="image"/>
+<enclosure url="https://cryptoslate.com/wp-content/uploads/2026/12/cash-app-audit-dossier.webp" length="151370" type="image/webp"/>
+	</item>
+		<item>
+		<title>Aave’s 6,000 ETH windfall from December’s crash could help erase debt from an April exploit</title>
+		<link>https://cryptoslate.com/aaves-6000-eth-windfall-from-decembers-crash-could-help-erase-debt-from-an-april-exploit/</link>
+		
+		<dc:creator><![CDATA[Liam 'Akiba' Wright]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 21:10:16 +0000</pubDate>
+				<category><![CDATA[DeFi]]></category>
+		<category><![CDATA[Featured]]></category>
+		<category><![CDATA[Lending]]></category>
+		<category><![CDATA[Liquidations]]></category>
+		<category><![CDATA[Aave]]></category>
+		<category><![CDATA[Bitcoin]]></category>
+		<category><![CDATA[chainlink]]></category>
+		<category><![CDATA[ETH]]></category>
+		<category><![CDATA[ethereum]]></category>
+		<guid isPermaLink="false">https://cryptoslate.com/?p=594158</guid>
+
+					<description><![CDATA[<p>TokenLogic proposes drawing up to 39,639 ETH from the DAO’s holdings to help cover the shortfall on Aave’s main Ethereum market.</p>
+<p><a href="https://cryptoslate.com/aaves-6000-eth-windfall-from-decembers-crash-could-help-erase-debt-from-an-april-exploit/">Read the full story on CryptoSlate</a></p><p>Understand the crypto stories that matter and what to watch next. <a href="https://cryptoslate.com/newsletters/#newsletter-catalyst">Get The Catalyst in your inbox</a></p>]]></description>
+		
+		
+		
+		<media:content url="https://cryptoslate.com/wp-content/uploads/2026/12/aave-treasury-reserve-tray.webp" medium="image"/>
+<enclosure url="https://cryptoslate.com/wp-content/uploads/2026/12/aave-treasury-reserve-tray.webp" length="203450" type="image/webp"/>
+	</item>
+		<item>
+		<title>Waymo’s driverless cars record 84% fewer injury-crash involvements than human drivers</title>
+		<link>https://cryptoslate.com/waymos-driverless-cars-record-84-fewer-injury-crash-involvements-than-human-drivers/</link>
+		
+		<dc:creator><![CDATA[Oluwapelumi Adejumo]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 20:00:19 +0000</pubDate>
+				<category><![CDATA[AI]]></category>
+		<category><![CDATA[Analysis]]></category>
+		<category><![CDATA[Featured]]></category>
+		<guid isPermaLink="false">https://cryptoslate.com/?p=593887</guid>
+
+					<description><![CDATA[<p>The robotaxi company’s new comparisons extend beyond its established markets, while a few unresolved cases could double its pooled severe-crash rate.</p>
+<p><a href="https://cryptoslate.com/waymos-driverless-cars-record-84-fewer-injury-crash-involvements-than-human-drivers/">Read the full story on CryptoSlate</a></p><p>Understand the crypto stories that matter and what to watch next. <a href="https://cryptoslate.com/newsletters/#newsletter-catalyst">Get The Catalyst in your inbox</a></p>]]></description>
+		
+		
+		
+		<media:content url="https://cryptoslate.com/wp-content/uploads/2026/12/waymo-six-city-expansion.webp" medium="image"/>
+<enclosure url="https://cryptoslate.com/wp-content/uploads/2026/12/waymo-six-city-expansion.webp" length="255558" type="image/webp"/>
+	</item>
+		<item>
+		<title>Traders are shorting BlackRock’s Bitcoin ETF at record levels as its assets shrink by $30 billion</title>
+		<link>https://cryptoslate.com/traders-are-shorting-blackrocks-bitcoin-etf-at-record-levels-as-its-assets-shrink-by-30-billion/</link>
+		
+		<dc:creator><![CDATA[Oluwapelumi Adejumo]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 18:40:46 +0000</pubDate>
+				<category><![CDATA[ETF]]></category>
+		<category><![CDATA[Featured]]></category>
+		<category><![CDATA[Market]]></category>
+		<category><![CDATA[Bitcoin]]></category>
+		<category><![CDATA[Blackrock]]></category>
+		<category><![CDATA[BTC]]></category>
+		<category><![CDATA[regulation]]></category>
+		<guid isPermaLink="false">https://cryptoslate.com/?p=594138</guid>
+
+					<description><![CDATA[<p>Traders held 51.3 million IBIT shares short at the November 30 settlement, before Bitcoin fell roughly another quarter by December 17.</p>
+<p><a href="https://cryptoslate.com/traders-are-shorting-blackrocks-bitcoin-etf-at-record-levels-as-its-assets-shrink-by-30-billion/">Read the full story on CryptoSlate</a></p><p>Understand the crypto stories that matter and what to watch next. <a href="https://cryptoslate.com/newsletters/#newsletter-catalyst">Get The Catalyst in your inbox</a></p>]]></description>
+		
+		
+		
+		<media:content url="https://cryptoslate.com/wp-content/uploads/2026/12/ibit-short-interest-brace.webp" medium="image"/>
+<enclosure url="https://cryptoslate.com/wp-content/uploads/2026/12/ibit-short-interest-brace.webp" length="219794" type="image/webp"/>
+	</item>
+		<item>
+		<title>Gemini’s thin XRP order book raises concerns over another potential price spike</title>
+		<link>https://cryptoslate.com/geminis-thin-xrp-order-book-raises-concerns-over-another-potential-price-spike/</link>
+		
+		<dc:creator><![CDATA[Oluwapelumi Adejumo]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 17:25:19 +0000</pubDate>
+				<category><![CDATA[Exchanges]]></category>
+		<category><![CDATA[Featured]]></category>
+		<category><![CDATA[Trading]]></category>
+		<category><![CDATA[Coinbase]]></category>
+		<category><![CDATA[Gemini]]></category>
+		<category><![CDATA[Kraken]]></category>
+		<category><![CDATA[xrp]]></category>
+		<guid isPermaLink="false">https://cryptoslate.com/?p=594095</guid>
+
+					<description><![CDATA[<p>RampAtlas put the same Dec. 18 market buy about 0.03% above the midpoint on both Coinbase and Kraken, before fees.</p>
+<p><a href="https://cryptoslate.com/geminis-thin-xrp-order-book-raises-concerns-over-another-potential-price-spike/">Read the full story on CryptoSlate</a></p><p>Understand the crypto stories that matter and what to watch next. <a href="https://cryptoslate.com/newsletters/#newsletter-catalyst">Get The Catalyst in your inbox</a></p>]]></description>
+		
+		
+		
+		<media:content url="https://cryptoslate.com/wp-content/uploads/2026/12/gemini-xrp-depth-test.webp" medium="image"/>
+<enclosure url="https://cryptoslate.com/wp-content/uploads/2026/12/gemini-xrp-depth-test.webp" length="180054" type="image/webp"/>
+	</item>
+	</channel>
+</rss>
