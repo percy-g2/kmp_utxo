@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	xmlns:media="http://search.yahoo.com/mrss/"
+>
+
+<channel>
+	<title>CryptoSlate</title>
+	<atom:link href="https://cryptoslate.com/feed/" rel="self" type="application/rss+xml" />
+	<link>https://cryptoslate.com/</link>
+	<description></description>
+	<lastBuildDate>Sat, 02 Jan 2027 09:39:06 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=6.4.14</generator>
+
+<image>
+	<url>https://cryptoslate.com/wp-content/uploads/2023/06/cropped-cryptoslate-transparent-icon-256x256-1-32x32.png</url>
+	<title>CryptoSlate</title>
+	<link>https://cryptoslate.com/</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>Buying Bitcoin every month in 2026 still left a $3,782 loss on $12,000</title>
+		<link>https://cryptoslate.com/what-happened-if-you-bought-bitcoin-every-month-in-2026/</link>
+		
+		<dc:creator><![CDATA[Andjela Radmilac]]></dc:creator>
+		<pubDate>Sat, 02 Jan 2027 10:43:07 +0000</pubDate>
+				<category><![CDATA[Analysis]]></category>
+		<category><![CDATA[Featured]]></category>
+		<category><![CDATA[Price Watch]]></category>
+		<category><![CDATA[Trading]]></category>
+		<guid isPermaLink="false">https://cryptoslate.com/?p=596821</guid>
+
+					<description><![CDATA[<p>Spreading $12,000 across 12 monthly Bitcoin purchases in 2026 left an investor $1,503 better off on Dec. 28 than someone who committed the entire sum on New Year&#039;s Day, though the steady buyer still ended down $3,782. On July 1, the cheapest of the 12 purchase dates, $1,000 bought just over 1.7 million satoshis at…</p>
+<p><a href="https://cryptoslate.com/what-happened-if-you-bought-bitcoin-every-month-in-2026/">Read the full story on CryptoSlate</a></p><p>Understand the crypto stories that matter and what to watch next. <a href="https://cryptoslate.com/newsletters/#newsletter-catalyst">Get The Catalyst in your inbox</a></p>]]></description>
+		
+		
+		
+		<media:content url="https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-monthly-metronome-risk.webp" medium="image"/>
+<enclosure url="https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-monthly-metronome-risk.webp" length="243690" type="image/webp"/>
+	</item>
+		<item>
+		<title>Why two Bitcoin buyers at the same Swiss exchange can face different tax checks</title>
+		<link>https://cryptoslate.com/why-two-bitcoin-buyers-at-the-same-swiss-exchange-can-face-different-tax-checks/</link>
+		
+		<dc:creator><![CDATA[Liam 'Akiba' Wright]]></dc:creator>
+		<pubDate>Sat, 02 Jan 2027 09:43:56 +0000</pubDate>
+				<category><![CDATA[Featured]]></category>
+		<category><![CDATA[Regulation]]></category>
+		<category><![CDATA[Taxes]]></category>
+		<category><![CDATA[Bitcoin]]></category>
+		<category><![CDATA[BTC]]></category>
+		<guid isPermaLink="false">https://cryptoslate.com/?p=597299</guid>
+
+					<description><![CDATA[<p>An empty wallet that was ready to trade over New Year can qualify its owner for a yearlong review period.</p>
+<p><a href="https://cryptoslate.com/why-two-bitcoin-buyers-at-the-same-swiss-exchange-can-face-different-tax-checks/">Read the full story on CryptoSlate</a></p><p>Understand the crypto stories that matter and what to watch next. <a href="https://cryptoslate.com/newsletters/#newsletter-catalyst">Get The Catalyst in your inbox</a></p>]]></description>
+		
+		
+		
+		<media:content url="https://cryptoslate.com/wp-content/uploads/2027/01/swiss-bitcoin-counter-status-926aa9fb.webp" medium="image"/>
+<enclosure url="https://cryptoslate.com/wp-content/uploads/2027/01/swiss-bitcoin-counter-status-926aa9fb.webp" length="180192" type="image/webp"/>
+	</item>
+		<item>
+		<title>Why an old Ethereum deposit file could cost a new validator its entire stake</title>
+		<link>https://cryptoslate.com/why-an-old-ethereum-deposit-file-could-cost-a-new-validator-its-entire-stake/</link>
+		
+		<dc:creator><![CDATA[Liam 'Akiba' Wright]]></dc:creator>
+		<pubDate>Fri, 01 Jan 2027 20:30:32 +0000</pubDate>
+				<category><![CDATA[Featured]]></category>
+		<category><![CDATA[Staking]]></category>
+		<category><![CDATA[Technology]]></category>
+		<category><![CDATA[ethereum]]></category>
+		<category><![CDATA[Ethereum foundation]]></category>
+		<guid isPermaLink="false">https://cryptoslate.com/?p=597261</guid>
+
+					<description><![CDATA[<p>The proposed rule would skip pending deposits for new validators using 0x00 credentials, even if Ethereum already confirmed the transfer.</p>
+<p><a href="https://cryptoslate.com/why-an-old-ethereum-deposit-file-could-cost-a-new-validator-its-entire-stake/">Read the full story on CryptoSlate</a></p><p>Understand the crypto stories that matter and what to watch next. <a href="https://cryptoslate.com/newsletters/#newsletter-catalyst">Get The Catalyst in your inbox</a></p>]]></description>
+		
+		
+		
+		<media:content url="https://cryptoslate.com/wp-content/uploads/2026/12/ethereum-deposit-empty-issuance.webp" medium="image"/>
+<enclosure url="https://cryptoslate.com/wp-content/uploads/2026/12/ethereum-deposit-empty-issuance.webp" length="249352" type="image/webp"/>
+	</item>
+		<item>
+		<title>Why IRS relief may leave overseas Ethereum ETF investors with the same staking payout</title>
+		<link>https://cryptoslate.com/why-irs-relief-may-leave-overseas-ethereum-etf-investors-with-the-same-staking-payout/</link>
+		
+		<dc:creator><![CDATA[Liam 'Akiba' Wright]]></dc:creator>
+		<pubDate>Fri, 01 Jan 2027 19:30:09 +0000</pubDate>
+				<category><![CDATA[ETF]]></category>
+		<category><![CDATA[Featured]]></category>
+		<category><![CDATA[Regulation]]></category>
+		<category><![CDATA[Taxes]]></category>
+		<category><![CDATA[ETH]]></category>
+		<category><![CDATA[ethereum]]></category>
+		<category><![CDATA[Grayscale]]></category>
+		<category><![CDATA[payments]]></category>
+		<category><![CDATA[regulation]]></category>
+		<guid isPermaLink="false">https://cryptoslate.com/?p=597265</guid>
+
+					<description><![CDATA[<p>Grayscale already expected staking rewards to escape US withholding, so any extra cash depends on what brokers previously deducted.</p>
+<p><a href="https://cryptoslate.com/why-irs-relief-may-leave-overseas-ethereum-etf-investors-with-the-same-staking-payout/">Read the full story on CryptoSlate</a></p><p>Understand the crypto stories that matter and what to watch next. <a href="https://cryptoslate.com/newsletters/#newsletter-catalyst">Get The Catalyst in your inbox</a></p>]]></description>
+		
+		
+		
+		<media:content url="https://cryptoslate.com/wp-content/uploads/2026/12/ethereum-uncut-staking-payout.webp" medium="image"/>
+<enclosure url="https://cryptoslate.com/wp-content/uploads/2026/12/ethereum-uncut-staking-payout.webp" length="247182" type="image/webp"/>
+	</item>
+		<item>
+		<title>Colorado gives teens a say in what AI chatbots remember and learn from them</title>
+		<link>https://cryptoslate.com/colorado-gives-teens-a-say-in-what-ai-chatbots-remember-and-learn-from-them/</link>
+		
+		<dc:creator><![CDATA[Liam 'Akiba' Wright]]></dc:creator>
+		<pubDate>Fri, 01 Jan 2027 18:30:09 +0000</pubDate>
+				<category><![CDATA[AI]]></category>
+		<category><![CDATA[Featured]]></category>
+		<category><![CDATA[Privacy]]></category>
+		<category><![CDATA[Regulation]]></category>
+		<category><![CDATA[ChatGPT]]></category>
+		<category><![CDATA[OpenAI]]></category>
+		<category><![CDATA[regulation]]></category>
+		<guid isPermaLink="false">https://cryptoslate.com/?p=597285</guid>
+
+					<description><![CDATA[<p>An age estimate can trigger privacy controls for minors, but parents also get tools to manage a teen’s account.</p>
+<p><a href="https://cryptoslate.com/colorado-gives-teens-a-say-in-what-ai-chatbots-remember-and-learn-from-them/">Read the full story on CryptoSlate</a></p><p>Understand the crypto stories that matter and what to watch next. <a href="https://cryptoslate.com/newsletters/#newsletter-catalyst">Get The Catalyst in your inbox</a></p>]]></description>
+		
+		
+		
+		<media:content url="https://cryptoslate.com/wp-content/uploads/2027/01/teen-chatbot-memory.webp" medium="image"/>
+<enclosure url="https://cryptoslate.com/wp-content/uploads/2027/01/teen-chatbot-memory.webp" length="191770" type="image/webp"/>
+	</item>
+		<item>
+		<title>Bitcoin options show little relief in sight after US jobs and inflation reports</title>
+		<link>https://cryptoslate.com/bitcoin-options-show-little-relief-in-sight-after-us-jobs-and-inflation-reports/</link>
+		
+		<dc:creator><![CDATA[Liam 'Akiba' Wright]]></dc:creator>
+		<pubDate>Fri, 01 Jan 2027 17:30:03 +0000</pubDate>
+				<category><![CDATA[Analysis]]></category>
+		<category><![CDATA[Derivatives]]></category>
+		<category><![CDATA[Featured]]></category>
+		<category><![CDATA[Macro]]></category>
+		<category><![CDATA[Bitcoin]]></category>
+		<category><![CDATA[BTC]]></category>
+		<category><![CDATA[deribit]]></category>
+		<guid isPermaLink="false">https://cryptoslate.com/?p=597305</guid>
+
+					<description><![CDATA[<p>CryptoSlate’s analysis of SignalPlus data puts the January 15–22 move at $3,724, just $81 below the prior week’s estimate.</p>
+<p><a href="https://cryptoslate.com/bitcoin-options-show-little-relief-in-sight-after-us-jobs-and-inflation-reports/">Read the full story on CryptoSlate</a></p><p>Understand the crypto stories that matter and what to watch next. <a href="https://cryptoslate.com/newsletters/#newsletter-catalyst">Get The Catalyst in your inbox</a></p>]]></description>
+		
+		
+		
+		<media:content url="https://cryptoslate.com/wp-content/uploads/2027/01/bitcoin-weekly-spring-tension.webp" medium="image"/>
+<enclosure url="https://cryptoslate.com/wp-content/uploads/2027/01/bitcoin-weekly-spring-tension.webp" length="205676" type="image/webp"/>
+	</item>
+		<item>
+		<title>Strategy pays $243 million to make waiting for Bitcoin’s recovery cheaper</title>
+		<link>https://cryptoslate.com/strategy-bitcoin-preferred-stock-buyback/</link>
+		
+		<dc:creator><![CDATA[Andjela Radmilac]]></dc:creator>
+		<pubDate>Fri, 01 Jan 2027 16:30:28 +0000</pubDate>
+				<category><![CDATA[Analysis]]></category>
+		<category><![CDATA[Digital Asset Treasuries]]></category>
+		<category><![CDATA[Featured]]></category>
+		<category><![CDATA[Investments]]></category>
+		<guid isPermaLink="false">https://cryptoslate.com/?p=596824</guid>
+
+					<description><![CDATA[<p>Strategy spent $242.6 million over Christmas week without adding any Bitcoin to its treasury, choosing to buy back some of its own preferred stock and removing nearly $30 million in potential annual dividend payments from its expenses at the current rate. The company ended the week of Dec. 27 with 855,000 BTC, the same amount…</p>
+<p><a href="https://cryptoslate.com/strategy-bitcoin-preferred-stock-buyback/">Read the full story on CryptoSlate</a></p><p>Understand the crypto stories that matter and what to watch next. <a href="https://cryptoslate.com/newsletters/#newsletter-catalyst">Get The Catalyst in your inbox</a></p>]]></description>
+		
+		
+		
+		<media:content url="https://cryptoslate.com/wp-content/uploads/2026/12/strategy-dividend-thread-release.webp" medium="image"/>
+<enclosure url="https://cryptoslate.com/wp-content/uploads/2026/12/strategy-dividend-thread-release.webp" length="253368" type="image/webp"/>
+	</item>
+		<item>
+		<title>Trump signs death bets ban but a prediction market can still offer bets on leaders leaving office</title>
+		<link>https://cryptoslate.com/trump-banned-death-bets-but-a-us-rule-could-restrict-prediction-market-on-world-leaders-leaving-office/</link>
+		
+		<dc:creator><![CDATA[Gino Matos]]></dc:creator>
+		<pubDate>Fri, 01 Jan 2027 15:30:01 +0000</pubDate>
+				<category><![CDATA[Featured]]></category>
+		<category><![CDATA[Legal]]></category>
+		<category><![CDATA[Politics]]></category>
+		<category><![CDATA[Regulation]]></category>
+		<category><![CDATA[CFTC]]></category>
+		<category><![CDATA[Kalshi]]></category>
+		<category><![CDATA[Polymarket]]></category>
+		<category><![CDATA[regulation]]></category>
+		<guid isPermaLink="false">https://cryptoslate.com/?p=597242</guid>
+
+					<description><![CDATA[<p>The CFTC says a bet on Nicolás Maduro leaving office can involve assassination even when the question never mentions violence.</p>
+<p><a href="https://cryptoslate.com/trump-banned-death-bets-but-a-us-rule-could-restrict-prediction-market-on-world-leaders-leaving-office/">Read the full story on CryptoSlate</a></p><p>Understand the crypto stories that matter and what to watch next. <a href="https://cryptoslate.com/newsletters/#newsletter-catalyst">Get The Catalyst in your inbox</a></p>]]></description>
+		
+		
+		
+		<media:content url="https://cryptoslate.com/wp-content/uploads/2026/12/597242-leader-exit-threshold.webp" medium="image"/>
+<enclosure url="https://cryptoslate.com/wp-content/uploads/2026/12/597242-leader-exit-threshold.webp" length="185352" type="image/webp"/>
+	</item>
+		<item>
+		<title>The feature that helped Tornado Cash users beat US sanctions now leaves them to move their own money</title>
+		<link>https://cryptoslate.com/the-feature-that-helped-tornado-cash-users-beat-us-sanctions-now-leaves-them-to-move-their-own-money/</link>
+		
+		<dc:creator><![CDATA[Gino Matos]]></dc:creator>
+		<pubDate>Fri, 01 Jan 2027 14:30:06 +0000</pubDate>
+				<category><![CDATA[DeFi]]></category>
+		<category><![CDATA[Featured]]></category>
+		<category><![CDATA[Legal]]></category>
+		<category><![CDATA[Privacy]]></category>
+		<category><![CDATA[ethereum]]></category>
+		<category><![CDATA[Ethereum foundation]]></category>
+		<category><![CDATA[payments]]></category>
+		<category><![CDATA[RailGun]]></category>
+		<category><![CDATA[starkware]]></category>
+		<category><![CDATA[tornado cash]]></category>
+		<guid isPermaLink="false">https://cryptoslate.com/?p=597245</guid>
+
+					<description><![CDATA[<p>Justin Drake urged users to withdraw. The developers who gave up control of the Ethereum pools cannot upgrade them or move deposits for everyone.</p>
+<p><a href="https://cryptoslate.com/the-feature-that-helped-tornado-cash-users-beat-us-sanctions-now-leaves-them-to-move-their-own-money/">Read the full story on CryptoSlate</a></p><p>Understand the crypto stories that matter and what to watch next. <a href="https://cryptoslate.com/newsletters/#newsletter-catalyst">Get The Catalyst in your inbox</a></p>]]></description>
+		
+		
+		
+		<media:content url="https://cryptoslate.com/wp-content/uploads/2026/12/597245-tornado-pool-repair-limits.webp" medium="image"/>
+<enclosure url="https://cryptoslate.com/wp-content/uploads/2026/12/597245-tornado-pool-repair-limits.webp" length="232742" type="image/webp"/>
+	</item>
+		<item>
+		<title>Bitcoin Core fixes a bug that could leave a multisig payment one signature short</title>
+		<link>https://cryptoslate.com/bitcoin-core-fixes-a-bug-that-could-leave-a-multisig-payment-one-signature-short/</link>
+		
+		<dc:creator><![CDATA[Liam 'Akiba' Wright]]></dc:creator>
+		<pubDate>Fri, 01 Jan 2027 13:30:26 +0000</pubDate>
+				<category><![CDATA[Featured]]></category>
+		<category><![CDATA[Technology]]></category>
+		<category><![CDATA[Wallets]]></category>
+		<category><![CDATA[Bitcoin]]></category>
+		<category><![CDATA[BTC]]></category>
+		<category><![CDATA[payments]]></category>
+		<guid isPermaLink="false">https://cryptoslate.com/?p=597301</guid>
+
+					<description><![CDATA[<p>The desktop wallet again creates files older co-signers can open. External signing software still needs to read the newer format.</p>
+<p><a href="https://cryptoslate.com/bitcoin-core-fixes-a-bug-that-could-leave-a-multisig-payment-one-signature-short/">Read the full story on CryptoSlate</a></p><p>Understand the crypto stories that matter and what to watch next. <a href="https://cryptoslate.com/newsletters/#newsletter-catalyst">Get The Catalyst in your inbox</a></p>]]></description>
+		
+		
+		
+		<media:content url="https://cryptoslate.com/wp-content/uploads/2027/01/597301-bitcoin-compatible-file-handoff.webp" medium="image"/>
+<enclosure url="https://cryptoslate.com/wp-content/uploads/2027/01/597301-bitcoin-compatible-file-handoff.webp" length="200340" type="image/webp"/>
+	</item>
+	</channel>
+</rss>
